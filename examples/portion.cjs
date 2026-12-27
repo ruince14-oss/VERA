@@ -17,6 +17,6 @@ for (const food of results) {
     food: food.commonName, state: food.rawVsCooked, grams,
     kcal: portion.energy.value, proteinGrams: portion.macronutrients.protein.value,
     source: food.provenance.sourceDatabase, sourceId: food.provenance.sourceId,
-    method: food.provenance.derivationMethod
+    method: food.provenance.derivationMethod, reviewStatus: food.provenance.evidenceTier
   }));
 }

@@ -14,5 +14,5 @@ jobs:
           node-version: 22
       - run: node scripts/build-food-database.js --check
       - run: node scripts/build-nutrition-loader.js --check
-      - run: node --test tests/preview.test.cjs
+      - run: node --test tests/*.test.cjs
       - run: node examples/portion.cjs chawal 150

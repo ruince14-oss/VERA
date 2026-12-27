@@ -12,7 +12,7 @@ test('all script paths resolve locally', () => {
   assert.ok(scripts.length > 0);
   for (const [, src] of scripts) {
     assert.match(src, /^js\//);
-    assert.ok(fs.statSync(path.join(root, src)).isFile());
+    assert.ok(fs.statSync(path.join(root, src.split('?')[0])).isFile());
   }
 });
 

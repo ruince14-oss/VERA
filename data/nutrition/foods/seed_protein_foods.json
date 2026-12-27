@@ -85,12 +85,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Values apply specifically to roasted broiler/fryer breast meat without skin. Thermal moisture loss during roasting concentrates macronutrient and mineral density relative to raw state."
   },
@@ -176,16 +172,11 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "171496",
-      "ndbNumber": "05194",
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Values apply to meat only from whole roasted turkey breast with skin removed. Lean avian myofibrillar protein matrix."
   },
@@ -275,12 +266,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Per 100 g standardized basis (equivalent to approximately 2 large 50 g eggs). Complete amino acid score matrix comprising ovalbumin, ovotransferrin, and yolk phosphoproteins."
   },
@@ -366,16 +353,11 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "171998",
-      "ndbNumber": "15077",
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Values apply to wild Atlantic salmon fillet prepared by dry heat without added cooking fat. Marine protein matrix rich in long-chain polyunsaturated fatty acids."
   },
@@ -461,16 +443,11 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "171986",
-      "ndbNumber": "15121",
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Drained solids of light tuna canned in water without added salt. Exceptionally lean marine muscle protein matrix."
   },
@@ -556,16 +533,11 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "171793",
-      "ndbNumber": "13346",
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Pan-broiled patty prepared from raw 90% lean / 10% fat ground beef. Mammalian myofibrillar and connective tissue protein matrix with bioavailable heme iron."
   },
@@ -655,12 +627,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Strained cultured dairy product with liquid whey removed, concentrating micellar casein and lactalbumin proteins."
   },
@@ -750,12 +718,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Unripened acid/rennet-coagulated dairy curd with 2% cream dressing added. Slowly digested casein-rich matrix."
   },
@@ -841,16 +805,11 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "171265",
-      "ndbNumber": "01211",
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Standard fluid bovine milk. Protein fraction consists of approximately 80% micellar casein and 20% soluble whey proteins."
   },
@@ -940,12 +899,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Cooked boiled from mature dried seeds without added sodium. High-fiber intact botanical legume matrix rich in globulin and albumin storage proteins."
   },
@@ -1035,12 +990,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Soybean curd coagulated with calcium sulfate and nigari (magnesium chloride). Precipitated glycinin and conglycinin protein network."
   },
@@ -1132,12 +1083,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Boiled mature pulse seeds without salt. Starchy pulse matrix delivering non-heme iron, resistant starch, and vicilin storage proteins."
   },
@@ -1227,12 +1174,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Boiled mature black turtle beans without added sodium. Phaseolin protein matrix with high soluble and insoluble cell-wall fibers."
   },
@@ -1322,12 +1265,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Immature whole soybean pods harvested before seed hardening; prepared from frozen state. Natural combination of complete plant protein and dietary fibers."
   },
@@ -1417,12 +1356,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Botanical subterranean legume; dense mono/polyunsaturated lipid and arachin/conarachin protein matrix dry-roasted without salt."
   }

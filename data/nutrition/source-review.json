@@ -1,0 +1,780 @@
+{
+  "edition": "USDA FoodData Central SR Legacy, April 2018",
+  "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+  "sha256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+  "reviewDate": "2026-12-27",
+  "records": {
+    "VERA:food:chicken_breast_roasted": {
+      "name": "Roasted Chicken Breast",
+      "sourceId": "171477",
+      "sourceDescription": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+      "usdaNdb": "5064",
+      "status": "under_review",
+      "differentFields": [],
+      "unavailablePairs": []
+    },
+    "VERA:food:turkey_breast_roasted": {
+      "name": "Roasted Turkey Breast",
+      "sourceId": "171496",
+      "sourceDescription": "Turkey, whole, breast, meat only, cooked, roasted",
+      "usdaNdb": "5220",
+      "status": "under_review",
+      "differentFields": [
+        "protein",
+        "water",
+        "calcium",
+        "iron",
+        "magnesium",
+        "sodium",
+        "potassium",
+        "vitaminB12"
+      ],
+      "unavailablePairs": [],
+      "disputedNdb": "05194"
+    },
+    "VERA:food:egg_whole_hard_boiled": {
+      "name": "Hard-Boiled Egg",
+      "sourceId": "173424",
+      "sourceDescription": "Egg, whole, cooked, hard-boiled",
+      "usdaNdb": "1129",
+      "status": "under_review",
+      "differentFields": [],
+      "unavailablePairs": []
+    },
+    "VERA:food:salmon_atlantic_wild_cooked": {
+      "name": "Cooked Wild Atlantic Salmon",
+      "sourceId": "171998",
+      "sourceDescription": "Fish, salmon, Atlantic, wild, cooked, dry heat",
+      "usdaNdb": "15209",
+      "status": "under_review",
+      "differentFields": [
+        "water",
+        "calcium",
+        "iron",
+        "zinc"
+      ],
+      "unavailablePairs": [],
+      "disputedNdb": "15077"
+    },
+    "VERA:food:tuna_light_canned_water": {
+      "name": "Canned Light Tuna in Water",
+      "sourceId": "171986",
+      "sourceDescription": "Fish, tuna, light, canned in water, without salt, drained solids",
+      "usdaNdb": "15184",
+      "status": "under_review",
+      "differentFields": [
+        "water",
+        "iron",
+        "zinc",
+        "magnesium",
+        "sodium"
+      ],
+      "unavailablePairs": [],
+      "disputedNdb": "15121"
+    },
+    "VERA:food:ground_beef_90_10_cooked": {
+      "name": "Cooked Ground Beef (90% Lean)",
+      "sourceId": "171793",
+      "sourceDescription": "Beef, ground, 90% lean meat / 10% fat, patty, cooked, pan-broiled",
+      "usdaNdb": "23564",
+      "status": "under_review",
+      "differentFields": [
+        "protein",
+        "totalFat",
+        "water",
+        "calcium",
+        "iron",
+        "zinc",
+        "magnesium",
+        "sodium",
+        "potassium",
+        "vitaminB12"
+      ],
+      "unavailablePairs": [],
+      "disputedNdb": "13346"
+    },
+    "VERA:food:greek_yogurt_nonfat_plain": {
+      "name": "Nonfat Plain Greek Yogurt",
+      "sourceId": "170894",
+      "sourceDescription": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",
+      "usdaNdb": "1256",
+      "status": "under_review",
+      "differentFields": [
+        "iron"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:cottage_cheese_lowfat_2pct": {
+      "name": "2% Lowfat Cottage Cheese",
+      "sourceId": "172182",
+      "sourceDescription": "Cheese, cottage, lowfat, 2% milkfat",
+      "usdaNdb": "1015",
+      "status": "under_review",
+      "differentFields": [
+        "iron",
+        "zinc"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:milk_whole_3_25_fat": {
+      "name": "Whole Milk (3.25%)",
+      "sourceId": "171265",
+      "sourceDescription": "Milk, whole, 3.25% milkfat, with added vitamin D",
+      "usdaNdb": "1077",
+      "status": "under_review",
+      "differentFields": [
+        "carbohydrate",
+        "totalFat"
+      ],
+      "unavailablePairs": [],
+      "disputedNdb": "01211"
+    },
+    "VERA:food:lentils_mature_cooked_boiled": {
+      "name": "Cooked Lentils",
+      "sourceId": "172421",
+      "sourceDescription": "Lentils, mature seeds, cooked, boiled, without salt",
+      "usdaNdb": "16070",
+      "status": "under_review",
+      "differentFields": [],
+      "unavailablePairs": []
+    },
+    "VERA:food:tofu_firm_prepared": {
+      "name": "Firm Tofu",
+      "sourceId": "172448",
+      "sourceDescription": "Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)",
+      "usdaNdb": "16126",
+      "status": "under_review",
+      "differentFields": [
+        "water",
+        "iron",
+        "zinc",
+        "sodium",
+        "potassium"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:chickpeas_cooked_boiled": {
+      "name": "Cooked Chickpeas (Garbanzo Beans)",
+      "sourceId": "173757",
+      "sourceDescription": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+      "usdaNdb": "16057",
+      "status": "under_review",
+      "differentFields": [],
+      "unavailablePairs": []
+    },
+    "VERA:food:black_beans_cooked_boiled": {
+      "name": "Cooked Black Beans",
+      "sourceId": "173735",
+      "sourceDescription": "Beans, black, mature seeds, cooked, boiled, without salt",
+      "usdaNdb": "16015",
+      "status": "under_review",
+      "differentFields": [
+        "water",
+        "magnesium"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:edamame_frozen_prepared": {
+      "name": "Prepared Edamame (Soybeans)",
+      "sourceId": "168411",
+      "sourceDescription": "Edamame, frozen, prepared",
+      "usdaNdb": "11212",
+      "status": "under_review",
+      "differentFields": [
+        "water"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:peanuts_dry_roasted_unsalted": {
+      "name": "Dry-Roasted Peanuts",
+      "sourceId": "173806",
+      "sourceDescription": "Peanuts, all types, dry-roasted, without salt",
+      "usdaNdb": "16390",
+      "status": "under_review",
+      "differentFields": [
+        "water",
+        "calcium",
+        "iron",
+        "zinc",
+        "magnesium",
+        "potassium"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:oats_rolled_dry": {
+      "name": "Oats, Regular and Quick (Dry)",
+      "sourceId": "173904",
+      "sourceDescription": "Cereals, oats, regular and quick, not fortified, dry",
+      "usdaNdb": "8120",
+      "status": "under_review",
+      "differentFields": [],
+      "unavailablePairs": []
+    },
+    "VERA:food:rice_brown_longgrain_cooked": {
+      "name": "Cooked Long-Grain Brown Rice",
+      "sourceId": "169704",
+      "sourceDescription": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+      "usdaNdb": "20037",
+      "status": "under_review",
+      "differentFields": [
+        "water",
+        "calcium",
+        "magnesium",
+        "potassium"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:quinoa_cooked": {
+      "name": "Cooked Quinoa",
+      "sourceId": "168917",
+      "sourceDescription": "Quinoa, cooked",
+      "usdaNdb": "20137",
+      "status": "under_review",
+      "differentFields": [],
+      "unavailablePairs": []
+    },
+    "VERA:food:bread_whole_wheat": {
+      "name": "Whole-Wheat Bread",
+      "sourceId": "172688",
+      "sourceDescription": "Bread, whole-wheat, commercially prepared",
+      "usdaNdb": "18075",
+      "status": "under_review",
+      "differentFields": [],
+      "unavailablePairs": []
+    },
+    "VERA:food:pasta_whole_wheat_cooked": {
+      "name": "Cooked Whole-Wheat Pasta",
+      "sourceId": "168910",
+      "sourceDescription": "Pasta, whole-wheat, cooked (Includes foods for USDA's Food Distribution Program)",
+      "usdaNdb": "20125",
+      "status": "under_review",
+      "differentFields": [],
+      "unavailablePairs": []
+    },
+    "VERA:food:sweet_potato_baked": {
+      "name": "Baked Sweet Potato",
+      "sourceId": "168483",
+      "sourceDescription": "Sweet potato, cooked, baked in skin, flesh, without salt",
+      "usdaNdb": "11508",
+      "status": "under_review",
+      "differentFields": [],
+      "unavailablePairs": []
+    },
+    "VERA:food:potato_russet_baked": {
+      "name": "Baked Russet Potato (Flesh & Skin)",
+      "sourceId": "170030",
+      "sourceDescription": "Potatoes, Russet, flesh and skin, baked",
+      "usdaNdb": "11356",
+      "status": "under_review",
+      "differentFields": [],
+      "unavailablePairs": []
+    },
+    "VERA:food:apple_raw_with_skin": {
+      "name": "Raw Apple (With Skin)",
+      "sourceId": "171688",
+      "sourceDescription": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+      "usdaNdb": "9003",
+      "status": "under_review",
+      "differentFields": [],
+      "unavailablePairs": []
+    },
+    "VERA:food:banana_raw": {
+      "name": "Raw Banana",
+      "sourceId": "173944",
+      "sourceDescription": "Bananas, raw",
+      "usdaNdb": "9040",
+      "status": "under_review",
+      "differentFields": [],
+      "unavailablePairs": []
+    },
+    "VERA:food:blueberries_raw": {
+      "name": "Raw Blueberries",
+      "sourceId": "171711",
+      "sourceDescription": "Blueberries, raw",
+      "usdaNdb": "9050",
+      "status": "under_review",
+      "differentFields": [],
+      "unavailablePairs": []
+    },
+    "VERA:food:orange_raw": {
+      "name": "Raw Orange",
+      "sourceId": "169097",
+      "sourceDescription": "Oranges, raw, all commercial varieties",
+      "usdaNdb": "9200",
+      "status": "under_review",
+      "differentFields": [],
+      "unavailablePairs": []
+    },
+    "VERA:food:broccoli_cooked_boiled": {
+      "name": "Cooked Broccoli",
+      "sourceId": "169967",
+      "sourceDescription": "Broccoli, cooked, boiled, drained, without salt",
+      "usdaNdb": "11091",
+      "status": "under_review",
+      "differentFields": [
+        "water"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:carrots_raw": {
+      "name": "Raw Carrots",
+      "sourceId": "170393",
+      "sourceDescription": "Carrots, raw",
+      "usdaNdb": "11124",
+      "status": "under_review",
+      "differentFields": [],
+      "unavailablePairs": []
+    },
+    "VERA:food:spinach_cooked_boiled": {
+      "name": "Cooked Spinach",
+      "sourceId": "168463",
+      "sourceDescription": "Spinach, cooked, boiled, drained, without salt",
+      "usdaNdb": "11458",
+      "status": "under_review",
+      "differentFields": [],
+      "unavailablePairs": []
+    },
+    "VERA:food:beans_kidney_red_cooked": {
+      "name": "Cooked Red Kidney Beans",
+      "sourceId": "175194",
+      "sourceDescription": "Beans, kidney, red, mature seeds, cooked, boiled, without salt",
+      "usdaNdb": "16033",
+      "status": "under_review",
+      "differentFields": [
+        "magnesium"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:cheese_cheddar": {
+      "name": "Cheddar Cheese",
+      "sourceId": "173414",
+      "sourceDescription": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)",
+      "usdaNdb": "1009",
+      "status": "under_review",
+      "differentFields": [
+        "protein",
+        "carbohydrate",
+        "totalFat",
+        "saturatedFat",
+        "totalSugars",
+        "calcium",
+        "iron",
+        "magnesium",
+        "zinc",
+        "potassium",
+        "sodium",
+        "vitaminB12",
+        "folate"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:rice_white_raw": {
+      "name": "White Rice (Dry, Uncooked)",
+      "sourceId": "169756",
+      "sourceDescription": "Rice, white, long-grain, regular, raw, unenriched",
+      "usdaNdb": "20444",
+      "status": "under_review",
+      "differentFields": [
+        "calcium"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:rice_white_cooked": {
+      "name": "White Rice (Cooked, Steamed)",
+      "sourceId": "168878",
+      "sourceDescription": "Rice, white, long-grain, regular, enriched, cooked",
+      "usdaNdb": "20045",
+      "status": "under_review",
+      "differentFields": [
+        "saturatedFat",
+        "iron",
+        "folate"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:rice_brown_raw": {
+      "name": "Brown Rice (Dry, Uncooked)",
+      "sourceId": "169703",
+      "sourceDescription": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",
+      "usdaNdb": "20036",
+      "status": "under_review",
+      "differentFields": [
+        "kcal",
+        "protein",
+        "carbohydrate",
+        "totalFat",
+        "dietaryFiber",
+        "saturatedFat",
+        "totalSugars",
+        "water",
+        "calcium",
+        "iron",
+        "magnesium",
+        "zinc",
+        "potassium",
+        "sodium",
+        "folate"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:semolina_suji_dry": {
+      "name": "Semolina / Suji / Rava (Dry, Raw)",
+      "sourceId": "168933",
+      "sourceDescription": "Semolina, unenriched",
+      "usdaNdb": "20466",
+      "status": "under_review",
+      "differentFields": [],
+      "unavailablePairs": [
+        "totalSugars"
+      ]
+    },
+    "VERA:food:rajma_dry_raw": {
+      "name": "Rajma / Red Kidney Beans (Dry, Raw)",
+      "sourceId": "175193",
+      "sourceDescription": "Beans, kidney, all types, mature seeds, raw",
+      "usdaNdb": "16027",
+      "status": "under_review",
+      "differentFields": [
+        "kcal",
+        "protein",
+        "carbohydrate",
+        "totalFat",
+        "dietaryFiber",
+        "saturatedFat",
+        "totalSugars",
+        "calcium",
+        "iron",
+        "magnesium",
+        "zinc",
+        "potassium",
+        "sodium"
+      ],
+      "unavailablePairs": [],
+      "question": "Red kidney beans linked to a generic mix of types"
+    },
+    "VERA:food:chickpeas_raw_dry": {
+      "name": "Chickpeas / Kabuli Chana (Dry, Raw)",
+      "sourceId": "173756",
+      "sourceDescription": "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
+      "usdaNdb": "16056",
+      "status": "under_review",
+      "differentFields": [
+        "saturatedFat",
+        "folate"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:masoor_dal_cooked": {
+      "name": "Red Masoor Dal (Cooked, Boiled)",
+      "sourceId": "172421",
+      "sourceDescription": "Lentils, mature seeds, cooked, boiled, without salt",
+      "usdaNdb": "16070",
+      "status": "under_review",
+      "differentFields": [
+        "saturatedFat"
+      ],
+      "unavailablePairs": [],
+      "question": "Red split lentils use a generic cooked lentil record"
+    },
+    "VERA:food:soybeans_mature_dry": {
+      "name": "Mature Soybeans (Dry, Raw)",
+      "sourceId": "174270",
+      "sourceDescription": "Soybeans, mature seeds, raw",
+      "usdaNdb": "16108",
+      "status": "under_review",
+      "differentFields": [
+        "saturatedFat"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:soybeans_mature_cooked": {
+      "name": "Mature Soybeans (Cooked, Boiled)",
+      "sourceId": "174271",
+      "sourceDescription": "Soybeans, mature cooked, boiled, without salt",
+      "usdaNdb": "16109",
+      "status": "under_review",
+      "differentFields": [
+        "protein",
+        "carbohydrate",
+        "totalFat",
+        "saturatedFat",
+        "water"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:soy_flour_defatted": {
+      "name": "Soy Flour (Defatted)",
+      "sourceId": "174275",
+      "sourceDescription": "Soy flour, defatted",
+      "usdaNdb": "16117",
+      "status": "under_review",
+      "differentFields": [
+        "saturatedFat",
+        "totalSugars",
+        "water",
+        "zinc",
+        "sodium"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:egg_whole_raw": {
+      "name": "Whole Egg (Raw)",
+      "sourceId": "171287",
+      "sourceDescription": "Egg, whole, raw, fresh",
+      "usdaNdb": "1123",
+      "status": "under_review",
+      "differentFields": [
+        "saturatedFat"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:almonds_raw": {
+      "name": "Almonds (Raw, Whole)",
+      "sourceId": "170567",
+      "sourceDescription": "Nuts, almonds",
+      "usdaNdb": "12061",
+      "status": "under_review",
+      "differentFields": [
+        "saturatedFat"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:peanut_butter_natural": {
+      "name": "Natural Peanut Butter (100% Peanuts)",
+      "sourceId": "174266",
+      "sourceDescription": "Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)",
+      "usdaNdb": "16098",
+      "status": "under_review",
+      "differentFields": [
+        "kcal",
+        "protein",
+        "carbohydrate",
+        "totalFat",
+        "dietaryFiber",
+        "saturatedFat",
+        "totalSugars",
+        "water",
+        "calcium",
+        "iron",
+        "magnesium",
+        "zinc",
+        "potassium",
+        "sodium",
+        "folate"
+      ],
+      "unavailablePairs": [],
+      "question": "100% peanuts linked to salted peanut butter"
+    },
+    "VERA:food:potato_boiled": {
+      "name": "Potato (Boiled, Flesh)",
+      "sourceId": "170028",
+      "sourceDescription": "Potatoes, white, flesh and skin, raw",
+      "usdaNdb": "11354",
+      "status": "under_review",
+      "differentFields": [
+        "kcal",
+        "protein",
+        "carbohydrate",
+        "dietaryFiber",
+        "saturatedFat",
+        "totalSugars",
+        "water",
+        "calcium",
+        "iron",
+        "magnesium",
+        "zinc",
+        "potassium",
+        "sodium",
+        "folate"
+      ],
+      "unavailablePairs": [],
+      "question": "Raw potato source for a cooked model"
+    },
+    "VERA:food:chicken_breast_skinless_raw": {
+      "name": "Chicken Breast (Raw, Skinless)",
+      "sourceId": "171077",
+      "sourceDescription": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+      "usdaNdb": "5062",
+      "status": "under_review",
+      "differentFields": [
+        "saturatedFat",
+        "water",
+        "calcium",
+        "iron",
+        "zinc",
+        "sodium",
+        "vitaminB12"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:chicken_breast_skinless_boiled": {
+      "name": "Chicken Breast (Boiled / Poached, Skinless)",
+      "sourceId": "171079",
+      "sourceDescription": "Squab, (pigeon), meat only, raw",
+      "usdaNdb": "5161",
+      "status": "withdrawn",
+      "differentFields": [
+        "kcal",
+        "protein",
+        "totalFat",
+        "saturatedFat",
+        "water",
+        "iron",
+        "magnesium",
+        "zinc",
+        "potassium",
+        "sodium",
+        "vitaminB12"
+      ],
+      "unavailablePairs": [],
+      "question": "Different species and preparation",
+      "disputedNdb": "05064"
+    },
+    "VERA:food:goat_meat_lean_cooked": {
+      "name": "Goat Meat / Mutton (Cooked, Lean)",
+      "sourceId": "172429",
+      "sourceDescription": "Peas, split, mature seeds, cooked, boiled, without salt",
+      "usdaNdb": "16086",
+      "status": "withdrawn",
+      "differentFields": [
+        "kcal",
+        "protein",
+        "carbohydrate",
+        "totalFat",
+        "dietaryFiber",
+        "saturatedFat",
+        "water",
+        "calcium",
+        "iron",
+        "magnesium",
+        "zinc",
+        "potassium",
+        "sodium",
+        "vitaminB12"
+      ],
+      "unavailablePairs": [],
+      "question": "Meat linked to legumes",
+      "disputedNdb": "17169"
+    },
+    "VERA:food:tuna_canned_in_oil_drained": {
+      "name": "Canned Tuna (in Oil, Drained)",
+      "sourceId": "173714",
+      "sourceDescription": "Fish, catfish, channel, wild, cooked, dry heat",
+      "usdaNdb": "15233",
+      "status": "withdrawn",
+      "differentFields": [
+        "kcal",
+        "protein",
+        "totalFat",
+        "saturatedFat",
+        "water",
+        "calcium",
+        "iron",
+        "magnesium",
+        "zinc",
+        "potassium",
+        "sodium",
+        "vitaminB12"
+      ],
+      "unavailablePairs": [],
+      "question": "Different fish and preparation",
+      "disputedNdb": "15126"
+    },
+    "VERA:food:yogurt_greek_whole_milk_plain": {
+      "name": "Greek Yogurt (Plain, Whole Milk)",
+      "sourceId": "170891",
+      "sourceDescription": "Yogurt, Greek, 2% fat,mixed berry blend, CHOBANI",
+      "usdaNdb": "1249",
+      "status": "withdrawn",
+      "differentFields": [
+        "kcal",
+        "protein",
+        "carbohydrate",
+        "totalFat",
+        "dietaryFiber",
+        "saturatedFat",
+        "water",
+        "calcium",
+        "iron",
+        "sodium"
+      ],
+      "unavailablePairs": [
+        "totalSugars",
+        "magnesium",
+        "zinc",
+        "potassium",
+        "vitaminB12"
+      ],
+      "question": "Plain whole milk linked to flavoured 2% yogurt",
+      "disputedNdb": "01258"
+    },
+    "VERA:food:egg_white_boiled": {
+      "name": "Egg White (Hard-Boiled)",
+      "sourceId": "172184",
+      "sourceDescription": "Egg, yolk, raw, fresh",
+      "usdaNdb": "1125",
+      "status": "withdrawn",
+      "differentFields": [
+        "kcal",
+        "protein",
+        "carbohydrate",
+        "totalFat",
+        "saturatedFat",
+        "water",
+        "calcium",
+        "iron",
+        "magnesium",
+        "zinc",
+        "potassium",
+        "sodium",
+        "vitaminB12"
+      ],
+      "unavailablePairs": [],
+      "question": "Different part and preparation",
+      "disputedNdb": "01124"
+    },
+    "VERA:food:chia_seeds_raw": {
+      "name": "Chia Seeds (Raw)",
+      "sourceId": "170554",
+      "sourceDescription": "Seeds, chia seeds, dried",
+      "usdaNdb": "12006",
+      "status": "under_review",
+      "differentFields": [],
+      "unavailablePairs": []
+    },
+    "VERA:food:flaxseeds_whole_raw": {
+      "name": "Flaxseeds (Whole, Raw)",
+      "sourceId": "169414",
+      "sourceDescription": "Seeds, flaxseed",
+      "usdaNdb": "12220",
+      "status": "under_review",
+      "differentFields": [
+        "saturatedFat"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:pumpkin_seeds_pepitas_raw": {
+      "name": "Pumpkin Seeds / Pepitas (Raw)",
+      "sourceId": "170556",
+      "sourceDescription": "Seeds, pumpkin and squash seed kernels, dried",
+      "usdaNdb": "12014",
+      "status": "under_review",
+      "differentFields": [
+        "saturatedFat"
+      ],
+      "unavailablePairs": []
+    },
+    "VERA:food:olive_oil_extra_virgin": {
+      "name": "Extra-Virgin Olive Oil",
+      "sourceId": "171413",
+      "sourceDescription": "Oil, olive, salad or cooking",
+      "usdaNdb": "4053",
+      "status": "under_review",
+      "differentFields": [
+        "saturatedFat"
+      ],
+      "unavailablePairs": [],
+      "question": "Extra virgin linked to a generic oil record"
+    }
+  }
+}

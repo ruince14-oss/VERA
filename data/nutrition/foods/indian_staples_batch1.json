@@ -98,12 +98,8 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "173414",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Natural aged cheddar cheese; concentrated dairy protein, calcium, and milk lipids."
   },
@@ -203,12 +199,8 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "169756",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Uncooked dry polished long-grain rice; high starch density prior to water uptake during boiling."
   },
@@ -309,12 +301,8 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "168878",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Steamed white rice without added oil or salt; reflects gelatinized starch and significant cooking water expansion."
   },
@@ -413,12 +401,8 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "169703",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Whole grain brown rice with intact bran and germ prior to cooking; higher fiber, magnesium, and lipid content than polished rice."
   },
@@ -519,12 +503,8 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "168933",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Coarse durum wheat endosperm middlings; primary substrate for upma, sheera, and idli batters."
   },
@@ -624,12 +604,8 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "175193",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Raw dry Phaseolus vulgaris seeds; requires thorough soaking and boiling to eliminate phytohaemagglutinin lectins before consumption."
   },
@@ -729,12 +705,8 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "173756",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Uncooked dry kabuli chickpeas; high in folate, resistant starch, and globulin plant protein."
   },
@@ -833,12 +805,8 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "172421",
-      "evidenceTier": "reproducible_calculation",
+      "evidenceTier": "needs_review",
       "derivationMethod": "hydration_yield_model"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Calculated from raw masoor dal analytical assay via hydration yield model; cooked food not directly assayed"
     },
     "notes": "Boiled split red lentils; nutrient-dense pulse providing over 16g protein per 180g bowl."
   },
@@ -938,12 +906,8 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "174270",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Uncooked mature Glycine max seeds; high in protein and unsaturated fatty acids."
   },
@@ -1042,12 +1006,8 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "174271",
-      "evidenceTier": "reproducible_calculation",
+      "evidenceTier": "needs_review",
       "derivationMethod": "hydration_yield_model"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Calculated from raw mature soybean analytical assay via hydration yield model; cooked food not directly assayed"
     },
     "notes": "Boiled whole mature soybeans; excellent source of complete plant protein and dietary isoflavones."
   },
@@ -1146,12 +1106,8 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "174275",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Finely milled defatted soybean flour; provides over 51g protein per 100g."
   },
@@ -1255,12 +1211,8 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "171287",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Raw whole chicken egg without shell; gold standard reference protein score (DIAAS/PDCAAS 1.0) with choline and lutein."
   },
@@ -1360,12 +1312,8 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "170567",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Prunus dulcis kernels with intact skins; rich in monounsaturated oleic acid, alpha-tocopherol (vitamin E), and magnesium."
   },
@@ -1464,12 +1412,8 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "174266",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Pure ground roasted peanut paste; energy-dense staple providing 8g protein per 2 tbsp serving."
   },
@@ -1569,12 +1513,8 @@
       "sourceDatabase": "USDA FoodData Central",
       "sourceType": "SR Legacy",
       "sourceId": "170028",
-      "evidenceTier": "reproducible_calculation",
+      "evidenceTier": "needs_review",
       "derivationMethod": "hydration_yield_model"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Calculated from raw potato analytical assay via hydration yield model; cooked food not directly assayed"
     },
     "notes": "Boiled potato flesh; high satiety index tuber rich in potassium and easily digestible starches."
   }

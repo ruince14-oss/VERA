@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VERA Preview — Human Health &amp; Evidence</title>
+    <title>VERA Preview v0.1.1 — Human Health &amp; Evidence</title>
     <!-- Offline Hardening: 100% Native System Typography Stacks (Zero remote font dependencies) -->
 
     <style>
@@ -6894,7 +6894,27 @@
     <script src="js/nutrition-data-loader.js"></script>
 
     <!-- Canonical Nutrition Data Foundation: Protein Domain & Foods -->
-    <script src="js/nutrition-canonical-data.js"></script>
+    <style>
+    .review-note { color: var(--text-primary); background: var(--mat-level-3-bg); border:1px solid var(--mat-level-3-border); border-radius:14px; padding:12px 16px; font-size:14px; line-height:1.5; overflow-wrap:anywhere }
+    .review-note summary { cursor:pointer; font-weight:600 }
+    .review-note p { margin:8px 0 0 }
+    .review-note button { text-decoration: underline; padding:6px 8px; font-weight:600 }
+    .review-note[hidden] {display:none!important}
+    .review-note.caution { border-left:4px solid #ef9d38 }
+    .vera-hero-content .review-note, .vera-hero-subtitle + details { margin:0 0 1rem; max-width:36rem }
+    @media(max-width: 760px) {
+        .food-log-workspace-grid {grid-template-columns:minmax(0,1fr) !important}
+        .food-log-workspace-grid > *, .food-log-entry-row > * {min-width:0;max-width:100%}
+        .food-log-entry-row {flex-wrap:wrap}
+        .food-log-entry-row > :first-child {flex-basis:100%}
+        .food-log-entry-row .truncate {white-space:normal;overflow-wrap:anywhere}
+        .food-log-entry-row button {min-width:40px;min-height:40px}
+        .food-log-workspace-grid div:has(> [id^="meal-header-total-"]),
+        .food-log-workspace-grid div:has(> div > [id^="meal-header-total-"]) {flex-wrap:wrap}
+        [id^="meal-header-total-"] {white-space:normal;overflow-wrap:anywhere}
+    }
+    </style>
+    <script src="js/nutrition-canonical-data.js?v=0.1.1"></script>
 
 </head>
 <body class="min-h-screen flex flex-col antialiased selection:bg-sky-500/30 selection:text-sky-200">
@@ -7005,9 +7025,14 @@
 
                         <!-- Explanatory Subtitle -->
                         <p class="vera-hero-subtitle">
-                            Explore 55 foods, track meals on this device, and inspect the evidence behind health claims. This research preview is for education only.
+                            Track meals locally and explore evidence behind health claims. Food values are estimates under review.
                         </p>
 
+                        <details class="review-note caution" id="release-note">
+                            <summary>v0.1.1 · Five foods withdrawn on 27 Dec 2026</summary>
+                            <p>Source records did not match boiled chicken breast, goat meat, tuna in oil, plain whole-milk Greek yogurt or boiled egg white. Saved entries remain visible but are excluded from totals. Check the original amounts before replacing them.</p>
+                            <p>50 foods remain under review. Use this preview for education only. Downloaded copies need a fresh download. Keep your original folder and browser profile. Moving local files can make older entries inaccessible.</p>
+                        </details>
                         <!-- Primary & Secondary Action Buttons -->
                         <div class="vera-hero-actions">
                             <button onclick="window.veraApp.navigate('nutrition'); window.veraApp.setNutritionSection('food-log')" class="vera-btn-primary">
@@ -7235,6 +7260,11 @@
     <!-- VIEW: NUTRITION (CHAPTER II OF THE VERA SCIENTIFIC BOOK)      -->
     <!-- ============================================================= -->
     <section id="view-nutrition" class="hidden space-y-6 sm:space-y-8">
+        <div id="journal-save-warning" class="review-note caution" role="alert" hidden>
+            <strong>Changes are temporary.</strong> This browser could not save your journal. Keep this page open and download a private copy before leaving.
+            <button type="button" onclick="window.veraApp.saveFoodLog()">Retry saving</button>
+            <button type="button" onclick="window.veraApp.downloadJournal()">Download JSON</button>
+        </div>
         <!-- Editorial Chapter Header & Section Switcher -->
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-[var(--divider-color)] pb-6">
             <div class="max-w-3xl space-y-2">
@@ -7319,7 +7349,7 @@
                         <span class="w-2.5 h-2.5 rounded-full bg-sky-400"></span>
                         <h3 id="nutrient-directory-category-heading" class="text-base sm:text-lg font-bold text-[var(--text-primary)] tracking-tight font-editorial-serif">All Canonical Nutrients</h3>
                     </div>
-                    <span id="nutrient-directory-count" class="text-xs font-scientific-mono text-[var(--text-tertiary)]">32 Audited Entities</span>
+                    <span id="nutrient-directory-count" class="text-xs font-scientific-mono text-[var(--text-tertiary)]">32 records</span>
                 </div>
                 <div id="dynamic-nutrient-directory-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 transition-all duration-200">
                     <!-- Rendered dynamically by window.veraApp.renderNutrientDirectory() -->
@@ -7444,12 +7474,12 @@
                             Canonical Food Composition Database
                         </h3>
                         <p class="text-xs text-[var(--text-secondary)] leading-relaxed max-w-3xl">
-                            Real, source-backed analytical nutrient composition data. Standardized reference basis: <strong class="text-[var(--text-primary)]">100 g edible portion</strong> with deterministic derived serving values. Zero fabricated or estimated numerical values.
+                            All foods are under review. Portions scale from <strong>100 g of edible food</strong>. Values are estimates and may change after review.
                         </p>
                     </div>
                     <div class="flex items-center gap-2 self-start sm:self-auto">
                         <span id="canonical-foods-count" class="text-xs font-scientific-mono text-emerald-400 bg-emerald-500/10 px-3 py-1.5 rounded-lg border border-emerald-500/20 whitespace-nowrap">
-                            30 Audited Entities
+                            Food records
                         </span>
                     </div>
                 </div>
@@ -7466,6 +7496,7 @@
             <!-- Food Log Storage & Quarantine Notice Banner -->
             <div id="food-log-storage-notice" class="hidden"></div>
 
+            <div id="withdrawn-summary" class="review-note caution" role="status" hidden></div>
             <!-- Page Header: Title, Subtitle, Date Navigation Capsule & Quick Add -->
             <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-2 border-b border-[var(--divider-color)]">
                 <div class="space-y-1">
@@ -7498,6 +7529,7 @@
                     <button onclick="window.veraApp && window.veraApp.openRecordFoodModal('morning')" class="btn-glass-primary text-xs py-1.5 px-3.5 rounded-full font-semibold flex items-center gap-1.5 shadow-sm">
                         <span>+</span> Quick Add
                     </button>
+                <button type="button" class="btn-glass-ghost text-xs px-3 py-1.5" onclick="window.veraApp.downloadJournal()" title="Downloads an unencrypted copy of this journal">Download journal</button>
                 </div>
             </div>
 
@@ -7582,19 +7614,18 @@
                     <div class="glass-primary mat-level-3 specular-card p-4 sm:p-5 rounded-2xl space-y-3.5">
                         <div class="flex items-center justify-between border-b border-[var(--divider-color)] pb-2.5">
                             <h3 class="font-editorial-serif text-base sm:text-lg font-bold text-[var(--text-primary)]">Daily Nutrition Summary</h3>
-                            <span class="text-[10px] font-scientific-mono text-[var(--text-tertiary)] uppercase tracking-wider">Observed Intake</span>
+                            <span class="text-[10px] font-scientific-mono text-[var(--text-tertiary)] uppercase tracking-wider">Estimates · under review</span>
                         </div>
                         <div class="flex flex-col sm:flex-row items-center gap-4 sm:gap-5">
                             <!-- Circular Ring Gauge -->
                             <div class="food-log-ring-gauge-wrap">
                                 <svg class="food-log-ring-gauge-svg" viewBox="0 0 100 100">
                                     <circle class="food-log-ring-bg" cx="50" cy="50" r="40" />
-                                    <circle id="food-log-ring-gauge-bar" class="food-log-ring-bar" cx="50" cy="50" r="40" stroke-dasharray="251.32" stroke-dashoffset="251.32" />
                                 </svg>
                                 <div class="food-log-ring-center">
                                     <span id="food-log-ring-val" class="text-xl font-bold font-scientific-mono text-[var(--text-primary)] tracking-tight">0</span>
                                     <span class="text-[10px] font-scientific-mono text-[var(--text-secondary)] font-medium">kcal</span>
-                                    <span id="food-log-ring-sub" class="text-[9px] font-scientific-mono text-[var(--text-tertiary)]">of target</span>
+                                    <span id="food-log-ring-sub" class="text-[9px] font-scientific-mono text-[var(--text-tertiary)]">logged</span>
                                 </div>
                             </div>
                             <!-- Metric Progress Rows -->
@@ -7605,11 +7636,7 @@
                                         <span class="text-[var(--text-secondary)] font-medium">Energy</span>
                                         <div class="flex items-center gap-1.5 font-scientific-mono">
                                             <span id="synthesis-energy" class="text-[var(--text-primary)] font-bold">0 kcal</span>
-                                            <span id="synthesis-energy-pct" class="text-[10px] text-sky-400">0%</span>
                                         </div>
-                                    </div>
-                                    <div class="w-full h-1.5 rounded-full bg-[var(--mat-level-4-bg)] overflow-hidden border border-[var(--mat-level-4-border)]">
-                                        <div id="progress-bar-energy" class="w-0 h-full bg-sky-400 rounded-full transition-all duration-500"></div>
                                     </div>
                                 </div>
                                 <!-- Protein -->
@@ -7618,11 +7645,7 @@
                                         <span class="text-[var(--text-secondary)] font-medium">Protein</span>
                                         <div class="flex items-center gap-1.5 font-scientific-mono">
                                             <span id="synthesis-protein" class="text-[var(--text-primary)] font-bold">0.0 g</span>
-                                            <span id="synthesis-protein-pct" class="text-[10px] text-emerald-400">0%</span>
                                         </div>
-                                    </div>
-                                    <div class="w-full h-1.5 rounded-full bg-[var(--mat-level-4-bg)] overflow-hidden border border-[var(--mat-level-4-border)]">
-                                        <div id="progress-bar-protein" class="w-0 h-full bg-emerald-400 rounded-full transition-all duration-500"></div>
                                     </div>
                                 </div>
                                 <!-- Carbohydrates -->
@@ -7631,11 +7654,7 @@
                                         <span class="text-[var(--text-secondary)] font-medium">Carbohydrates</span>
                                         <div class="flex items-center gap-1.5 font-scientific-mono">
                                             <span id="synthesis-carbs" class="text-[var(--text-primary)] font-bold">0.0 g</span>
-                                            <span id="synthesis-carbs-pct" class="text-[10px] text-amber-400">0%</span>
                                         </div>
-                                    </div>
-                                    <div class="w-full h-1.5 rounded-full bg-[var(--mat-level-4-bg)] overflow-hidden border border-[var(--mat-level-4-border)]">
-                                        <div id="progress-bar-carbs" class="w-0 h-full bg-amber-400 rounded-full transition-all duration-500"></div>
                                     </div>
                                 </div>
                                 <!-- Fat -->
@@ -7644,11 +7663,7 @@
                                         <span class="text-[var(--text-secondary)] font-medium">Fat</span>
                                         <div class="flex items-center gap-1.5 font-scientific-mono">
                                             <span id="synthesis-fat" class="text-[var(--text-primary)] font-bold">0.0 g</span>
-                                            <span id="synthesis-fat-pct" class="text-[10px] text-sky-400">0%</span>
                                         </div>
-                                    </div>
-                                    <div class="w-full h-1.5 rounded-full bg-[var(--mat-level-4-bg)] overflow-hidden border border-[var(--mat-level-4-border)]">
-                                        <div id="progress-bar-fat" class="w-0 h-full bg-sky-400 rounded-full transition-all duration-500"></div>
                                     </div>
                                 </div>
                                 <!-- Fibre -->
@@ -7657,11 +7672,7 @@
                                         <span class="text-[var(--text-secondary)] font-medium">Fibre</span>
                                         <div class="flex items-center gap-1.5 font-scientific-mono">
                                             <span id="synthesis-fiber" class="text-[var(--text-primary)] font-bold">0.0 g</span>
-                                            <span id="synthesis-fiber-pct" class="text-[10px] text-purple-400">0%</span>
                                         </div>
-                                    </div>
-                                    <div class="w-full h-1.5 rounded-full bg-[var(--mat-level-4-bg)] overflow-hidden border border-[var(--mat-level-4-border)]">
-                                        <div id="progress-bar-fiber" class="w-0 h-full bg-purple-400 rounded-full transition-all duration-500"></div>
                                     </div>
                                 </div>
                             </div>
@@ -7690,7 +7701,6 @@
                                 </div>
                                 <div>
                                     <div id="tile-val-protein" class="text-sm font-bold font-scientific-mono text-[var(--text-primary)]">0 g</div>
-                                    <div id="tile-sub-protein" class="text-[9px] font-scientific-mono text-rose-300/80">0% of target</div>
                                 </div>
                             </div>
                             <!-- Carbs Tile -->
@@ -7701,7 +7711,6 @@
                                 </div>
                                 <div>
                                     <div id="tile-val-carbs" class="text-sm font-bold font-scientific-mono text-[var(--text-primary)]">0 g</div>
-                                    <div id="tile-sub-carbs" class="text-[9px] font-scientific-mono text-amber-300/80">0% of target</div>
                                 </div>
                             </div>
                             <!-- Fat Tile -->
@@ -7712,7 +7721,6 @@
                                 </div>
                                 <div>
                                     <div id="tile-val-fat" class="text-sm font-bold font-scientific-mono text-[var(--text-primary)]">0 g</div>
-                                    <div id="tile-sub-fat" class="text-[9px] font-scientific-mono text-sky-300/80">0% of target</div>
                                 </div>
                             </div>
                             <!-- Fibre Tile -->
@@ -7723,7 +7731,6 @@
                                 </div>
                                 <div>
                                     <div id="tile-val-fiber" class="text-sm font-bold font-scientific-mono text-[var(--text-primary)]">0 g</div>
-                                    <div id="tile-sub-fiber" class="text-[9px] font-scientific-mono text-purple-300/80">0% of target</div>
                                 </div>
                             </div>
                         </div>
@@ -8556,7 +8563,7 @@
                             <span class="badge-glass bg-purple-500/15 text-purple-400 border border-purple-500/30 font-scientific-mono text-[10px]">USDA SR LEGACY</span>
                             <span class="text-[11px] text-emerald-400 font-medium flex items-center gap-1">
                                 <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 inline-block"></span>
-                                Verified Authoritative Composition
+                                Estimates under review
                             </span>
                         </div>
                         <h2 id="food-modal-title" class="font-editorial-serif text-2xl sm:text-3xl font-bold text-[var(--text-primary)]">Food Name</h2>
@@ -8592,6 +8599,7 @@
                     <div>
                         <span id="record-food-slot-badge" class="badge-glass bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 text-[10px] uppercase font-scientific-mono">MORNING JOURNAL</span>
                         <h3 class="font-editorial-serif text-xl sm:text-2xl font-bold text-[var(--text-primary)] mt-1">Add Food Item</h3>
+                        <p class="text-xs text-[var(--text-secondary)]">All food values are estimates under review.</p>
                     </div>
                     <button onclick="window.veraApp && window.veraApp.closeRecordFoodModal()" class="text-[var(--text-tertiary)] hover:text-[var(--text-primary)] text-2xl leading-none">&times;</button>
                 </div>
@@ -9519,7 +9527,7 @@
                     return {
                         what: 'Inorganic essential trace element central to heme porphyrin ring synthesis, hemoglobin oxygen transport, and mitochondrial cytochromes.',
                         does: 'Serves as the catalytic core of hemoglobin and myoglobin for cellular oxygen delivery, and functions as an essential electron carrier in mitochondrial respiratory complex cytochromes.',
-                        sources: 'USDA SR Legacy verified whole food sources: Boiled Spinach (3.57 mg/100g), Cooked Lentils (3.33 mg/100g), Firm Tofu (2.04 mg/100g), Skinless Chicken Breast (0.89 mg/100g), Wild Atlantic Salmon (0.80 mg/100g). Standard reference basis: 100g.',
+                        sources: 'Food examples under review: Boiled Spinach (3.57 mg/100g), Cooked Lentils (3.33 mg/100g), Firm Tofu (2.04 mg/100g), Skinless Chicken Breast (0.89 mg/100g), Wild Atlantic Salmon (0.80 mg/100g). Standard reference basis: 100g.',
                         absorption: 'Non-heme dietary iron exists predominantly as insoluble ferric iron (Fe³⁺), which cannot cross the apical membrane directly. It must first undergo reduction to soluble ferrous iron (Fe²⁺)—catalyzed enzymatically at the brush border by duodenal cytochrome b (Dcytb) or assisted chemically by dietary reducing agents such as Vitamin C. Divalent metal transporter 1 (DMT1) then acts specifically as the apical membrane transport protein (carrier, not an enzyme) that transports the reduced ferrous iron (Fe²⁺) into the enterocyte. In contrast, heme iron is absorbed separately through distinct enterocyte endocytic pathways.',
                         metabolism: 'Stored intracellularly in ferritin; exported basolaterally across ferroportin under systemic endocrine regulation by hepatic hepcidin, and transported through plasma bound to transferrin.',
                         interactionsHtml: [
@@ -9578,7 +9586,7 @@
                     return {
                         what: 'Essential structural polypeptides composed of amino acids required for cellular architecture, enzymatic function, and tissue repair.',
                         does: 'Provides amino acid substrates for protein synthesis, structural integrity (actin, myosin, collagen), peptide hormones, enzymes, and immune antibodies.',
-                        sources: 'USDA SR Legacy verified whole food sources: Skinless Chicken Breast (31.02g/100g), Roasted Turkey Breast (30.06g/100g), Wild Atlantic Salmon (25.44g/100g), Canned Light Tuna (25.51g/100g), Hard Boiled Eggs (12.56g/100g), Nonfat Greek Yogurt (10.19g/100g), Firm Tofu (17.30g/100g), Cooked Lentils (9.02g/100g), Dry-Roasted Peanuts (23.68g/100g). Standard reference basis: 100g.',
+                        sources: 'Food examples under review: Skinless Chicken Breast (31.02g/100g), Roasted Turkey Breast (30.06g/100g), Wild Atlantic Salmon (25.44g/100g), Canned Light Tuna (25.51g/100g), Hard Boiled Eggs (12.56g/100g), Nonfat Greek Yogurt (10.19g/100g), Firm Tofu (17.30g/100g), Cooked Lentils (9.02g/100g), Dry-Roasted Peanuts (23.68g/100g). Standard reference basis: 100g.',
                         absorption: 'Cleaved by gastric pepsin and pancreatic endopeptidases into di-/tri-peptides and free amino acids; absorbed through enterocyte PepT1 and specific apical amino acid transporters.',
                         metabolism: 'Extracted hepatically for protein synthesis; branched-chain amino acids metabolized primarily in skeletal muscle; excess oxidized for energy with nitrogen excretion via the urea cycle.',
                         interactionsHtml: [
@@ -9604,7 +9612,7 @@
                     return {
                         what: 'Primary cellular energy substrates encompassing simple sugars, complex starches, and functional polysaccharides.',
                         does: 'Hydrolyzed into monosaccharides to generate ATP via glycolysis and the Krebs cycle; serves as the obligate fuel for erythrocytes and primary fuel for the central nervous system.',
-                        sources: 'USDA SR Legacy verified whole food sources: Rolled Oats (67.70g/100g), Whole Wheat Bread (42.71g/100g), Cooked Whole-Wheat Pasta (30.11g/100g), Cooked Brown Rice (25.58g/100g), Raw Banana (22.84g/100g), Cooked Red Kidney Beans (22.80g/100g), Cooked Quinoa (21.30g/100g), Baked Russet Potato (21.15g/100g), Baked Sweet Potato (20.71g/100g). Standard reference basis: 100g.',
+                        sources: 'Food examples under review: Rolled Oats (67.70g/100g), Whole Wheat Bread (42.71g/100g), Cooked Whole-Wheat Pasta (30.11g/100g), Cooked Brown Rice (25.58g/100g), Raw Banana (22.84g/100g), Cooked Red Kidney Beans (22.80g/100g), Cooked Quinoa (21.30g/100g), Baked Russet Potato (21.15g/100g), Baked Sweet Potato (20.71g/100g). Standard reference basis: 100g.',
                         absorption: 'Polysaccharides cleaved by salivary and pancreatic alpha-amylase into disaccharides and brush-border monosaccharides; glucose/galactose transported by SGLT1, fructose by GLUT5.',
                         metabolism: 'Phosphorylated to glucose-6-phosphate; directed to glycolysis for immediate ATP or glycogenesis for glycogen storage in liver and skeletal muscle.',
                         interactionsHtml: [
@@ -9630,7 +9638,7 @@
                     return {
                         what: 'Non-digestible complex plant carbohydrates and lignin that resist human small-intestinal enzymatic hydrolysis.',
                         does: 'Accelerates or regulates gastrointestinal transit, promotes satiety, binds bile acids, and provides fermentable substrates for commensal colonic microbiota.',
-                        sources: 'USDA SR Legacy verified whole food sources: Rolled Oats (10.10g/100g), Cooked Red Kidney Beans (7.40g/100g), Whole Wheat Bread (6.00g/100g), Cooked Whole-Wheat Pasta (3.90g/100g), Cooked Broccoli (3.30g/100g), Baked Sweet Potato (3.30g/100g), Raw Carrots (2.80g/100g), Cooked Quinoa (2.80g/100g), Raw Banana (2.60g/100g). Standard reference basis: 100g.',
+                        sources: 'Food examples under review: Rolled Oats (10.10g/100g), Cooked Red Kidney Beans (7.40g/100g), Whole Wheat Bread (6.00g/100g), Cooked Whole-Wheat Pasta (3.90g/100g), Cooked Broccoli (3.30g/100g), Baked Sweet Potato (3.30g/100g), Raw Carrots (2.80g/100g), Cooked Quinoa (2.80g/100g), Raw Banana (2.60g/100g). Standard reference basis: 100g.',
                         absorption: 'Resists enzymatic digestion in the stomach and small intestine; passes intact into the cecum and ascending colon.',
                         metabolism: 'Anaerobically fermented by colonic bacteria producing short-chain fatty acids (acetate, propionate, butyrate) which nourish colonocytes and regulate host metabolic signaling.',
                         interactionsHtml: [
@@ -9726,7 +9734,7 @@
                 return {
                     what: description || 'Essential dietary substrate participating in human physiological homeostasis and metabolic function.',
                     does: 'Participates in cellular maintenance, enzymatic cofactor reactions, and systemic physiological homeostasis across human tissues.',
-                    sources: 'Naturally distributed across verified whole food matrices. Standard canonical reference basis: 100g.',
+                    sources: 'Naturally distributed across whole food examples. Standard canonical reference basis: 100g.',
                     absorption: 'Absorbed across the intestinal brush border through specialized transport channels or passive paracellular diffusion, modulated by gastric pH and co-ingested matrix components.',
                     metabolism: 'Transported via systemic circulation, utilized for cellular function or stored under endocrine and enzymatic regulatory mechanisms.',
                     interactionsHtml: [
@@ -9800,7 +9808,7 @@
                                     '<span class="text-emerald-400">&rarr;</span>' +
                                     '</a>';
                             } else {
-                                pillsHtml += '<span class="text-[10px] font-scientific-mono bg-emerald-500/5 border border-emerald-500/20 text-emerald-300/80 px-2 py-0.5 rounded" title="Verified source assay reference (Standard basis 100g)">' + (self.escapeHtml ? self.escapeHtml(fs) : fs) + '</span>';
+                                pillsHtml += '<span class="text-[10px] font-scientific-mono bg-emerald-500/5 border border-emerald-500/20 text-emerald-300/80 px-2 py-0.5 rounded" title="Reference under review, per 100 g">' + (self.escapeHtml ? self.escapeHtml(fs) : fs) + '</span>';
                             }
                         });
                     }
@@ -10935,7 +10943,7 @@
                 }
 
                 if (countBadge) {
-                    countBadge.textContent = filtered.length + ' Audited ' + (filtered.length === 1 ? 'Entity' : 'Entities');
+                    countBadge.textContent = filtered.length + (filtered.length === 1 ? ' record' : ' records');
                 }
 
                 if (filtered.length === 0) {
@@ -10990,7 +10998,7 @@
                     // Status badge
                     var statusBadge = '';
                     if (isVerified) {
-                        statusBadge = '<span class="text-[10px] font-scientific-mono text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 rounded">Verified</span>';
+                        statusBadge = '<span class="text-[10px] font-scientific-mono text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 rounded">Internal review only</span>';
                     } else if (isUnpopulated) {
                         statusBadge = '<span class="text-[10px] font-scientific-mono text-amber-400 bg-amber-500/10 border border-amber-500/20 px-2 py-0.5 rounded">Pending Data</span>';
                     } else {
@@ -11355,7 +11363,7 @@
 
                 var statusBadge = '';
                 if (isVerified) {
-                    statusBadge = '<span class="text-xs font-scientific-mono text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-full font-semibold">Verified Canonical Record</span>';
+                    statusBadge = '<span class="text-xs font-scientific-mono text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-full font-semibold">Internal review only</span>';
                 } else if (isUnpopulated) {
                     statusBadge = '<span class="text-xs font-scientific-mono text-amber-400 bg-amber-500/10 border border-amber-500/20 px-2.5 py-1 rounded-full font-semibold">Pending Data — Unpopulated</span>';
                 } else {
@@ -11408,7 +11416,7 @@
                 if (nutrient.dietarySources && Array.isArray(nutrient.dietarySources.verifiedFoodSources) && nutrient.dietarySources.verifiedFoodSources.length > 0) {
                     verifiedFoodPillsHtml += '<div class="pt-2 border-t border-[var(--divider-color)] space-y-2">';
                     verifiedFoodPillsHtml += '  <div class="flex items-center justify-between text-[10px] font-scientific-mono uppercase tracking-wider text-[var(--text-tertiary)]">';
-                    verifiedFoodPillsHtml += '    <span>Standardized Assayed Matrices (USDA SR Legacy)</span>';
+                    verifiedFoodPillsHtml += '    <span>Food examples per 100 g</span>';
                     verifiedFoodPillsHtml += '    <span class="text-emerald-400">Click to Inspect Matrix</span>';
                     verifiedFoodPillsHtml += '  </div>';
                     verifiedFoodPillsHtml += '  <div class="flex flex-wrap gap-2">';
@@ -11422,7 +11430,7 @@
                             verifiedFoodPillsHtml += '<svg class="w-3 h-3 text-emerald-400/80 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>';
                             verifiedFoodPillsHtml += '</a>';
                         } else {
-                            verifiedFoodPillsHtml += '<span class="text-[11px] font-scientific-mono bg-emerald-500/5 border border-emerald-500/20 text-emerald-300/80 px-2 py-0.5 rounded" title="Verified source assay reference (Standard basis 100g)">' + escape(fs) + '</span>';
+                            verifiedFoodPillsHtml += '<span class="text-[11px] font-scientific-mono bg-emerald-500/5 border border-emerald-500/20 text-emerald-300/80 px-2 py-0.5 rounded" title="Reference under review, per 100 g">' + escape(fs) + '</span>';
                         }
                     });
                     verifiedFoodPillsHtml += '  </div></div>';
@@ -11560,7 +11568,7 @@
 
                 html += '    <div class="glass-primary mat-level-3 specular-card p-6 rounded-2xl space-y-3">';
                 html += '      <div class="flex items-center justify-between text-xs font-scientific-mono text-[var(--text-tertiary)] uppercase tracking-wider pb-2 border-b border-[var(--divider-color)]">';
-                html += '        <span>03 &middot; Verified Whole Food Sources</span>';
+                html += '        <span>03 &middot; Food examples under review</span>';
                 html += '        <span class="text-emerald-400 font-bold">USDA SR Legacy</span>';
                 html += '      </div>';
                 html += '      <p class="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">' + escape(detailData.sources) + '</p>';
@@ -12003,7 +12011,7 @@
                 });
 
                 if (countBadge) {
-                    countBadge.textContent = filtered.length + ' Audited ' + (filtered.length === 1 ? 'Entity' : 'Entities');
+                    countBadge.textContent = filtered.length + (filtered.length === 1 ? ' record' : ' records');
                 }
 
                 if (filtered.length === 0) {
@@ -12037,7 +12045,7 @@
                     html += '  <div class="space-y-3">';
                     html += '    <div class="flex items-center justify-between gap-2">';
                     html += '      <span class="text-[10px] font-scientific-mono text-emerald-400 uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20">' + food.foodCategory + '</span>';
-                    html += '      <span class="text-[10px] text-[var(--text-tertiary)] font-scientific-mono">FDC ID ' + fdcId + '</span>';
+                    html += '      <span class="text-[10px] text-[var(--text-tertiary)] font-scientific-mono">Under review · FDC ' + fdcId + '</span>';
                     html += '    </div>';
                     html += '    <div>';
                     html += '      <h4 class="font-editorial-serif text-lg font-bold text-[var(--text-primary)] hover:text-emerald-400 transition-colors">' + (food.commonName || food.canonicalName) + '</h4>';
@@ -12123,7 +12131,7 @@
                     bHtml += '<div class="p-3.5 rounded-xl bg-sky-500/10 border border-sky-500/30 flex items-center justify-between text-xs text-sky-200" role="status">';
                     bHtml += '  <div class="flex items-center gap-2">';
                     bHtml += '    <span class="w-2 h-2 rounded-full bg-sky-400 shrink-0"></span>';
-                    bHtml += '    <span>Referenced as verified whole-food source in <strong class="text-white">' + (self.escapeHtml ? self.escapeHtml(origNutName) : origNutName) + '</strong></span>';
+                    bHtml += '    <span>Referenced as a food example in <strong class="text-white">' + (self.escapeHtml ? self.escapeHtml(origNutName) : origNutName) + '</strong></span>';
                     bHtml += '  </div>';
                     bHtml += '  <a href="' + origNutHash + '" onclick="window.veraApp && window.veraApp.navigateToNutrientRoute(\'' + origNutId + '\'); return false;" class="text-xs font-scientific-mono text-sky-400 hover:text-white underline font-bold flex items-center gap-1 shrink-0">';
                     bHtml += '    <span>&larr; Return to ' + (self.escapeHtml ? self.escapeHtml(origNutName) : origNutName) + '</span>';
@@ -12135,10 +12143,10 @@
                 bHtml += '<div class="p-4 rounded-xl mat-level-5 surface-solid border border-amber-500/25 text-xs text-amber-200/90 leading-relaxed space-y-1.5">';
                 bHtml += '  <div class="flex items-center gap-2 font-bold font-scientific-mono text-amber-400 uppercase tracking-wider text-[10px]">';
                 bHtml += '    <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>';
-                bHtml += '    Scientific Safety Boundary Notice';
+                bHtml += '    Research preview · under review';
                 bHtml += '  </div>';
                 bHtml += '  <p class="text-[11px] text-[var(--text-secondary)]">';
-                bHtml += '    Food composition data records analytical chemistry contents. VERA strictly isolates nutrient composition from clinical recommendations. This dataset contains zero clinical treatment claims, disease prevention claims, therapeutic dosages, or medical requirements.';
+                bHtml += '    Check source identity, preparation and units before reusing these estimates. This preview is for education only.';
                 bHtml += '  </p>';
                 bHtml += '</div>';
 
@@ -12244,10 +12252,10 @@
                 if (microKeys.length > 0) {
                     bHtml += '<div class="p-5 rounded-xl mat-level-5 surface-solid border border-[var(--mat-level-5-border)] space-y-3">';
                     bHtml += '  <div class="flex items-center justify-between">';
-                    bHtml += '    <span class="text-[10px] font-bold uppercase tracking-wider text-sky-400 block font-scientific-mono">02 · Authoritative Reported Micronutrients</span>';
+                    bHtml += '    <span class="text-[10px] font-bold uppercase tracking-wider text-sky-400 block font-scientific-mono">02 · Estimated micronutrients</span>';
                     bHtml += '    <span class="text-[10px] font-scientific-mono text-[var(--text-tertiary)]">Click nutrient name for canonical profile</span>';
                     bHtml += '  </div>';
-                    bHtml += '  <h4 class="font-editorial-serif font-bold text-base text-[var(--text-primary)]">Laboratory Assay Mineral &amp; Electrolyte Profile</h4>';
+                    bHtml += '  <h4 class="font-editorial-serif font-bold text-base text-[var(--text-primary)]">Mineral and electrolyte estimates</h4>';
                     bHtml += '  <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-1">';
                     microKeys.forEach(function(k) {
                         var m = micros[k];
@@ -12279,95 +12287,12 @@
 
                 // Section 3: Provenance, Attribution & Data Quality (Phase 5 Evidence Governance)
                 var prov = food.provenance || {};
-                var conf = food.confidence || {};
-                var eTier = prov.evidenceTier || 'needs_review';
-                var dMethod = prov.derivationMethod || 'transcription';
-
-                var tierTitle = 'Food Composition Provenance';
-                var badgeColor = 'bg-purple-950/80 text-purple-300 border-purple-800/50';
-                var badgeLabel = 'NEEDS REVIEW';
-
-                if (eTier === 'laboratory_verified') {
-                    tierTitle = 'Official Laboratory Composition Provenance';
-                    badgeColor = 'bg-emerald-950/80 text-emerald-300 border-emerald-800/50';
-                    badgeLabel = 'LABORATORY VERIFIED';
-                } else if (eTier === 'reproducible_calculation') {
-                    tierTitle = 'Calculated Preparation Yield Composition';
-                    badgeColor = 'bg-teal-950/80 text-teal-300 border-teal-800/50';
-                    badgeLabel = 'CALCULATED YIELD';
-                } else if (eTier === 'recipe_estimate') {
-                    tierTitle = 'Standardized Recipe Formulation Estimate';
-                    badgeColor = 'bg-amber-950/80 text-amber-300 border-amber-800/50';
-                    badgeLabel = 'RECIPE ESTIMATE';
-                } else if (eTier === 'provisional_estimate') {
-                    tierTitle = 'Provisional Recipe Estimate (Unreconciled)';
-                    badgeColor = 'bg-rose-950/80 text-rose-300 border-rose-800/50';
-                    badgeLabel = 'PROVISIONAL ESTIMATE';
-                } else if (eTier === 'literature_transcribed') {
-                    tierTitle = 'Published Composition Literature';
-                    badgeColor = 'bg-blue-950/80 text-blue-300 border-blue-800/50';
-                    badgeLabel = 'LITERATURE TRANSCRIBED';
-                }
-
-                var displayAttr = prov.attribution;
-                if (!displayAttr) {
-                    var sId = prov.sourceId || food.sourceIdentifier;
-                    var idPart = sId ? (' (' + sId + ')') : '';
-
-                    if (eTier === 'needs_review') {
-                        var reviewDb = prov.sourceDatabase || food.source;
-                        if (reviewDb) {
-                            displayAttr = 'Unresolved source reference: ' + reviewDb + idPart + ' (pending primary source disambiguation)';
-                        } else {
-                            displayAttr = 'Source attribution unresolved pending primary source disambiguation';
-                        }
-                    } else if (eTier === 'reproducible_calculation') {
-                        var rawDb = food.source || prov.sourceDatabase;
-                        if (rawDb) {
-                            displayAttr = 'Raw ingredient source reference: ' + rawDb + idPart + ' (preparation derived via ' + dMethod.replace(/_/g, ' ') + ')';
-                        } else {
-                            displayAttr = 'Calculated yield model from unrecorded raw source reference';
-                        }
-                    } else {
-                        var knownDb = food.source || prov.sourceDatabase;
-                        if (knownDb) {
-                            displayAttr = 'Source reference: ' + knownDb + idPart;
-                        } else if (sId) {
-                            displayAttr = 'Source reference identifier: ' + sId;
-                        } else {
-                            displayAttr = 'Source attribution not recorded';
-                        }
-                    }
-                }
-
-                var analyticalBasisText = '';
-                if (eTier === 'laboratory_verified') {
-                    analyticalBasisText = conf.basis || 'Direct chemical laboratory analytical assay';
-                } else if (eTier === 'literature_transcribed') {
-                    if (conf.basis && conf.basis.toLowerCase().includes('transcription')) {
-                        analyticalBasisText = conf.basis;
-                    } else {
-                        analyticalBasisText = 'Published reference entry transcription (no independent laboratory assay of this preparation state)';
-                    }
-                } else if (eTier === 'reproducible_calculation') {
-                    if (conf.basis && (conf.basis.toLowerCase().includes('calculated') || conf.basis.toLowerCase().includes('derived') || conf.basis.toLowerCase().includes('yield'))) {
-                        analyticalBasisText = conf.basis;
-                    } else {
-                        analyticalBasisText = 'Calculated via ' + dMethod.replace(/_/g, ' ') + ' from raw ingredient baseline; prepared food not directly assayed';
-                    }
-                } else if (eTier === 'recipe_estimate') {
-                    analyticalBasisText = conf.basis || 'Standardized composite culinary recipe formulation; not laboratory assayed';
-                } else if (eTier === 'provisional_estimate') {
-                    analyticalBasisText = conf.basis || 'Provisional culinary recipe estimate; unassayed';
-                } else if (eTier === 'needs_review') {
-                    if (conf.basis && (conf.basis.toLowerCase().includes('unresolved') || conf.basis.toLowerCase().includes('pending') || conf.basis.toLowerCase().includes('dual') || conf.basis.toLowerCase().includes('review'))) {
-                        analyticalBasisText = conf.basis;
-                    } else {
-                        analyticalBasisText = 'Dual source attribution pending disambiguation; analytical basis not independently established';
-                    }
-                } else {
-                    analyticalBasisText = conf.basis || 'Analytical basis not independently established';
-                }
+                var tierTitle = 'Food composition estimate';
+                var badgeColor = 'text-amber-400 border-amber-500/30';
+                var badgeLabel = 'UNDER REVIEW';
+                var displayAttr = 'USDA FoodData Central, SR Legacy. The match and values are being checked.';
+                var analyticalBasisText = prov.derivationMethod === 'hydration_yield_model'
+                    ? 'Modelled from a yield estimate' : 'Reported per 100 g, pending source review';
 
                 bHtml += '<div class="p-5 rounded-xl mat-level-5 surface-solid border border-[var(--mat-level-5-border)] space-y-3">';
                 bHtml += '  <div class="flex items-center justify-between gap-2">';
@@ -12377,27 +12302,15 @@
                 bHtml += '  <h4 class="font-editorial-serif font-bold text-base text-[var(--text-primary)]">' + tierTitle + '</h4>';
                 bHtml += '  <div class="space-y-2 text-xs text-[var(--text-secondary)]">';
                 bHtml += '    <p><strong>Primary Database:</strong> ' + (prov.sourceDatabase || food.source || 'Source attribution not recorded') + (prov.sourceType ? (' (' + prov.sourceType + ')') : '') + '</p>';
-                bHtml += '    <p><strong>Source Identifier:</strong> <span class="font-scientific-mono text-emerald-400 font-bold">' + (prov.sourceId || food.sourceIdentifier || 'N/A') + '</span> &middot; NDB No: <span class="font-scientific-mono text-[var(--text-primary)]">' + (prov.ndbNumber || 'N/A') + '</span></p>';
+                bHtml += '    <p>Source under review · FDC ' + self.escapeHtml(prov.sourceId) + '</p>';
                 bHtml += '    <p><strong>Attribution:</strong> ' + displayAttr + '</p>';
                 if (prov.releaseVersion || prov.acquisitionDate) {
                     bHtml += '    <p><strong>Release Version:</strong> ' + (prov.releaseVersion || 'Unspecified release') + (prov.acquisitionDate ? (' &middot; Acquisition Date: ' + prov.acquisitionDate) : '') + '</p>';
                 }
                 bHtml += '    <div class="pt-2 border-t border-[var(--divider-color)] grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px] font-scientific-mono">';
                 bHtml += '      <div><strong>Analytical Basis:</strong> ' + analyticalBasisText + '</div>';
-                bHtml += '      <div><strong>Assay Confidence:</strong> <span class="text-emerald-400 font-bold">' + (conf.rating ? conf.rating.toUpperCase() : 'MODERATE') + '</span></div>';
-                bHtml += '      <div><strong>Evidence Tier:</strong> ' + eTier.toUpperCase() + '</div>';
                 bHtml += '      <div><strong>Reference Standard:</strong> 100 g edible portion</div>';
                 bHtml += '    </div>';
-                if (eTier === 'provisional_estimate') {
-                    bHtml += '    <div class="mt-2 p-2.5 rounded-lg bg-rose-950/40 border border-rose-800/40 text-[11px] text-rose-300">';
-                    bHtml += '      <strong>Notice:</strong> This entry is a provisional culinary recipe estimate. Nutrient values are practical approximations for personal tracking and have not been laboratory analyzed.';
-                    bHtml += '    </div>';
-                }
-                if (food.notes) {
-                    bHtml += '    <div class="pt-2 text-[11px] text-[var(--text-tertiary)] italic">';
-                    bHtml += '      <strong>Audit Notes:</strong> ' + food.notes;
-                    bHtml += '    </div>';
-                }
                 bHtml += '  </div>';
                 bHtml += '</div>';
 
@@ -12554,7 +12467,7 @@
 
             loadFoodLog: function() {
                 try {
-                    if (typeof localStorage === 'undefined') return;
+                    if (typeof localStorage === 'undefined') throw new Error('Storage unavailable');
                     var raw = localStorage.getItem('VERA_PREVIEW_FOOD_LOG_V1');
                     if (!raw) {
                         this.foodLogEntries = [];
@@ -12698,24 +12611,50 @@
                     this.foodLogEntries = validEntries;
                 } catch (e) {
                     console.warn('Unhandled exception in loadFoodLog:', e);
+                    this.storageSaveBlocked = true;
+                    this.storageNotice = {type: 'error', title: 'Journal unavailable', message: 'Reading saved data failed. Writes are blocked to protect the existing journal.'};
                     this.foodLogEntries = [];
                 }
             },
 
+            // A write failure must not look like a durable change. Keep the session
+            // recoverable without overwriting an unreadable or blocked journal.
             saveFoodLog: function() {
-                if (this.storageSaveBlocked) {
-                    console.warn('VERA Storage Protection: saveFoodLog blocked because quarantine preservation of corrupted raw data failed. Destructive overwrite prevented.');
-                    return false;
-                }
-                try {
-                    if (typeof localStorage !== 'undefined') {
+                var saved = false;
+                if (!this.storageSaveBlocked) {
+                    try {
                         localStorage.setItem('VERA_PREVIEW_FOOD_LOG_V1', JSON.stringify(this.foodLogEntries));
-                        return true;
+                        saved = true;
+                    } catch (e) {
+                        console.warn('Journal write failed', e.name);
                     }
-                } catch (e) {
-                    console.warn('Could not save VERA_PREVIEW_FOOD_LOG_V1:', e);
                 }
-                return false;
+                this.hasUnsavedJournal = !saved;
+                var warning = document.getElementById('journal-save-warning');
+                if (warning) {
+                    warning.hidden = saved;
+                    if (!saved) warning.scrollIntoView?.({ block: 'nearest' });
+                    var retry = warning.querySelector('button');
+                    if (retry) retry.hidden = Boolean(this.storageSaveBlocked);
+                }
+                return saved;
+            },
+
+            downloadJournal: function() {
+                var copy = { version: '0.1.1', entries: this.foodLogEntries.map(function(entry) {
+                    return Object.assign({}, entry, {
+                        reviewStatus: window.VERA_CANONICAL_NUTRITION_STORE.isWithdrawn(entry.foodId)
+                            ? 'withdrawn' : 'needs_review'
+                    });
+                }) };
+                var url = URL.createObjectURL(new Blob([JSON.stringify(copy, null, 2)], {type:'application/json'}));
+                var a = document.createElement('a');
+                a.download = 'VERA-journal-' + this.getTodayDateString() + '.json';
+                a.href = url;
+                document.body.appendChild(a);
+                a.click();
+                a.remove();
+                setTimeout(function() { URL.revokeObjectURL(url); }, 30000);
             },
 
             setFoodLogDate: function(dateStr) {
@@ -13240,7 +13179,7 @@
                     shortLabel: 'pc',
                     portionBasis: 'standard_reference_measure',
                     portionSource: 'USDA SR Legacy 173424',
-                    nutrientEvidenceTier: 'laboratory_verified',
+                    nutrientEvidenceTier: 'needs_review',
                     source: 'USDA SR Legacy 173424'
                 },
                 'VERA:food:egg_whole_raw': {
@@ -13249,17 +13188,8 @@
                     shortLabel: 'pc',
                     portionBasis: 'standard_reference_measure',
                     portionSource: 'USDA SR Legacy 171287',
-                    nutrientEvidenceTier: 'laboratory_verified',
+                    nutrientEvidenceTier: 'needs_review',
                     source: 'USDA SR Legacy 171287'
-                },
-                'VERA:food:egg_white_boiled': {
-                    grams: 33,
-                    label: 'Piece / Egg White (33g)',
-                    shortLabel: 'pc',
-                    portionBasis: 'standard_reference_measure',
-                    portionSource: 'USDA SR Legacy 172184',
-                    nutrientEvidenceTier: 'laboratory_verified',
-                    source: 'USDA SR Legacy 172184'
                 },
                 'VERA:food:bread_whole_wheat': {
                     grams: 32,
@@ -13267,7 +13197,7 @@
                     shortLabel: 'slc',
                     portionBasis: 'standard_reference_measure',
                     portionSource: 'USDA SR Legacy 172688',
-                    nutrientEvidenceTier: 'laboratory_verified',
+                    nutrientEvidenceTier: 'needs_review',
                     source: 'USDA SR Legacy 172688'
                 },
                 'VERA:food:cheese_cheddar': {
@@ -13276,7 +13206,7 @@
                     shortLabel: 'slc',
                     portionBasis: 'standard_reference_measure',
                     portionSource: 'USDA SR Legacy 173414',
-                    nutrientEvidenceTier: 'laboratory_verified',
+                    nutrientEvidenceTier: 'needs_review',
                     source: 'USDA SR Legacy 173414'
                 },
                 'VERA:food:ground_beef_90_10_cooked': {
@@ -13285,7 +13215,7 @@
                     shortLabel: 'patty',
                     portionBasis: 'standard_reference_measure',
                     portionSource: 'USDA SR Legacy 171793',
-                    nutrientEvidenceTier: 'laboratory_verified',
+                    nutrientEvidenceTier: 'needs_review',
                     source: 'USDA SR Legacy 171793'
                 },
 
@@ -13295,7 +13225,6 @@
             VERIFIED_PIECE_CONVERSIONS: {
                 'VERA:food:egg_whole_hard_boiled': { grams: 50, label: 'Piece / Large Egg (50g)', source: 'USDA SR Legacy 173424' },
                 'VERA:food:egg_whole_raw': { grams: 50, label: 'Piece / Large Egg (50g)', source: 'USDA SR Legacy 171287' },
-                'VERA:food:egg_white_boiled': { grams: 33, label: 'Piece / Egg White (33g)', source: 'USDA SR Legacy 172184' },
                 'VERA:food:bread_whole_wheat': { grams: 32, label: 'Slice (32g)', source: 'USDA SR Legacy 172688' },
                 'VERA:food:cheese_cheddar': { grams: 28, label: 'Slice (28g)', source: 'USDA SR Legacy 173414' },
                 'VERA:food:ground_beef_90_10_cooked': { grams: 85, label: 'Patty (85g)', source: 'USDA SR Legacy 171793' }
@@ -13326,7 +13255,7 @@
                 if (table && table[food.id]) {
                     var kp = table[food.id];
                     var pBasis = kp.portionBasis || (kp.evidenceTier === 'provisional_estimate' ? 'provisional_estimate' : (kp.evidenceTier === 'reproducible_calculation' ? 'reproducible_calculation' : 'standard_reference_measure'));
-                    var nTier = kp.nutrientEvidenceTier || (food.provenance && food.provenance.evidenceTier) || (pBasis === 'provisional_estimate' ? 'provisional_estimate' : 'laboratory_verified');
+                    var nTier = kp.nutrientEvidenceTier || (food.provenance && food.provenance.evidenceTier) || 'needs_review';
                     units.push({
                         id: 'piece',
                         label: kp.label,
@@ -13482,6 +13411,7 @@
                 }
 
                 var entry = (this.foodLogEntries || []).find(function(e) { return e.id === entryId; });
+                if (entry && window.VERA_CANONICAL_NUTRITION_STORE.isWithdrawn(entry.foodId)) return null;
                 if (!entry) return null;
 
                 var store = window.VERA_CANONICAL_NUTRITION_STORE;
@@ -13554,6 +13484,7 @@
                     return null;
                 }
                 var entry = (this.foodLogEntries || []).find(function(e) { return e.id === entryId; });
+                if (entry && window.VERA_CANONICAL_NUTRITION_STORE.isWithdrawn(entry.foodId)) return null;
                 if (!entry) return null;
 
                 var gramsPerUnit = (typeof entry.unitGrams === 'number' && entry.unitGrams > 0) ? entry.unitGrams : 1;
@@ -13598,6 +13529,8 @@
                 });
 
                 var store = window.VERA_CANONICAL_NUTRITION_STORE;
+                var allCount = entries.length;
+                entries = entries.filter(function(e) { return !store.isWithdrawn(e.foodId); });
                 var totals = {
                     energy: 0,
                     protein: 0,
@@ -13677,6 +13610,7 @@
 
                 return {
                     date: curDate,
+                    excludedEntries: allCount - entries.length,
                     totalEntries: entries.length,
                     macros: {
                         energyKcal: Math.round(totals.energy),
@@ -13727,7 +13661,7 @@
                 var self = this;
                 var daily = this.calculateDailyTotals(curDate);
                 var macros = daily.macros;
-                var entries = (this.foodLogEntries || []).filter(function(e) { return e.date === curDate; });
+                var entries = (this.foodLogEntries || []).filter(function(e) { return e.date === curDate && !window.VERA_CANONICAL_NUTRITION_STORE.isWithdrawn(e.foodId); });
                 var totalEntries = entries.length;
 
                 // Format active date nicely: "Wed, Oct 14, 2026"
@@ -13753,16 +13687,13 @@
                 var carbMatrixText = carbSources.length > 0 ? Array.from(new Set(carbSources)).slice(0, 3).join(', ') : 'No carbohydrate sources logged';
                 var fatMatrixText = fatSources.length > 0 ? Array.from(new Set(fatSources)).slice(0, 3).join(', ') : 'No lipid sources logged';
 
-                // Energy guideline reference (DRI benchmark ~2,000 kcal context, target unconfigured unless set)
-                var energyTargetText = 'Target not set';
-                var energyPct = Math.min(100, Math.round((macros.energyKcal / 2000) * 100));
-                var proteinPct = Math.min(100, Math.round((macros.proteinG / 56) * 100));
-                var carbsPct = Math.min(100, Math.round((macros.carbsG / 130) * 100));
-                var fatPct = Math.min(100, Math.round((macros.fatG / 65) * 100));
-                var fiberPct = Math.min(100, Math.round((macros.fiberG / 28) * 100));
 
                 var h = '';
 
+                if (daily.excludedEntries) {
+                    h += '<p class="review-note caution">Partial totals · ' + daily.excludedEntries +
+                        (daily.excludedEntries === 1 ? ' withdrawn entry' : ' withdrawn entries') + ' excluded. Open Food Log to review the saved amounts.</p>';
+                }
                 // A. CAPSULE OPERATIONAL TELEMETRY RIBBON
                 h += '<div class="overview-capsule-ribbon flex flex-wrap items-center justify-between gap-4">';
                 h += '  <div class="flex items-center gap-3">';
@@ -13770,7 +13701,7 @@
                 h += '    <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3">';
                 h += '      <span class="text-sm font-bold text-[var(--text-primary)]">Nutrition Intelligence &amp; Bioavailability Workspace</span>';
                 h += '      <span class="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-[var(--text-tertiary)]"></span>';
-                h += '      <span class="text-[10px] font-scientific-mono text-[var(--text-tertiary)] uppercase tracking-wider">VERA Core v2.0 &middot; Empirical Substrates</span>';
+                h += '      <span class="text-[10px] font-scientific-mono text-[var(--text-tertiary)] uppercase tracking-wider">Preview v0.1.1 &middot; Under review</span>';
                 h += '    </div>';
                 h += '  </div>';
                 h += '  <div class="flex items-center flex-wrap gap-2">';
@@ -13780,11 +13711,6 @@
                 h += '      <span class="font-medium">' + formattedDate + '</span>';
                 h += '      <button onclick="window.veraApp.navigateFoodLogDate(1)" class="hover:text-sky-400 px-1 font-bold transition-colors" title="Next Day">&rarr;</button>';
                 h += '      <button onclick="window.veraApp.goToTodayFoodLog()" class="ml-1 text-[10px] text-sky-400 hover:underline">Today</button>';
-                h += '    </div>';
-                // Profile target pill
-                h += '    <div class="flex items-center gap-1.5 bg-[var(--mat-level-4-bg)] border border-[var(--mat-level-4-border)] px-3 py-1.5 rounded-full text-xs text-[var(--text-secondary)] font-scientific-mono">';
-                h += '      <span class="w-2 h-2 rounded-full ' + (totalEntries > 0 ? 'bg-emerald-400' : 'bg-slate-500') + '"></span>';
-                h += '      <span>' + energyTargetText + ' &middot; DRI Reference Guideline</span>';
                 h += '    </div>';
                 // Database pill
                 h += '    <div class="hidden lg:flex items-center gap-1.5 bg-[var(--mat-level-4-bg)] border border-[var(--mat-level-4-border)] px-3 py-1.5 rounded-full text-xs text-[var(--text-tertiary)] font-scientific-mono">';
@@ -13798,9 +13724,9 @@
                 h += '  <div class="flex items-center justify-between px-1">';
                 h += '    <div class="flex items-center gap-2">';
                 h += '      <div class="w-2.5 h-2.5 rounded-full bg-sky-400"></div>';
-                h += '      <h2 class="font-editorial-serif text-xl sm:text-2xl font-bold text-[var(--text-primary)]">Substrate Kinetics &amp; Energy Dynamics</h2>';
+                h += '      <h2 class="font-editorial-serif text-xl sm:text-2xl font-bold text-[var(--text-primary)]">Logged energy and nutrients</h2>';
                 h += '    </div>';
-                h += '    <span class="text-xs font-scientific-mono text-[var(--text-tertiary)] hidden sm:inline">Active Journal Synthesis</span>';
+                h += '    <span class="text-xs font-scientific-mono text-[var(--text-tertiary)] hidden sm:inline">Estimated totals · under review</span>';
                 h += '  </div>';
 
                 // 4 Floating Macro Cards Grid
@@ -13816,16 +13742,6 @@
                 h += '        <div class="flex items-baseline gap-1.5 mt-2">';
                 h += '          <span class="font-scientific-mono text-2xl sm:text-3xl font-bold text-[var(--text-primary)]">' + macros.energyKcal.toLocaleString() + '</span>';
                 h += '          <span class="text-xs font-scientific-mono text-[var(--text-secondary)]">kcal</span>';
-                h += '        </div>';
-                h += '        <div class="text-[11px] font-scientific-mono text-[var(--text-tertiary)] mt-1">' + energyTargetText + '</div>';
-                h += '      </div>';
-                h += '      <div class="my-4">';
-                h += '        <div class="w-full h-2 bg-[var(--mat-level-4-bg)] rounded-full overflow-hidden border border-[var(--mat-level-4-border)]">';
-                h += '          <div class="h-full bg-gradient-to-r from-sky-400 to-cyan-400 rounded-full transition-all duration-500" style="width: ' + energyPct + '%;"></div>';
-                h += '        </div>';
-                h += '        <div class="flex justify-between items-center text-[10px] font-scientific-mono text-[var(--text-secondary)] mt-1.5">';
-                h += '          <span>Ref. ~2,000 kcal (General Model)</span>';
-                h += '          <span class="text-sky-400 font-semibold">' + energyPct + '% standard trajectory</span>';
                 h += '        </div>';
                 h += '      </div>';
                 h += '      <div class="pt-2 border-t border-[var(--mat-level-4-border)] flex items-center justify-between text-[11px]">';
@@ -13843,18 +13759,9 @@
                 h += '        </div>';
                 h += '        <div class="flex items-baseline gap-1.5 mt-2">';
                 h += '          <span class="font-scientific-mono text-2xl sm:text-3xl font-bold text-[var(--text-primary)]">' + macros.proteinG.toFixed(1) + '</span>';
-                h += '          <span class="text-xs font-scientific-mono text-[var(--text-secondary)]">g / ~56g RDA Ref</span>';
+                h += '          <span class="text-xs font-scientific-mono text-[var(--text-secondary)]">g</span>';
                 h += '        </div>';
                 h += '        <div class="text-[11px] font-scientific-mono text-[var(--text-tertiary)] mt-1">' + (daily.macroPercentages ? daily.macroPercentages.proteinPct + '% of macronutrient energy' : '') + '</div>';
-                h += '      </div>';
-                h += '      <div class="my-4">';
-                h += '        <div class="w-full h-2 bg-[var(--mat-level-4-bg)] rounded-full overflow-hidden border border-[var(--mat-level-4-border)]">';
-                h += '          <div class="h-full bg-emerald-400 rounded-full transition-all duration-500" style="width: ' + proteinPct + '%;"></div>';
-                h += '        </div>';
-                h += '        <div class="flex justify-between items-center text-[10px] font-scientific-mono text-[var(--text-secondary)] mt-1.5">';
-                h += '          <span>Reference Concordance</span>';
-                h += '          <span class="text-emerald-400 font-semibold">' + proteinPct + '% RDA (Adult Ref)</span>';
-                h += '        </div>';
                 h += '      </div>';
                 h += '      <div class="pt-2 border-t border-[var(--mat-level-4-border)] text-[11px] text-[var(--text-secondary)] truncate" title="' + self.escapeHtml(proteinMatrixText) + '">';
                 h += '        <span class="text-[var(--text-tertiary)]">Matrix:</span> <span class="font-medium text-[var(--text-primary)]">' + self.escapeHtml(proteinMatrixText) + '</span>';
@@ -13870,18 +13777,9 @@
                 h += '        </div>';
                 h += '        <div class="flex items-baseline gap-1.5 mt-2">';
                 h += '          <span class="font-scientific-mono text-2xl sm:text-3xl font-bold text-[var(--text-primary)]">' + macros.carbsG.toFixed(1) + '</span>';
-                h += '          <span class="text-xs font-scientific-mono text-[var(--text-secondary)]">g / ~130g RDA Ref</span>';
+                h += '          <span class="text-xs font-scientific-mono text-[var(--text-secondary)]">g</span>';
                 h += '        </div>';
                 h += '        <div class="text-[11px] font-scientific-mono text-[var(--text-tertiary)] mt-1">' + (daily.macroPercentages ? daily.macroPercentages.carbsPct + '% of macronutrient energy' : '') + '</div>';
-                h += '      </div>';
-                h += '      <div class="my-4">';
-                h += '        <div class="w-full h-2 bg-[var(--mat-level-4-bg)] rounded-full overflow-hidden border border-[var(--mat-level-4-border)]">';
-                h += '          <div class="h-full bg-amber-400 rounded-full transition-all duration-500" style="width: ' + carbsPct + '%;"></div>';
-                h += '        </div>';
-                h += '        <div class="flex justify-between items-center text-[10px] font-scientific-mono text-[var(--text-secondary)] mt-1.5">';
-                h += '          <span>Reference Concordance</span>';
-                h += '          <span class="text-amber-400 font-semibold">' + carbsPct + '% RDA (Brain Glucose Ref)</span>';
-                h += '        </div>';
                 h += '      </div>';
                 h += '      <div class="pt-2 border-t border-[var(--mat-level-4-border)] text-[11px] text-[var(--text-secondary)] truncate" title="' + self.escapeHtml(carbMatrixText) + '">';
                 h += '        <span class="text-[var(--text-tertiary)]">Matrix:</span> <span class="font-medium text-[var(--text-primary)]">' + self.escapeHtml(carbMatrixText) + '</span>';
@@ -13897,18 +13795,9 @@
                 h += '        </div>';
                 h += '        <div class="flex items-baseline gap-1.5 mt-2">';
                 h += '          <span class="font-scientific-mono text-2xl sm:text-3xl font-bold text-[var(--text-primary)]">' + macros.fatG.toFixed(1) + '</span>';
-                h += '          <span class="text-xs font-scientific-mono text-[var(--text-secondary)]">g / ~65g AMDR Ref</span>';
+                h += '          <span class="text-xs font-scientific-mono text-[var(--text-secondary)]">g</span>';
                 h += '        </div>';
                 h += '        <div class="text-[11px] font-scientific-mono text-[var(--text-tertiary)] mt-1">' + (daily.macroPercentages ? daily.macroPercentages.fatPct + '% of macronutrient energy' : '') + '</div>';
-                h += '      </div>';
-                h += '      <div class="my-4">';
-                h += '        <div class="w-full h-2 bg-[var(--mat-level-4-bg)] rounded-full overflow-hidden border border-[var(--mat-level-4-border)]">';
-                h += '          <div class="h-full bg-cyan-400 rounded-full transition-all duration-500" style="width: ' + fatPct + '%;"></div>';
-                h += '        </div>';
-                h += '        <div class="flex justify-between items-center text-[10px] font-scientific-mono text-[var(--text-secondary)] mt-1.5">';
-                h += '          <span>Reference Concordance</span>';
-                h += '          <span class="text-cyan-400 font-semibold">' + fatPct + '% AMDR Midpoint (30% at 2k kcal)</span>';
-                h += '        </div>';
                 h += '      </div>';
                 h += '      <div class="pt-2 border-t border-[var(--mat-level-4-border)] text-[11px] text-[var(--text-secondary)] truncate" title="' + self.escapeHtml(fatMatrixText) + '">';
                 h += '        <span class="text-[var(--text-tertiary)]">Matrix:</span> <span class="font-medium text-[var(--text-primary)]">' + self.escapeHtml(fatMatrixText) + '</span>';
@@ -13925,16 +13814,8 @@
                 h += '        <div class="w-9 h-9 rounded-full bg-emerald-500/15 text-emerald-400 flex items-center justify-center font-bold text-base">&#127806;</div>';
                 h += '        <div>';
                 h += '          <div class="font-bold text-sm text-[var(--text-primary)]">Dietary Fibre Matrix</div>';
-                h += '          <div class="text-xs font-scientific-mono text-[var(--text-secondary)]">' + macros.fiberG.toFixed(1) + ' g logged &middot; ~28.0 g Adequate Intake (AI) Benchmark</div>';
+                h += '          <div class="text-xs font-scientific-mono text-[var(--text-secondary)]">' + macros.fiberG.toFixed(1) + ' g logged</div>';
                 h += '        </div>';
-                h += '      </div>';
-                h += '      <div class="flex items-center gap-3">';
-                h += '        <div class="w-24 h-2 bg-[var(--mat-level-4-bg)] rounded-full overflow-hidden hidden sm:block border border-[var(--mat-level-4-border)]">';
-                h += '          <div class="h-full bg-emerald-400 rounded-full" style="width: ' + fiberPct + '%;"></div>';
-                h += '        </div>';
-                h += '        <span class="badge-glass px-2.5 py-1 rounded-full text-xs font-scientific-mono ' + (macros.fiberG >= 28 ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30' : (macros.fiberG > 0 ? 'bg-sky-500/15 text-sky-300 border border-sky-500/30' : 'bg-slate-500/10 text-slate-400')) + '">';
-                h += macros.fiberG >= 28 ? 'Meets AI Guideline' : (macros.fiberG > 0 ? fiberPct + '% of AI Benchmark' : 'No Fibre Logged');
-                h += '        </span>';
                 h += '      </div>';
                 h += '    </div>';
 
@@ -13944,7 +13825,7 @@
                 h += '        <div class="w-9 h-9 rounded-full bg-sky-500/15 text-sky-400 flex items-center justify-center font-bold text-base">&#128214;</div>';
                 h += '        <div>';
                 h += '          <div class="font-bold text-sm text-[var(--text-primary)]">Analytical Food Journal</div>';
-                h += '          <div class="text-xs font-scientific-mono text-[var(--text-secondary)]">' + totalEntries + ' verified items recorded for ' + formattedDate + '</div>';
+                h += '          <div class="text-xs font-scientific-mono text-[var(--text-secondary)]">' + totalEntries + (totalEntries === 1 ? ' item included for ' : ' items included for ') + formattedDate + '</div>';
                 h += '        </div>';
                 h += '      </div>';
                 h += '      <div class="flex items-center gap-2">';
@@ -13962,8 +13843,8 @@
                 h += '    <div class="flex items-center gap-3">';
                 h += '      <div class="w-9 h-9 rounded-full bg-sky-500/15 text-sky-400 flex items-center justify-center font-bold text-sm font-scientific-mono">&micro;</div>';
                 h += '      <div>';
-                h += '        <h3 class="font-editorial-serif text-lg font-bold text-[var(--text-primary)]">Micronutrient Biomarker Intelligence</h3>';
-                h += '        <p class="text-xs text-[var(--text-secondary)]">Assay coverage &amp; DRI concordance with preparation-adjusted bioavailability metrics</p>';
+                h += '        <h3 class="font-editorial-serif text-lg font-bold text-[var(--text-primary)]">Micronutrient estimates</h3>';
+                h += '        <p class="text-xs text-[var(--text-secondary)]">Known subtotals only. Missing values are excluded.</p>';
                 h += '      </div>';
                 h += '    </div>';
                 h += '    <div class="flex items-center gap-2">';
@@ -13971,37 +13852,26 @@
                 h += '    </div>';
                 h += '  </div>';
 
-                // Define 8 tracked key micronutrients with their canonical slugs and DRI targets
+                // Route slugs and food composition keys differ for some vitamins.
                 var trackedMicros = [
-                    { symbol: 'Fe', slug: 'iron', name: 'Iron (Fe, Total)', cat: 'Bioavailable Haem + Non-Haem', targetVal: 18, unit: 'mg', driLabel: '18.0 mg RDA (Premenopausal Ref)' },
-                    { symbol: 'Mg', slug: 'magnesium', name: 'Magnesium (Mg)', cat: 'Cation Cofactor Pool', targetVal: 400, unit: 'mg', driLabel: '400 mg RDA (Adult Ref)' },
-                    { symbol: 'Ca', slug: 'calcium', name: 'Calcium (Ca)', cat: 'Luminal Complexing Cation', targetVal: 1000, unit: 'mg', driLabel: '1,000 mg RDA (Adult Ref)' },
-                    { symbol: 'Zn', slug: 'zinc', name: 'Zinc (Zn)', cat: 'Enzymatic Metalloprotein Base', targetVal: 11, unit: 'mg', driLabel: '11.0 mg RDA (Adult Male Ref)' },
-                    { symbol: 'B12', slug: 'vitamin-b12', name: 'Cobalamin (B12)', cat: 'Intrinsic Factor Dependent', targetVal: 2.4, unit: 'mcg', driLabel: '2.4 &micro;g RDA' },
-                    { symbol: 'B9', slug: 'vitamin-b9-folate', name: 'Folate (B9, DFE)', cat: 'Methylation One-Carbon Matrix', targetVal: 400, unit: 'mcg', driLabel: '400 &micro;g DFE RDA' },
-                    { symbol: 'D', slug: 'vitamin-d', name: 'Vitamin D (Calciferol)', cat: 'Endocrine Cholecalciferol', targetVal: 15, unit: 'mcg', driLabel: '15.0 &micro;g RDA', safeguard: true },
-                    { symbol: 'K', slug: 'potassium', name: 'Potassium (K)', cat: 'Intracellular Osmotic Balance', targetVal: 3400, unit: 'mg', driLabel: '3,400 mg AI (Adult Male Ref)' }
+                    { symbol: 'Fe', slug: 'iron', name: 'Iron (Fe, Total)', cat: 'Bioavailable Haem + Non-Haem' },
+                    { symbol: 'Mg', slug: 'magnesium', name: 'Magnesium (Mg)', cat: 'Cation Cofactor Pool' },
+                    { symbol: 'Ca', slug: 'calcium', name: 'Calcium (Ca)', cat: 'Luminal Complexing Cation' },
+                    { symbol: 'Zn', slug: 'zinc', name: 'Zinc (Zn)', cat: 'Enzymatic Metalloprotein Base' },
+                    { symbol: 'B12', slug: 'vitamin-b12', name: 'Cobalamin (B12)', cat: 'Intrinsic Factor Dependent' },
+                    { symbol: 'B9', slug: 'vitamin-b9-folate', name: 'Folate (B9)', cat: 'Methylation One-Carbon Matrix' },
+                    { symbol: 'D', slug: 'vitamin-d', name: 'Vitamin D (Calciferol)', cat: 'Endocrine Cholecalciferol' },
+                    { symbol: 'K', slug: 'potassium', name: 'Potassium (K)', cat: 'Intracellular Osmotic Balance' }
                 ];
 
                 var microStore = daily.micronutrients || {};
 
                 h += '  <div class="space-y-2.5">';
                 trackedMicros.forEach(function(item) {
-                    var mData = microStore[item.slug] || microStore[item.slug.replace(/-/g, '_')] || microStore[item.slug.toLowerCase()];
-                    var loggedVal = (mData && typeof mData.value === 'number') ? mData.value : 0;
-                    var pct = Math.min(100, Math.round((loggedVal / item.targetVal) * 100));
-
-                    var statusBadge = '';
-                    if (item.safeguard && loggedVal < item.targetVal) {
-                        statusBadge = '<span class="badge-glass px-2.5 py-0.5 rounded-full text-[10px] font-scientific-mono bg-amber-500/15 text-amber-300 border border-amber-500/30" title="Food composition tables have limited vitamin D assay coverage. Low logged value indicates unassayed food entries or non-dietary synthesis (sunlight), not confirmed deficiency">Insufficient Food Data in Log</span>';
-                    } else if (loggedVal === 0) {
-                        statusBadge = '<span class="badge-glass px-2.5 py-0.5 rounded-full text-[10px] font-scientific-mono bg-slate-500/10 text-slate-400">No Logged Sources</span>';
-                    } else if (pct >= 90) {
-                        statusBadge = '<span class="badge-glass px-2.5 py-0.5 rounded-full text-[10px] font-scientific-mono bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Meeting Reference (' + pct + '%)</span>';
-                    } else {
-                        statusBadge = '<span class="badge-glass px-2.5 py-0.5 rounded-full text-[10px] font-scientific-mono bg-amber-500/15 text-amber-300 border border-amber-500/30">Below Reference (' + pct + '%)</span>';
-                    }
-
+                    var key = { 'vitamin-b12':'vitaminB12', 'vitamin-b9-folate':'folate', 'vitamin-d':'vitaminD' }[item.slug] || item.slug;
+                    var mData = microStore[key];
+                    var statusBadge = mData ? mData.reportingCount + ' of ' + totalEntries + ' items reporting' : 'No value available';
+                    var valueText = mData ? mData.value.toFixed(2) + ' ' + self.escapeHtml(mData.unit) : '—';
                     h += '  <div class="overview-row-pill flex flex-col lg:flex-row lg:items-center justify-between gap-3">';
                     h += '    <div class="flex items-center gap-3 min-w-[220px]">';
                     h += '      <div class="w-8 h-8 rounded-full bg-[var(--mat-level-3-bg)] border border-[var(--mat-level-3-border)] flex items-center justify-center font-scientific-mono text-xs font-bold text-sky-400">' + item.symbol + '</div>';
@@ -14013,11 +13883,7 @@
                     h += '    <div class="flex items-center gap-4 sm:gap-6">';
                     h += '      <div class="flex flex-col min-w-[130px]">';
                     h += '        <div class="flex items-baseline gap-1 font-scientific-mono text-xs">';
-                    h += '          <span class="font-bold text-[var(--text-primary)]">' + loggedVal.toFixed(loggedVal >= 10 ? 1 : 2) + ' ' + (item.unit === 'mcg' ? '&micro;g' : item.unit) + '</span>';
-                    h += '          <span class="text-[var(--text-tertiary)] text-[10px]">/ ' + item.driLabel + '</span>';
-                    h += '        </div>';
-                    h += '        <div class="w-full h-1.5 bg-[var(--mat-level-3-bg)] rounded-full overflow-hidden mt-1 border border-[var(--mat-level-3-border)]">';
-                    h += '          <div class="h-full bg-gradient-to-r from-sky-400 to-emerald-400 rounded-full" style="width: ' + pct + '%;"></div>';
+                    h += '          <span class="font-semibold">' + valueText + '</span>';
                     h += '        </div>';
                     h += '      </div>';
                     h += '      <div class="flex-shrink-0">' + statusBadge + '</div>';
@@ -14035,7 +13901,7 @@
                 h += '  <div class="flex items-center justify-between">';
                 h += '    <div>';
                 h += '      <h3 class="font-editorial-serif text-lg font-bold text-[var(--text-primary)]">Analytical Food Matrix Journal</h3>';
-                h += '      <p class="text-xs text-[var(--text-secondary)]">Assaying state transitions and preparation states across meal matrices</p>';
+                h += '      <p class="text-xs text-[var(--text-secondary)]">Totals exclude withdrawn entries.</p>';
                 h += '    </div>';
                 h += '    <button onclick="window.veraApp.openRecordFoodModal(\'morning\')" class="btn-glass-primary text-xs py-1.5 px-3 rounded-full font-bold">+ Log Food Item</button>';
                 h += '  </div>';
@@ -14075,123 +13941,7 @@
                 h += '  </div>';
                 h += '</div>';
 
-                // E. PHYSIOLOGICAL BIOAVAILABILITY & AUDITED SCIENTIFIC INSIGHTS
-                h += '<div class="overview-card space-y-5">';
-                h += '  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[var(--mat-level-4-border)] pb-4">';
-                h += '    <div class="flex items-center gap-3">';
-                h += '      <div class="w-9 h-9 rounded-full bg-emerald-500/15 text-emerald-400 flex items-center justify-center font-bold text-sm">&#128161;</div>';
-                h += '      <div>';
-                h += '        <h3 class="font-editorial-serif text-lg font-bold text-[var(--text-primary)]">Physiological Bioavailability Engine</h3>';
-                h += '        <p class="text-xs text-[var(--text-secondary)]">Modeling enterocyte receptor competition, transport facilitators &amp; matrix degradation</p>';
-                h += '      </div>';
-                h += '    </div>';
-                h += '    <span class="badge-glass px-3 py-1 rounded-full text-[10px] font-scientific-mono bg-sky-500/15 text-sky-300 border border-sky-500/30 self-start sm:self-auto">Luminal Kinetics Mode Active</span>';
-                h += '  </div>';
-
-                // 4 Interactive Bioavailability Cards Grid
-                h += '  <div class="grid grid-cols-1 md:grid-cols-2 gap-4">';
-                
-                // Interaction 1
-                h += '    <div class="p-4 rounded-2xl bg-[var(--mat-level-4-bg)] border border-[var(--mat-level-4-border)] space-y-2.5">';
-                h += '      <div class="flex items-center justify-between">';
-                h += '        <div class="flex items-center gap-2">';
-                h += '          <span class="text-emerald-400 font-bold">&#10010;</span>';
-                h += '          <span class="font-bold text-xs text-[var(--text-primary)]">Synergistic Absorption</span>';
-                h += '        </div>';
-                h += '        <span class="badge-glass px-2 py-0.5 rounded text-[10px] font-scientific-mono bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Grade: Single-Meal Co-Ingestion</span>';
-                h += '      </div>';
-                h += '      <div class="font-scientific-mono text-xs text-emerald-400 font-medium">Ascorbic Acid (Vitamin C) + Non-Haem Iron Matrix</div>';
-                h += '      <p class="text-xs text-[var(--text-secondary)] leading-relaxed">Ascorbic acid chemically reduces luminal ferric (Fe3+) to soluble ferrous (Fe2+) iron, complementing apical ferrireductase (Dcytb) and facilitating transport via DMT1. Single-meal radioisotope trials indicate up to ~2.5x to 3.0x fractional uptake when co-ingested in inhibitor-rich matrices.</p>';
-                h += '      <div class="flex items-center justify-between text-[10px] font-scientific-mono text-[var(--text-tertiary)] pt-1 border-t border-[var(--mat-level-3-border)]">';
-                h += '        <span>Hallberg et al. / Hurrell &amp; Egli (AJCN)</span>';
-                h += '        <span class="text-emerald-400 font-bold">~2.5x to 3.0x Single-Meal Ratio</span>';
-                h += '      </div>';
-                h += '    </div>';
-
-                // Interaction 2
-                h += '    <div class="p-4 rounded-2xl bg-[var(--mat-level-4-bg)] border border-[var(--mat-level-4-border)] space-y-2.5">';
-                h += '      <div class="flex items-center justify-between">';
-                h += '        <div class="flex items-center gap-2">';
-                h += '          <span class="text-amber-400 font-bold">&#8854;</span>';
-                h += '          <span class="font-bold text-xs text-[var(--text-primary)]">Competitive Transport</span>';
-                h += '        </div>';
-                h += '        <span class="badge-glass px-2 py-0.5 rounded text-[10px] font-scientific-mono bg-amber-500/20 text-amber-300 border border-amber-500/30">Grade: Acute Co-Ingestion Only</span>';
-                h += '      </div>';
-                h += '      <div class="font-scientific-mono text-xs text-amber-400 font-medium">Luminal Calcium (Ca2+) vs Non-Haem Iron (Fe2+)</div>';
-                h += '      <p class="text-xs text-[var(--text-secondary)] leading-relaxed">Co-ingestion of high calcium (>165–300 mg) transiently attenuates fractional non-haem iron absorption in acute single-meal radioisotope models (-30% to -40%). However, chronic whole-diet trials demonstrate minimal long-term systemic impact with varied meal timing.</p>';
-                h += '      <div class="flex items-center justify-between text-[10px] font-scientific-mono text-[var(--text-tertiary)] pt-1 border-t border-[var(--mat-level-3-border)]">';
-                h += '        <span>Hallberg et al. (AJCN 1991) / Lynch (2000)</span>';
-                h += '        <span class="text-amber-400 font-bold">-30% to -40% Single-Meal Delta</span>';
-                h += '      </div>';
-                h += '    </div>';
-
-                // Interaction 3
-                h += '    <div class="p-4 rounded-2xl bg-[var(--mat-level-4-bg)] border border-[var(--mat-level-4-border)] space-y-2.5">';
-                h += '      <div class="flex items-center justify-between">';
-                h += '        <div class="flex items-center gap-2">';
-                h += '          <span class="text-sky-400 font-bold">&#9832;</span>';
-                h += '          <span class="font-bold text-xs text-[var(--text-primary)]">Matrix Degradation</span>';
-                h += '        </div>';
-                h += '        <span class="badge-glass px-2 py-0.5 rounded text-[10px] font-scientific-mono bg-sky-500/20 text-sky-300 border border-sky-500/30">Grade: Processing-Dependent</span>';
-                h += '      </div>';
-                h += '      <div class="font-scientific-mono text-xs text-sky-400 font-medium">Hydrothermal Processing &middot; Phytate Dephosphorylation</div>';
-                h += '      <p class="text-xs text-[var(--text-secondary)] leading-relaxed">Soaking, thermal boiling, and fermentation activate endogenous phytases that dephosphorylate inositol hexakisphosphate (IP6) to lower inositols, decreasing divalent cation chelation and improving zinc, iron, and calcium dialyzability.</p>';
-                h += '      <div class="flex items-center justify-between text-[10px] font-scientific-mono text-[var(--text-tertiary)] pt-1 border-t border-[var(--mat-level-3-border)]">';
-                h += '        <span>Gibson et al. (J. Nutr. 2010)</span>';
-                h += '        <span class="text-sky-400 font-bold">-50% to -65% IP6 Phytate Content</span>';
-                h += '      </div>';
-                h += '    </div>';
-
-                // Interaction 4
-                h += '    <div class="p-4 rounded-2xl bg-[var(--mat-level-4-bg)] border border-[var(--mat-level-4-border)] space-y-2.5">';
-                h += '      <div class="flex items-center justify-between">';
-                h += '        <div class="flex items-center gap-2">';
-                h += '          <span class="text-cyan-400 font-bold">&#128167;</span>';
-                h += '          <span class="font-bold text-xs text-[var(--text-primary)]">Micelle Solubilization</span>';
-                h += '        </div>';
-                h += '        <span class="badge-glass px-2 py-0.5 rounded text-[10px] font-scientific-mono bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">Grade: Lipid Matrix Dependent</span>';
-                h += '      </div>';
-                h += '      <div class="font-scientific-mono text-xs text-cyan-400 font-medium">Triacylglycerol Matrix + Lipophilic Micronutrients</div>';
-                h += '      <p class="text-xs text-[var(--text-secondary)] leading-relaxed">A modest lipid threshold (~3–5g fat) stimulates cholecystokinin-mediated bile salt micellization in the duodenal lumen, substantially elevating the partition coefficient and enterocyte uptake of lipophilic vitamins (A, D, E, K) and provitamin A carotenoids.</p>';
-                h += '      <div class="flex items-center justify-between text-[10px] font-scientific-mono text-[var(--text-tertiary)] pt-1 border-t border-[var(--mat-level-3-border)]">';
-                h += '        <span>Unlu et al. (Am. J. Clin. Nutr. 2005)</span>';
-                h += '        <span class="text-cyan-400 font-bold">~3x to 5x Carotenoid Partitioning</span>';
-                h += '      </div>';
-                h += '    </div>';
-
-                h += '  </div>';
-
-                // Audited Clinical Insights strip
-                h += '  <div class="space-y-2 pt-2">';
-                h += '    <div class="p-3.5 rounded-xl bg-[var(--mat-level-4-bg)] border border-[var(--mat-level-4-border)] flex flex-col md:flex-row md:items-center justify-between gap-3">';
-                h += '      <div class="flex items-center gap-3">';
-                h += '        <span class="w-8 h-8 rounded-full bg-amber-500/15 text-amber-400 flex items-center justify-center font-bold text-xs font-scientific-mono">&#8505;</span>';
-                h += '        <div>';
-                h += '          <div class="font-bold text-xs text-[var(--text-primary)]">Data Calibration: Vitamin D Analytical Coverage Limitation</div>';
-                h += '          <div class="text-[11px] text-[var(--text-secondary)]">Standard food composition databases (USDA/NCCDB) have sparse assay coverage for calciferol. Low logged values indicate unassayed food items rather than confirmed physiological deficiency.</div>';
-                h += '        </div>';
-                h += '      </div>';
-                h += '      <span class="badge-glass px-2 py-0.5 rounded text-[10px] font-scientific-mono bg-slate-500/10 text-slate-400 self-start md:self-auto flex-shrink-0">Database Limitation</span>';
-                h += '    </div>';
-
-                h += '    <div class="p-3.5 rounded-xl bg-[var(--mat-level-4-bg)] border border-[var(--mat-level-4-border)] flex flex-col md:flex-row md:items-center justify-between gap-3">';
-                h += '      <div class="flex items-center gap-3">';
-                h += '        <span class="w-8 h-8 rounded-full bg-emerald-500/15 text-emerald-400 flex items-center justify-center font-bold text-xs font-scientific-mono">&#10003;</span>';
-                h += '        <div>';
-                h += '          <div class="font-bold text-xs text-[var(--text-primary)]">Vector Alignment: Acute Duodenal Reduction Synergy</div>';
-                h += '          <div class="text-[11px] text-[var(--text-secondary)]">Pairing plant-derived non-haem iron foods (e.g. spinach, lentils) with vitamin C vectors (e.g. citrus, bell pepper, broccoli) accelerates apical DMT1 transporter efficiency during acute meal digestion.</div>';
-                h += '        </div>';
-                h += '      </div>';
-                h += '      <span class="badge-glass px-2 py-0.5 rounded text-[10px] font-scientific-mono bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 self-start md:self-auto flex-shrink-0">Biochemical Synergy</span>';
-                h += '    </div>';
-                h += '  </div>';
-
-                // Bottom Legal Disclaimer Pill
-                h += '  <div class="p-3 rounded-xl bg-[var(--mat-level-4-bg)] border border-[var(--mat-level-4-border)] text-center text-[10px] text-[var(--text-tertiary)] font-scientific-mono leading-relaxed">';
-                h += '    VERA Scientific Engine Notice: The Clinical Nutrition Architecture is an educational, analytical scientific engine. Nutrient evaluations and bioavailability models are biochemical estimates derived from published nutritional metrics and DRI guidelines. This system provides zero clinical diagnosis, medical counsel, or prescription therapies.';
-                h += '  </div>';
-
-                h += '</div>';
+                h += '<p class="review-note">The catalog is under review. The amounts above describe recorded items only. They cannot establish dietary needs or deficiencies.</p>';
 
                 container.innerHTML = h;
             },
@@ -14249,6 +13999,14 @@
                 var dailySynthesis = this.calculateDailyTotals(curDate);
                 var totals = dailySynthesis.macros;
 
+                var excluded = document.getElementById('withdrawn-summary');
+                if (excluded) {
+                    excluded.hidden = !dailySynthesis.excludedEntries;
+                    excluded.textContent = dailySynthesis.excludedEntries
+                        ? 'Partial totals · ' + dailySynthesis.excludedEntries + (dailySynthesis.excludedEntries === 1 ? ' withdrawn entry' : ' withdrawn entries') + ' excluded for this date due to source mismatches.'
+                        : '';
+                }
+
                 if (typeof this.renderNutritionOverview === 'function' && this.nutritionSection === 'overview') {
                     this.renderNutritionOverview();
                 }
@@ -14262,6 +14020,7 @@
                     var container = document.getElementById('food-log-' + slot + '-container');
                     var headerBadge = document.getElementById('meal-header-total-' + slot);
                     var entries = dateEntries.filter(function(e) { return e.mealSlot === slot; });
+                    var counted = entries.filter(function(e) { return !window.VERA_CANONICAL_NUTRITION_STORE.isWithdrawn(e.foodId); });
 
                     // Compute meal-level totals
                     var mealEnergy = 0;
@@ -14270,7 +14029,7 @@
                     var mealFat = 0;
                     var mealFib = 0;
 
-                    entries.forEach(function(item) {
+                    counted.forEach(function(item) {
                         var en = typeof item.energyKcal === 'number' ? item.energyKcal : (item.nutrients ? item.nutrients.energyKcal : 0);
                         var pr = typeof item.proteinG === 'number' ? item.proteinG : (item.nutrients ? item.nutrients.proteinG : 0);
                         var ca = typeof item.carbsG === 'number' ? item.carbsG : (item.nutrients ? item.nutrients.carbsG : 0);
@@ -14286,11 +14045,11 @@
 
                     // Update meal header total badge
                     if (headerBadge) {
-                        if (entries.length > 0) {
+                        if (counted.length > 0) {
                             headerBadge.textContent = Math.round(mealEnergy) + ' kcal · P: ' + mealProt.toFixed(1) + 'g · C: ' + mealCarb.toFixed(1) + 'g · F: ' + mealFat.toFixed(1) + 'g';
                             headerBadge.className = 'badge-glass bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-[10px] px-2 py-0.5 rounded font-scientific-mono';
                         } else {
-                            headerBadge.textContent = '0 kcal';
+                            headerBadge.textContent = entries.length ? 'Excluded' : '0 kcal';
                             headerBadge.className = 'badge-glass bg-slate-500/10 text-slate-400 border border-slate-500/20 text-[10px] px-2 py-0.5 rounded font-scientific-mono';
                         }
                     }
@@ -14321,6 +14080,12 @@
                             var safeId = self.escapeHtml(item.id);
                             var foodIcon = self.getFoodEmoji(item.foodId || item.id, item.foodName);
 
+                            if (window.VERA_CANONICAL_NUTRITION_STORE.isWithdrawn(item.foodId)) {
+                                h += '<article class="review-note caution withdrawn-entry"><strong>' + safeName + ' · ' + safeGrams + ' g</strong>' +
+                                    '<p>Withdrawn · the source did not match. The original entry is preserved and excluded from totals. Add a replacement separately if appropriate.</p>' +
+                                    '<button type="button" data-remove-entry="' + safeId + '">Remove saved entry</button></article>';
+                                return;
+                            }
                             var unitBadge = '';
                             if (item.loggedUnit === 'piece') {
                                 unitBadge = '<span class="badge-glass bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-[10px] px-1.5 py-0.5 rounded font-scientific-mono">' + item.loggedQuantity + ' pc (' + item.grams + 'g)</span>';
@@ -14368,14 +14133,17 @@
                             h += '</div>';
                         });
 
-                        if (entries.length > 1) {
+                        if (counted.length > 1) {
                             h += '<div class="flex items-center justify-between pt-2 border-t border-[var(--mat-level-4-border)] text-[11px] font-scientific-mono text-[var(--text-tertiary)] px-1">';
-                            h += '  <span>Meal Total (' + entries.length + ' items)</span>';
+                            h += '  <span>Meal Total (' + counted.length + ' items)</span>';
                             h += '  <span class="text-emerald-400 font-bold">' + Math.round(mealEnergy) + ' kcal &middot; P: ' + mealProt.toFixed(1) + 'g &middot; C: ' + mealCarb.toFixed(1) + 'g &middot; F: ' + mealFat.toFixed(1) + 'g</span>';
                             h += '</div>';
                         }
 
                         container.innerHTML = h;
+                        container.querySelectorAll('[data-remove-entry]').forEach(function(button) {
+                            button.onclick = function() { self.removeFoodItem(button.dataset.removeEntry); };
+                        });
                     }
                 });
 
@@ -14393,66 +14161,18 @@
                 if (elEn) elEn.textContent = hasEntries ? totals.energyKcal + ' kcal' : '— kcal (Awaiting entries)';
 
                 // Update Ring Gauge
-                var ringBar = document.getElementById('food-log-ring-gauge-bar');
                 var ringVal = document.getElementById('food-log-ring-val');
-                var ringSub = document.getElementById('food-log-ring-sub');
-                var enPct = Math.min(100, Math.round((totals.energyKcal / 2000) * 100));
-                if (ringBar) {
-                    var circ = 251.32;
-                    var offset = hasEntries ? (circ - (circ * enPct / 100)) : circ;
-                    ringBar.style.strokeDashoffset = String(offset);
-                }
-                if (ringVal) ringVal.textContent = hasEntries ? String(totals.energyKcal) : '0';
-                if (ringSub) ringSub.textContent = hasEntries ? (enPct + '% of target') : 'of target';
-
-                // Update Progress bars in Daily Summary
-                var pBarEn = document.getElementById('progress-bar-energy');
-                var pBarProt = document.getElementById('progress-bar-protein');
-                var pBarCarbs = document.getElementById('progress-bar-carbs');
-                var pBarFat = document.getElementById('progress-bar-fat');
-                var pBarFib = document.getElementById('progress-bar-fiber');
-
-                var pPct = Math.min(100, Math.round((totals.proteinG / 150) * 100));
-                var cPct = Math.min(100, Math.round((totals.carbsG / 250) * 100));
-                var fPct = Math.min(100, Math.round((totals.fatG / 70) * 100));
-                var fibPct = Math.min(100, Math.round((totals.fiberG / 30) * 100));
-
-                var spEnPct = document.getElementById('synthesis-energy-pct');
-                var spProtPct = document.getElementById('synthesis-protein-pct');
-                var spCarbPct = document.getElementById('synthesis-carbs-pct');
-                var spFatPct = document.getElementById('synthesis-fat-pct');
-                var spFibPct = document.getElementById('synthesis-fiber-pct');
-
-                if (pBarEn) pBarEn.style.width = hasEntries ? enPct + '%' : '0%';
-                if (pBarProt) pBarProt.style.width = hasEntries ? pPct + '%' : '0%';
-                if (pBarCarbs) pBarCarbs.style.width = hasEntries ? cPct + '%' : '0%';
-                if (pBarFat) pBarFat.style.width = hasEntries ? fPct + '%' : '0%';
-                if (pBarFib) pBarFib.style.width = hasEntries ? fibPct + '%' : '0%';
-
-                if (spEnPct) spEnPct.textContent = hasEntries ? enPct + '%' : '0%';
-                if (spProtPct) spProtPct.textContent = hasEntries ? pPct + '%' : '0%';
-                if (spCarbPct) spCarbPct.textContent = hasEntries ? cPct + '%' : '0%';
-                if (spFatPct) spFatPct.textContent = hasEntries ? fPct + '%' : '0%';
-                if (spFibPct) spFibPct.textContent = hasEntries ? fibPct + '%' : '0%';
-
+                if (ringVal) ringVal.textContent = hasEntries ? String(totals.energyKcal) : '—';
                 // Update 4 Macro Tiles
                 var tileProt = document.getElementById('tile-val-protein');
-                var tileSubProt = document.getElementById('tile-sub-protein');
                 var tileCarb = document.getElementById('tile-val-carbs');
-                var tileSubCarb = document.getElementById('tile-sub-carbs');
                 var tileFat = document.getElementById('tile-val-fat');
-                var tileSubFat = document.getElementById('tile-sub-fat');
                 var tileFib = document.getElementById('tile-val-fiber');
-                var tileSubFib = document.getElementById('tile-sub-fiber');
 
                 if (tileProt) tileProt.textContent = hasEntries ? totals.proteinG.toFixed(1) + ' g' : '0 g';
-                if (tileSubProt) tileSubProt.textContent = hasEntries ? pPct + '% of target' : '0% of target';
                 if (tileCarb) tileCarb.textContent = hasEntries ? totals.carbsG.toFixed(1) + ' g' : '0 g';
-                if (tileSubCarb) tileSubCarb.textContent = hasEntries ? cPct + '% of target' : '0% of target';
                 if (tileFat) tileFat.textContent = hasEntries ? totals.fatG.toFixed(1) + ' g' : '0 g';
-                if (tileSubFat) tileSubFat.textContent = hasEntries ? fPct + '% of target' : '0% of target';
                 if (tileFib) tileFib.textContent = hasEntries ? totals.fiberG.toFixed(1) + ' g' : '0 g';
-                if (tileSubFib) tileSubFib.textContent = hasEntries ? fibPct + '% of target' : '0% of target';
 
                 // Update macro ratio bar
                 var ratioLabel = document.getElementById('macro-ratio-label');
@@ -14492,19 +14212,6 @@
                             return a.localeCompare(b);
                         });
 
-                        var refTargets = {
-                            calcium: { val: 1000, unit: 'mg' },
-                            iron: { val: 18, unit: 'mg' },
-                            vitaminC: { val: 90, unit: 'mg' },
-                            vitaminD: { val: 15, unit: 'µg' },
-                            magnesium: { val: 400, unit: 'mg' },
-                            potassium: { val: 3400, unit: 'mg' },
-                            zinc: { val: 11, unit: 'mg' },
-                            vitaminA: { val: 900, unit: 'µg' },
-                            folate: { val: 400, unit: 'µg' },
-                            vitaminB12: { val: 2.4, unit: 'µg' },
-                            sodium: { val: 2300, unit: 'mg' }
-                        };
 
                         sortedKeys.forEach(function(k) {
                             var m = dailySynthesis.micronutrients[k];
@@ -14517,27 +14224,13 @@
                                 ? '<span class="text-emerald-400 text-[9px] font-scientific-mono">✓ ' + m.reportingCount + '/' + totalItems + ' foods</span>'
                                 : '<span class="text-amber-400 text-[9px] font-scientific-mono" title="Some logged foods lack analytical data for this nutrient">⚠ Incomplete</span>';
 
-                            var pctStr = '';
-                            var barW = 0;
-                            if (refTargets[k]) {
-                                var pct = Math.min(100, Math.round((m.value / refTargets[k].val) * 100));
-                                pctStr = '<span class="text-[9px] font-scientific-mono text-[var(--text-tertiary)]">' + pct + '%</span>';
-                                barW = pct;
-                            }
-
                             mHtml += '<div class="food-log-micro-tile">';
                             mHtml += '  <div class="flex items-center justify-between text-[11px]">';
                             mHtml += '    <span class="font-medium text-[var(--text-primary)] truncate" title="' + self.escapeHtml(displayName) + '">' + displayName + '</span>';
                             mHtml += '    <span class="font-scientific-mono font-bold text-[var(--text-highlight)] text-[11px]">' + valFormatted + '<span class="text-[9px] font-normal text-[var(--text-tertiary)] ml-0.5">' + m.unit + '</span></span>';
                             mHtml += '  </div>';
-                            if (pctStr) {
-                                mHtml += '  <div class="w-full h-1 rounded-full bg-[var(--mat-level-5-bg)] overflow-hidden border border-white/5">';
-                                mHtml += '    <div class="h-full bg-emerald-400/80 rounded-full" style="width: ' + barW + '%;"></div>';
-                                mHtml += '  </div>';
-                            }
                             mHtml += '  <div class="flex items-center justify-between text-[9px] text-[var(--text-tertiary)]">';
                             mHtml += '    ' + coverageStatus;
-                            mHtml += '    ' + (pctStr || '');
                             mHtml += '  </div>';
                             mHtml += '</div>';
                         });
@@ -14547,7 +14240,7 @@
 
                         if (microBadge) {
                             if (incompleteCount === 0) {
-                                microBadge.textContent = 'Complete (' + sortedKeys.length + ' nutrients)';
+                                microBadge.textContent = 'All included items report (' + sortedKeys.length + ' nutrients)';
                                 microBadge.className = 'badge-glass bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 text-[10px] px-2 py-0.5 rounded font-scientific-mono';
                             } else {
                                 microBadge.textContent = sortedKeys.length + ' nutrients (' + incompleteCount + ' incomplete)';

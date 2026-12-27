@@ -11,7 +11,7 @@
  *     1. seed_protein_foods.json (15 items)
  *     2. seed_carb_fiber_foods.json (15 items)
  *     3. indian_staples_batch1.json (15 items)
- *     4. batch2_staples.json (10 items)
+ *     4. batch2_staples.json (5 items)
  * - js/nutrition-canonical-data.js is a derived offline-compatible runtime artifact.
  * - Enforces zero duplicate IDs and zero duplicate aliases.
  * - Computes dynamic category and preparation state distributions.
@@ -25,6 +25,16 @@
 const fs = require('fs');
 const path = require('path');
 
+
+// This pins the release mappings for regression checks. A matching ID alone
+// does not establish that its description, preparation or values are correct.
+const { records } = require('../data/nutrition/source-review.json');
+const activeSources = {};
+const withdrawn = [];
+for (const [id, ref] of Object.entries(records)) {
+    if (ref.status === 'withdrawn') withdrawn.push(id);
+    if (ref.status === 'under_review') activeSources[id] = ref.sourceId;
+}
 
 const BATCH_SPECS = [
     {
@@ -107,6 +117,14 @@ function buildFoodDatabase(options = {}) {
                 });
             }
 
+            const ref = records[food.id];
+            const prov = food.provenance;
+            if (!ref || ref.status !== 'under_review' || ref.name !== food.commonName ||
+                ref.sourceId !== prov?.sourceId || ref.sourceId !== food.sourceIdentifier ||
+                prov?.evidenceTier !== 'needs_review' ||
+                (prov.ndbNumber && Number(prov.ndbNumber) !== Number(ref.usdaNdb))) {
+                validationErrors.push(`Unlisted, withdrawn or conflicting source for ${food.id}`);
+            }
             if (!food.canonicalName) validationErrors.push(`${spec.batchId}[${idx}]: Missing canonicalName`);
             if (!food.foodCategory) validationErrors.push(`${spec.batchId}[${idx}]: Missing foodCategory`);
             if (!food.preparation) validationErrors.push(`${spec.batchId}[${idx}]: Missing preparation`);
@@ -123,6 +141,9 @@ function buildFoodDatabase(options = {}) {
         allFoods = allFoods.concat(data);
     });
 
+    for (const id of Object.keys(activeSources)) {
+        if (!seenIds.has(id)) validationErrors.push(`Missing active food: ${id}`);
+    }
     if (validationErrors.length > 0) {
         throw new Error(`Food validation errors (${validationErrors.length}):\n${validationErrors.join('\n')}`);
     }
@@ -142,8 +163,8 @@ function buildFoodDatabase(options = {}) {
     // 3. Construct manifest
     const manifest = {
         manifestVersion: "1.2.0",
-        phase: 8,
-        phaseName: "Major Food Database Expansion",
+        catalogVersion: "0.1.1",
+        reviewStatus: "needs_review",
         referenceBasis: "per 100 g",
         totalFoods: allFoods.length,
         batches: batches.map(b => ({
@@ -221,7 +242,7 @@ function generateRuntimeJs(batches, allFoods) {
  * Generator: scripts/build-food-database.js
  * 
  * Architectural Role:
- * Authoritative, immutable canonical data store for dietary nutrition composition,
+ * Preview data store under review for dietary nutrition composition,
  * containing ${allFoods.length} foods from the preview catalog.
  * 
  * Core Design Principles:
@@ -246,6 +267,12 @@ function generateRuntimeJs(batches, allFoods) {
     // =========================================================================
     // 1. CANONICAL FOOD DATASETS (AUTHORITATIVE SOURCE BATCHES)
     // =========================================================================
+
+    var activeSources = Object.freeze(${JSON.stringify(activeSources, null, 4)});
+    var withdrawn = Object.freeze(${JSON.stringify(withdrawn, null, 4)});
+    function isWithdrawn(id) {
+        return typeof id === 'string' && withdrawn.indexOf(id.trim()) !== -1;
+    }
 
     var CANONICAL_PROTEIN_FOODS = ${proteinJson};
 
@@ -445,6 +472,10 @@ function generateRuntimeJs(batches, allFoods) {
             errors.push("Missing provenance: must be a valid provenance metadata object");
         } else {
             var prov = entity.provenance;
+            if (prov.sourceId !== activeSources[entity.id] || entity.sourceIdentifier !== prov.sourceId ||
+                prov.evidenceTier !== 'needs_review') {
+                errors.push("Source mapping or review state differs from the preview register");
+            }
             if (typeof prov.sourceDatabase !== 'string' || !prov.sourceDatabase.trim()) {
                 errors.push("Missing provenance.sourceDatabase");
             }
@@ -479,7 +510,8 @@ function generateRuntimeJs(batches, allFoods) {
     // =========================================================================
 
     function deriveServingValues(entity, customGrams) {
-        if (!entity || !entity.composition || !entity.servingInfo) return null;
+        if (!entity || !entity.composition || !entity.servingInfo || isWithdrawn(entity.id)) return null;
+        if (customGrams !== undefined && (!Number.isFinite(customGrams) || customGrams <= 0)) return null;
         var grams = (typeof customGrams === 'number' && isFinite(customGrams) && customGrams > 0)
             ? customGrams
             : entity.servingInfo.amount;
@@ -614,7 +646,8 @@ function generateRuntimeJs(batches, allFoods) {
     var VERA_CANONICAL_NUTRITION_STORE = Object.freeze({
         domain: "nutrition",
         subDomain: "protein,carbohydrate,fiber,indian_staples,batch2",
-        version: "2.0.0",
+        version: "0.1.1",
+        isWithdrawn: isWithdrawn,
         referenceStandard: "per 100 g",
         authoritativeSource: "USDA FoodData Central SR Legacy",
 

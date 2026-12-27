@@ -88,12 +88,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-09",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Unfortified dry oats (regular and quick oats) assayed by USDA SR Legacy. Whole grain groats delivering starch endosperm encased in beta-glucan soluble fiber matrix."
   },
@@ -183,12 +179,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Intact caryopsis grain cooked without salt, retaining the bran layer and germ delivering complex amylose/amylopectin starch."
   },
@@ -278,12 +270,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Chenopodium quinoa pseudocereal seed cooked without salt; provides complex starch alongside all essential amino acids."
   },
@@ -373,12 +361,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Leavened baked product formulated from 100% whole-wheat flour containing bran, germ, and endosperm starch with arabinoxylan fiber."
   },
@@ -468,12 +452,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-09",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Extruded whole-durum wheat alimentary paste boiled without salt; compact protein-starch matrix moderating enzymatic amylolysis. Verified against USDA SR Legacy FDC 168910 / NDB 20125."
   },
@@ -563,12 +543,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Ipomoea batatas storage root baked in skin without salt; gelatinized complex starch with endogenous maltose and pectin."
   },
@@ -659,12 +635,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-09",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Solanum tuberosum Russet cultivar tuber baked with skin intact without salt; rich in potassium, complex amylopectin starch, and cell-wall fiber. Verified against USDA SR Legacy FDC 170030 / NDB 11356."
   },
@@ -754,12 +726,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Whole pome fruit with intact epidermal peel; rich in soluble pectin and insoluble cellulose fiber fractions."
   },
@@ -849,12 +817,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Musa acuminata fruit flesh edible portion; delivers digestible hexoses alongside resistant starch and fructooligosaccharides."
   },
@@ -944,12 +908,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Vaccinium corymbosum berry edible portion; intact pericarp providing pectinaceous and hemicellulosic dietary fiber."
   },
@@ -1039,12 +999,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Citrus sinensis fruit flesh and segment membranes; high water content with soluble pectin fibers and simple hexoses."
   },
@@ -1134,12 +1090,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Brassica oleracea var. italica florets and tender stalks boiled without salt; rich in plant cell wall structural fiber."
   },
@@ -1229,12 +1181,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Daucus carota taproot edible portion; dense parenchyma matrix providing cellulose, hemicellulose, and calcium pectate."
   },
@@ -1324,12 +1272,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Spinacia oleracea leaves boiled and drained without salt; high moisture foliar matrix concentrated in minerals and dietary fiber."
   },
@@ -1421,12 +1365,8 @@
       "releaseVersion": "SR Legacy (April 2018 / October 2019)",
       "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
       "acquisitionDate": "2026-10-08",
-      "evidenceTier": "laboratory_verified",
-      "derivationMethod": "direct_analytical_assay"
-    },
-    "confidence": {
-      "rating": "high",
-      "basis": "Official USDA analytical chemical laboratory assay"
+      "evidenceTier": "needs_review",
+      "derivationMethod": "transcription"
     },
     "notes": "Phaseolus vulgaris mature seeds boiled without salt; delivering amylose and resistant starches, soluble fiber, and phaseolin."
   }

@@ -6,8 +6,8 @@
  * Generator: scripts/build-food-database.js
  * 
  * Architectural Role:
- * Authoritative, immutable canonical data store for dietary nutrition composition,
- * containing 55 foods from the preview catalog.
+ * Preview data store under review for dietary nutrition composition,
+ * containing 50 foods from the preview catalog.
  * 
  * Core Design Principles:
  * 1. MULTI-TIER EVIDENCE GOVERNANCE: Nutrients are strictly classified by evidence tier
@@ -31,6 +31,69 @@
     // =========================================================================
     // 1. CANONICAL FOOD DATASETS (AUTHORITATIVE SOURCE BATCHES)
     // =========================================================================
+
+    var activeSources = Object.freeze({
+    "VERA:food:chicken_breast_roasted": "171477",
+    "VERA:food:turkey_breast_roasted": "171496",
+    "VERA:food:egg_whole_hard_boiled": "173424",
+    "VERA:food:salmon_atlantic_wild_cooked": "171998",
+    "VERA:food:tuna_light_canned_water": "171986",
+    "VERA:food:ground_beef_90_10_cooked": "171793",
+    "VERA:food:greek_yogurt_nonfat_plain": "170894",
+    "VERA:food:cottage_cheese_lowfat_2pct": "172182",
+    "VERA:food:milk_whole_3_25_fat": "171265",
+    "VERA:food:lentils_mature_cooked_boiled": "172421",
+    "VERA:food:tofu_firm_prepared": "172448",
+    "VERA:food:chickpeas_cooked_boiled": "173757",
+    "VERA:food:black_beans_cooked_boiled": "173735",
+    "VERA:food:edamame_frozen_prepared": "168411",
+    "VERA:food:peanuts_dry_roasted_unsalted": "173806",
+    "VERA:food:oats_rolled_dry": "173904",
+    "VERA:food:rice_brown_longgrain_cooked": "169704",
+    "VERA:food:quinoa_cooked": "168917",
+    "VERA:food:bread_whole_wheat": "172688",
+    "VERA:food:pasta_whole_wheat_cooked": "168910",
+    "VERA:food:sweet_potato_baked": "168483",
+    "VERA:food:potato_russet_baked": "170030",
+    "VERA:food:apple_raw_with_skin": "171688",
+    "VERA:food:banana_raw": "173944",
+    "VERA:food:blueberries_raw": "171711",
+    "VERA:food:orange_raw": "169097",
+    "VERA:food:broccoli_cooked_boiled": "169967",
+    "VERA:food:carrots_raw": "170393",
+    "VERA:food:spinach_cooked_boiled": "168463",
+    "VERA:food:beans_kidney_red_cooked": "175194",
+    "VERA:food:cheese_cheddar": "173414",
+    "VERA:food:rice_white_raw": "169756",
+    "VERA:food:rice_white_cooked": "168878",
+    "VERA:food:rice_brown_raw": "169703",
+    "VERA:food:semolina_suji_dry": "168933",
+    "VERA:food:rajma_dry_raw": "175193",
+    "VERA:food:chickpeas_raw_dry": "173756",
+    "VERA:food:masoor_dal_cooked": "172421",
+    "VERA:food:soybeans_mature_dry": "174270",
+    "VERA:food:soybeans_mature_cooked": "174271",
+    "VERA:food:soy_flour_defatted": "174275",
+    "VERA:food:egg_whole_raw": "171287",
+    "VERA:food:almonds_raw": "170567",
+    "VERA:food:peanut_butter_natural": "174266",
+    "VERA:food:potato_boiled": "170028",
+    "VERA:food:chicken_breast_skinless_raw": "171077",
+    "VERA:food:chia_seeds_raw": "170554",
+    "VERA:food:flaxseeds_whole_raw": "169414",
+    "VERA:food:pumpkin_seeds_pepitas_raw": "170556",
+    "VERA:food:olive_oil_extra_virgin": "171413"
+});
+    var withdrawn = Object.freeze([
+    "VERA:food:chicken_breast_skinless_boiled",
+    "VERA:food:goat_meat_lean_cooked",
+    "VERA:food:tuna_canned_in_oil_drained",
+    "VERA:food:yogurt_greek_whole_milk_plain",
+    "VERA:food:egg_white_boiled"
+]);
+    function isWithdrawn(id) {
+        return typeof id === 'string' && withdrawn.indexOf(id.trim()) !== -1;
+    }
 
     var CANONICAL_PROTEIN_FOODS = [
     {
@@ -119,12 +182,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Values apply specifically to roasted broiler/fryer breast meat without skin. Thermal moisture loss during roasting concentrates macronutrient and mineral density relative to raw state."
     },
@@ -210,16 +269,11 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "171496",
-            "ndbNumber": "05194",
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Values apply to meat only from whole roasted turkey breast with skin removed. Lean avian myofibrillar protein matrix."
     },
@@ -309,12 +363,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Per 100 g standardized basis (equivalent to approximately 2 large 50 g eggs). Complete amino acid score matrix comprising ovalbumin, ovotransferrin, and yolk phosphoproteins."
     },
@@ -400,16 +450,11 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "171998",
-            "ndbNumber": "15077",
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Values apply to wild Atlantic salmon fillet prepared by dry heat without added cooking fat. Marine protein matrix rich in long-chain polyunsaturated fatty acids."
     },
@@ -495,16 +540,11 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "171986",
-            "ndbNumber": "15121",
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Drained solids of light tuna canned in water without added salt. Exceptionally lean marine muscle protein matrix."
     },
@@ -590,16 +630,11 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "171793",
-            "ndbNumber": "13346",
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Pan-broiled patty prepared from raw 90% lean / 10% fat ground beef. Mammalian myofibrillar and connective tissue protein matrix with bioavailable heme iron."
     },
@@ -689,12 +724,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Strained cultured dairy product with liquid whey removed, concentrating micellar casein and lactalbumin proteins."
     },
@@ -784,12 +815,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Unripened acid/rennet-coagulated dairy curd with 2% cream dressing added. Slowly digested casein-rich matrix."
     },
@@ -875,16 +902,11 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "171265",
-            "ndbNumber": "01211",
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Standard fluid bovine milk. Protein fraction consists of approximately 80% micellar casein and 20% soluble whey proteins."
     },
@@ -974,12 +996,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Cooked boiled from mature dried seeds without added sodium. High-fiber intact botanical legume matrix rich in globulin and albumin storage proteins."
     },
@@ -1069,12 +1087,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Soybean curd coagulated with calcium sulfate and nigari (magnesium chloride). Precipitated glycinin and conglycinin protein network."
     },
@@ -1166,12 +1180,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Boiled mature pulse seeds without salt. Starchy pulse matrix delivering non-heme iron, resistant starch, and vicilin storage proteins."
     },
@@ -1261,12 +1271,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Boiled mature black turtle beans without added sodium. Phaseolin protein matrix with high soluble and insoluble cell-wall fibers."
     },
@@ -1356,12 +1362,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Immature whole soybean pods harvested before seed hardening; prepared from frozen state. Natural combination of complete plant protein and dietary fibers."
     },
@@ -1451,12 +1453,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Botanical subterranean legume; dense mono/polyunsaturated lipid and arachin/conarachin protein matrix dry-roasted without salt."
     }
@@ -1552,12 +1550,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-09",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Unfortified dry oats (regular and quick oats) assayed by USDA SR Legacy. Whole grain groats delivering starch endosperm encased in beta-glucan soluble fiber matrix."
     },
@@ -1647,12 +1641,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Intact caryopsis grain cooked without salt, retaining the bran layer and germ delivering complex amylose/amylopectin starch."
     },
@@ -1742,12 +1732,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Chenopodium quinoa pseudocereal seed cooked without salt; provides complex starch alongside all essential amino acids."
     },
@@ -1837,12 +1823,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Leavened baked product formulated from 100% whole-wheat flour containing bran, germ, and endosperm starch with arabinoxylan fiber."
     },
@@ -1932,12 +1914,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-09",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Extruded whole-durum wheat alimentary paste boiled without salt; compact protein-starch matrix moderating enzymatic amylolysis. Verified against USDA SR Legacy FDC 168910 / NDB 20125."
     },
@@ -2027,12 +2005,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Ipomoea batatas storage root baked in skin without salt; gelatinized complex starch with endogenous maltose and pectin."
     },
@@ -2123,12 +2097,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-09",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Solanum tuberosum Russet cultivar tuber baked with skin intact without salt; rich in potassium, complex amylopectin starch, and cell-wall fiber. Verified against USDA SR Legacy FDC 170030 / NDB 11356."
     },
@@ -2218,12 +2188,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Whole pome fruit with intact epidermal peel; rich in soluble pectin and insoluble cellulose fiber fractions."
     },
@@ -2313,12 +2279,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Musa acuminata fruit flesh edible portion; delivers digestible hexoses alongside resistant starch and fructooligosaccharides."
     },
@@ -2408,12 +2370,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Vaccinium corymbosum berry edible portion; intact pericarp providing pectinaceous and hemicellulosic dietary fiber."
     },
@@ -2503,12 +2461,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Citrus sinensis fruit flesh and segment membranes; high water content with soluble pectin fibers and simple hexoses."
     },
@@ -2598,12 +2552,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Brassica oleracea var. italica florets and tender stalks boiled without salt; rich in plant cell wall structural fiber."
     },
@@ -2693,12 +2643,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Daucus carota taproot edible portion; dense parenchyma matrix providing cellulose, hemicellulose, and calcium pectate."
     },
@@ -2788,12 +2734,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Spinacia oleracea leaves boiled and drained without salt; high moisture foliar matrix concentrated in minerals and dietary fiber."
     },
@@ -2885,12 +2827,8 @@
             "releaseVersion": "SR Legacy (April 2018 / October 2019)",
             "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
             "acquisitionDate": "2026-10-08",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Phaseolus vulgaris mature seeds boiled without salt; delivering amylose and resistant starches, soluble fiber, and phaseolin."
     }
@@ -2996,12 +2934,8 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "173414",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Natural aged cheddar cheese; concentrated dairy protein, calcium, and milk lipids."
     },
@@ -3101,12 +3035,8 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "169756",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Uncooked dry polished long-grain rice; high starch density prior to water uptake during boiling."
     },
@@ -3207,12 +3137,8 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "168878",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Steamed white rice without added oil or salt; reflects gelatinized starch and significant cooking water expansion."
     },
@@ -3311,12 +3237,8 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "169703",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Whole grain brown rice with intact bran and germ prior to cooking; higher fiber, magnesium, and lipid content than polished rice."
     },
@@ -3417,12 +3339,8 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "168933",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Coarse durum wheat endosperm middlings; primary substrate for upma, sheera, and idli batters."
     },
@@ -3522,12 +3440,8 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "175193",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Raw dry Phaseolus vulgaris seeds; requires thorough soaking and boiling to eliminate phytohaemagglutinin lectins before consumption."
     },
@@ -3627,12 +3541,8 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "173756",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Uncooked dry kabuli chickpeas; high in folate, resistant starch, and globulin plant protein."
     },
@@ -3731,12 +3641,8 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "172421",
-            "evidenceTier": "reproducible_calculation",
+            "evidenceTier": "needs_review",
             "derivationMethod": "hydration_yield_model"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Calculated from raw masoor dal analytical assay via hydration yield model; cooked food not directly assayed"
         },
         "notes": "Boiled split red lentils; nutrient-dense pulse providing over 16g protein per 180g bowl."
     },
@@ -3836,12 +3742,8 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "174270",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Uncooked mature Glycine max seeds; high in protein and unsaturated fatty acids."
     },
@@ -3940,12 +3842,8 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "174271",
-            "evidenceTier": "reproducible_calculation",
+            "evidenceTier": "needs_review",
             "derivationMethod": "hydration_yield_model"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Calculated from raw mature soybean analytical assay via hydration yield model; cooked food not directly assayed"
         },
         "notes": "Boiled whole mature soybeans; excellent source of complete plant protein and dietary isoflavones."
     },
@@ -4044,12 +3942,8 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "174275",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Finely milled defatted soybean flour; provides over 51g protein per 100g."
     },
@@ -4153,12 +4047,8 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "171287",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Raw whole chicken egg without shell; gold standard reference protein score (DIAAS/PDCAAS 1.0) with choline and lutein."
     },
@@ -4258,12 +4148,8 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "170567",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Prunus dulcis kernels with intact skins; rich in monounsaturated oleic acid, alpha-tocopherol (vitamin E), and magnesium."
     },
@@ -4362,12 +4248,8 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "174266",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Pure ground roasted peanut paste; energy-dense staple providing 8g protein per 2 tbsp serving."
     },
@@ -4467,12 +4349,8 @@
             "sourceDatabase": "USDA FoodData Central",
             "sourceType": "SR Legacy",
             "sourceId": "170028",
-            "evidenceTier": "reproducible_calculation",
+            "evidenceTier": "needs_review",
             "derivationMethod": "hydration_yield_model"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Calculated from raw potato analytical assay via hydration yield model; cooked food not directly assayed"
         },
         "notes": "Boiled potato flesh; high satiety index tuber rich in potassium and easily digestible starches."
     }
@@ -4568,508 +4446,10 @@
             "sourceType": "SR Legacy",
             "sourceId": "171077",
             "ndbNumber": "05062",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory analytical assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Raw skinless broiler breast meat; zero carbohydrate and high bioavailability essential amino acid profile."
-    },
-    {
-        "id": "VERA:food:chicken_breast_skinless_boiled",
-        "canonicalName": "Chicken, broiler or fryer, breast, meat only, cooked, boiled/poached",
-        "commonName": "Chicken Breast (Boiled / Poached, Skinless)",
-        "aliases": [
-            "boiled chicken breast",
-            "poached chicken breast",
-            "cooked chicken breast boiled",
-            "steamed chicken breast"
-        ],
-        "foodCategory": "Poultry Products",
-        "preparation": "cooked, boiled/poached without added salt",
-        "rawVsCooked": "cooked",
-        "referenceBasis": "per 100 g",
-        "servingInfo": {
-            "amount": 100,
-            "unit": "g",
-            "description": "100 g cooked portion"
-        },
-        "composition": {
-            "energy": {
-                "value": 158,
-                "unit": "kcal",
-                "kJ": 661
-            },
-            "macronutrients": {
-                "protein": {
-                    "value": 31.02,
-                    "unit": "g"
-                },
-                "carbohydrate": {
-                    "value": 0,
-                    "unit": "g"
-                },
-                "totalFat": {
-                    "value": 3.24,
-                    "unit": "g"
-                },
-                "dietaryFiber": {
-                    "value": 0,
-                    "unit": "g"
-                },
-                "saturatedFat": {
-                    "value": 0.77,
-                    "unit": "g"
-                },
-                "water": {
-                    "value": 65.26,
-                    "unit": "g"
-                }
-            },
-            "micronutrients": {
-                "calcium": {
-                    "value": 13,
-                    "unit": "mg"
-                },
-                "iron": {
-                    "value": 0.9,
-                    "unit": "mg"
-                },
-                "magnesium": {
-                    "value": 32,
-                    "unit": "mg"
-                },
-                "zinc": {
-                    "value": 0.97,
-                    "unit": "mg"
-                },
-                "potassium": {
-                    "value": 390,
-                    "unit": "mg"
-                },
-                "sodium": {
-                    "value": 70,
-                    "unit": "mg"
-                },
-                "vitaminB12": {
-                    "value": 0.3,
-                    "unit": "mcg"
-                }
-            }
-        },
-        "source": "USDA FoodData Central SR Legacy",
-        "sourceIdentifier": "171079",
-        "provenance": {
-            "sourceDatabase": "USDA FoodData Central",
-            "sourceType": "SR Legacy",
-            "sourceId": "171079",
-            "ndbNumber": "05064",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory analytical assay"
-        },
-        "notes": "Boiled skinless chicken breast; thermal moisture loss concentrates protein to 31.02g per 100g."
-    },
-    {
-        "id": "VERA:food:goat_meat_lean_cooked",
-        "canonicalName": "Goat meat, lean, cooked, braised/roasted",
-        "commonName": "Goat Meat / Mutton (Cooked, Lean)",
-        "aliases": [
-            "cooked goat meat",
-            "braised goat meat",
-            "cooked mutton lean",
-            "goat curry meat lean cooked"
-        ],
-        "foodCategory": "Meat and Meat Products",
-        "preparation": "cooked, braised/simmered without added fat",
-        "rawVsCooked": "cooked",
-        "referenceBasis": "per 100 g",
-        "servingInfo": {
-            "amount": 100,
-            "unit": "g",
-            "description": "100 g cooked lean meat portion"
-        },
-        "composition": {
-            "energy": {
-                "value": 143,
-                "unit": "kcal",
-                "kJ": 598
-            },
-            "macronutrients": {
-                "protein": {
-                    "value": 27.1,
-                    "unit": "g"
-                },
-                "carbohydrate": {
-                    "value": 0,
-                    "unit": "g"
-                },
-                "totalFat": {
-                    "value": 3.03,
-                    "unit": "g"
-                },
-                "dietaryFiber": {
-                    "value": 0,
-                    "unit": "g"
-                },
-                "saturatedFat": {
-                    "value": 0.93,
-                    "unit": "g"
-                },
-                "water": {
-                    "value": 68.8,
-                    "unit": "g"
-                }
-            },
-            "micronutrients": {
-                "calcium": {
-                    "value": 17,
-                    "unit": "mg"
-                },
-                "iron": {
-                    "value": 3.73,
-                    "unit": "mg"
-                },
-                "magnesium": {
-                    "value": 30,
-                    "unit": "mg"
-                },
-                "zinc": {
-                    "value": 5.26,
-                    "unit": "mg"
-                },
-                "potassium": {
-                    "value": 405,
-                    "unit": "mg"
-                },
-                "sodium": {
-                    "value": 86,
-                    "unit": "mg"
-                },
-                "vitaminB12": {
-                    "value": 1.19,
-                    "unit": "mcg"
-                }
-            }
-        },
-        "source": "USDA FoodData Central SR Legacy",
-        "sourceIdentifier": "172429",
-        "provenance": {
-            "sourceDatabase": "USDA FoodData Central",
-            "sourceType": "SR Legacy",
-            "sourceId": "172429",
-            "ndbNumber": "17169",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory analytical assay"
-        },
-        "notes": "Braised lean goat meat; cooking concentrates protein to 27.1g/100g and heme iron to 3.73mg/100g."
-    },
-    {
-        "id": "VERA:food:tuna_canned_in_oil_drained",
-        "canonicalName": "Fish, tuna, light, canned in oil, drained solids",
-        "commonName": "Canned Tuna (in Oil, Drained)",
-        "aliases": [
-            "canned tuna in oil",
-            "tuna in oil drained",
-            "chunk light tuna in oil",
-            "oil packed tuna"
-        ],
-        "foodCategory": "Finfish and Marine Products",
-        "preparation": "canned light tuna in vegetable oil, solids drained",
-        "rawVsCooked": "not_applicable",
-        "referenceBasis": "per 100 g",
-        "servingInfo": {
-            "amount": 100,
-            "unit": "g",
-            "description": "100 g drained portion"
-        },
-        "composition": {
-            "energy": {
-                "value": 198,
-                "unit": "kcal",
-                "kJ": 828
-            },
-            "macronutrients": {
-                "protein": {
-                    "value": 29.13,
-                    "unit": "g"
-                },
-                "carbohydrate": {
-                    "value": 0,
-                    "unit": "g"
-                },
-                "totalFat": {
-                    "value": 8.21,
-                    "unit": "g"
-                },
-                "dietaryFiber": {
-                    "value": 0,
-                    "unit": "g"
-                },
-                "saturatedFat": {
-                    "value": 1.48,
-                    "unit": "g"
-                },
-                "water": {
-                    "value": 59.88,
-                    "unit": "g"
-                }
-            },
-            "micronutrients": {
-                "calcium": {
-                    "value": 13,
-                    "unit": "mg"
-                },
-                "iron": {
-                    "value": 1.39,
-                    "unit": "mg"
-                },
-                "magnesium": {
-                    "value": 31,
-                    "unit": "mg"
-                },
-                "zinc": {
-                    "value": 0.85,
-                    "unit": "mg"
-                },
-                "potassium": {
-                    "value": 204,
-                    "unit": "mg"
-                },
-                "sodium": {
-                    "value": 396,
-                    "unit": "mg"
-                },
-                "vitaminB12": {
-                    "value": 2.2,
-                    "unit": "mcg"
-                }
-            }
-        },
-        "source": "USDA FoodData Central SR Legacy",
-        "sourceIdentifier": "173714",
-        "provenance": {
-            "sourceDatabase": "USDA FoodData Central",
-            "sourceType": "SR Legacy",
-            "sourceId": "173714",
-            "ndbNumber": "15126",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory analytical assay"
-        },
-        "notes": "Light chunk tuna canned in vegetable oil and drained; higher caloric and lipid density than water-packed tuna."
-    },
-    {
-        "id": "VERA:food:yogurt_greek_whole_milk_plain",
-        "canonicalName": "Yogurt, Greek, plain, whole milk",
-        "commonName": "Greek Yogurt (Plain, Whole Milk)",
-        "aliases": [
-            "whole milk greek yogurt",
-            "full fat greek yogurt",
-            "plain whole milk greek yogurt",
-            "greek style curd whole milk"
-        ],
-        "foodCategory": "Dairy and Egg Products",
-        "preparation": "strained whole-milk cultured yogurt, plain",
-        "rawVsCooked": "not_applicable",
-        "referenceBasis": "per 100 g",
-        "servingInfo": {
-            "amount": 170,
-            "unit": "g",
-            "description": "1 container (approx. 170 g / 6 oz)"
-        },
-        "composition": {
-            "energy": {
-                "value": 97,
-                "unit": "kcal",
-                "kJ": 406
-            },
-            "macronutrients": {
-                "protein": {
-                    "value": 9,
-                    "unit": "g"
-                },
-                "carbohydrate": {
-                    "value": 3.98,
-                    "unit": "g"
-                },
-                "totalFat": {
-                    "value": 5,
-                    "unit": "g"
-                },
-                "dietaryFiber": {
-                    "value": 0,
-                    "unit": "g"
-                },
-                "saturatedFat": {
-                    "value": 2.39,
-                    "unit": "g"
-                },
-                "totalSugars": {
-                    "value": 3.98,
-                    "unit": "g"
-                },
-                "water": {
-                    "value": 81.3,
-                    "unit": "g"
-                }
-            },
-            "micronutrients": {
-                "calcium": {
-                    "value": 100,
-                    "unit": "mg"
-                },
-                "iron": {
-                    "value": 0.05,
-                    "unit": "mg"
-                },
-                "magnesium": {
-                    "value": 11,
-                    "unit": "mg"
-                },
-                "zinc": {
-                    "value": 0.52,
-                    "unit": "mg"
-                },
-                "potassium": {
-                    "value": 141,
-                    "unit": "mg"
-                },
-                "sodium": {
-                    "value": 35,
-                    "unit": "mg"
-                },
-                "vitaminB12": {
-                    "value": 0.52,
-                    "unit": "mcg"
-                }
-            }
-        },
-        "source": "USDA FoodData Central SR Legacy",
-        "sourceIdentifier": "170891",
-        "provenance": {
-            "sourceDatabase": "USDA FoodData Central",
-            "sourceType": "SR Legacy",
-            "sourceId": "170891",
-            "ndbNumber": "01258",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory analytical assay"
-        },
-        "notes": "Whole-milk strained Greek yogurt providing balanced creaminess and concentrated casein/whey protein."
-    },
-    {
-        "id": "VERA:food:egg_white_boiled",
-        "canonicalName": "Egg, white, cooked, hard-boiled",
-        "commonName": "Egg White (Hard-Boiled)",
-        "aliases": [
-            "egg white boiled",
-            "hard boiled egg white",
-            "boiled egg white",
-            "egg whites cooked"
-        ],
-        "foodCategory": "Dairy and Egg Products",
-        "preparation": "cooked, hard-boiled, yolk removed",
-        "rawVsCooked": "cooked",
-        "referenceBasis": "per 100 g",
-        "servingInfo": {
-            "amount": 33,
-            "unit": "g",
-            "description": "1 large egg white (approx. 33 g)"
-        },
-        "composition": {
-            "energy": {
-                "value": 52,
-                "unit": "kcal",
-                "kJ": 218
-            },
-            "macronutrients": {
-                "protein": {
-                    "value": 10.9,
-                    "unit": "g"
-                },
-                "carbohydrate": {
-                    "value": 0.73,
-                    "unit": "g"
-                },
-                "totalFat": {
-                    "value": 0.17,
-                    "unit": "g"
-                },
-                "dietaryFiber": {
-                    "value": 0,
-                    "unit": "g"
-                },
-                "saturatedFat": {
-                    "value": 0.03,
-                    "unit": "g"
-                },
-                "water": {
-                    "value": 87.57,
-                    "unit": "g"
-                }
-            },
-            "micronutrients": {
-                "calcium": {
-                    "value": 7,
-                    "unit": "mg"
-                },
-                "iron": {
-                    "value": 0.08,
-                    "unit": "mg"
-                },
-                "magnesium": {
-                    "value": 11,
-                    "unit": "mg"
-                },
-                "zinc": {
-                    "value": 0.03,
-                    "unit": "mg"
-                },
-                "potassium": {
-                    "value": 163,
-                    "unit": "mg"
-                },
-                "sodium": {
-                    "value": 166,
-                    "unit": "mg"
-                },
-                "vitaminB12": {
-                    "value": 0.09,
-                    "unit": "mcg"
-                }
-            }
-        },
-        "source": "USDA FoodData Central SR Legacy",
-        "sourceIdentifier": "172184",
-        "provenance": {
-            "sourceDatabase": "USDA FoodData Central",
-            "sourceType": "SR Legacy",
-            "sourceId": "172184",
-            "ndbNumber": "01124",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory analytical assay"
-        },
-        "notes": "Hard-boiled egg albumin (white); isolated pure protein source virtually devoid of lipids and cholesterol."
     },
     {
         "id": "VERA:food:chia_seeds_raw",
@@ -5160,12 +4540,8 @@
             "sourceType": "SR Legacy",
             "sourceId": "170554",
             "ndbNumber": "12006",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Raw chia seeds (Salvia hispanica); rich in mucilaginous soluble fiber (34.4g) and alpha-linolenic acid (ALA)."
     },
@@ -5259,12 +4635,8 @@
             "sourceType": "SR Legacy",
             "sourceId": "169414",
             "ndbNumber": "12220",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA analytical chemical laboratory assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Whole brown flaxseed (Linum usitatissimum); dense in lignans, magnesium, and plant omega-3 fatty acids."
     },
@@ -5358,12 +4730,8 @@
             "sourceType": "SR Legacy",
             "sourceId": "170556",
             "ndbNumber": "12014",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory analytical assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "Hulled raw pumpkin seeds (pepitas); exceptionally high plant-based protein (30.23g/100g), zinc (7.81mg), and magnesium (592mg)."
     },
@@ -5456,12 +4824,8 @@
             "sourceType": "SR Legacy",
             "sourceId": "171413",
             "ndbNumber": "04053",
-            "evidenceTier": "laboratory_verified",
-            "derivationMethod": "direct_analytical_assay"
-        },
-        "confidence": {
-            "rating": "high",
-            "basis": "Official USDA laboratory analytical assay"
+            "evidenceTier": "needs_review",
+            "derivationMethod": "transcription"
         },
         "notes": "100% lipid extract from Olea europaea; predominantly oleic acid (monounsaturated fatty acid ~73g/100g) and polyphenolic antioxidant fractions."
     }
@@ -5657,6 +5021,10 @@
             errors.push("Missing provenance: must be a valid provenance metadata object");
         } else {
             var prov = entity.provenance;
+            if (prov.sourceId !== activeSources[entity.id] || entity.sourceIdentifier !== prov.sourceId ||
+                prov.evidenceTier !== 'needs_review') {
+                errors.push("Source mapping or review state differs from the preview register");
+            }
             if (typeof prov.sourceDatabase !== 'string' || !prov.sourceDatabase.trim()) {
                 errors.push("Missing provenance.sourceDatabase");
             }
@@ -5691,7 +5059,8 @@
     // =========================================================================
 
     function deriveServingValues(entity, customGrams) {
-        if (!entity || !entity.composition || !entity.servingInfo) return null;
+        if (!entity || !entity.composition || !entity.servingInfo || isWithdrawn(entity.id)) return null;
+        if (customGrams !== undefined && (!Number.isFinite(customGrams) || customGrams <= 0)) return null;
         var grams = (typeof customGrams === 'number' && isFinite(customGrams) && customGrams > 0)
             ? customGrams
             : entity.servingInfo.amount;
@@ -5826,7 +5195,8 @@
     var VERA_CANONICAL_NUTRITION_STORE = Object.freeze({
         domain: "nutrition",
         subDomain: "protein,carbohydrate,fiber,indian_staples,batch2",
-        version: "2.0.0",
+        version: "0.1.1",
+        isWithdrawn: isWithdrawn,
         referenceStandard: "per 100 g",
         authoritativeSource: "USDA FoodData Central SR Legacy",
 
