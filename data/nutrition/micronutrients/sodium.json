@@ -1,0 +1,130 @@
+{
+  "id": "VERA:nutrient:sodium",
+  "canonicalName": "Sodium (Na+)",
+  "commonName": "Sodium",
+  "aliases": [
+    "sodium cation",
+    "Na",
+    "Na+",
+    "salt sodium"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "electrolyte",
+    "chemicalClass": "Alkali metal monovalent cation",
+    "solubility": "water_soluble"
+  },
+  "status": "provisional",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Ionic Sodium (Na+)",
+      "formula": "Na+",
+      "bioactivity": "Predominant extracellular monovalent osmotic cation"
+    },
+    {
+      "name": "Sodium chloride",
+      "formula": "NaCl",
+      "bioactivity": "Primary dietary salt matrix"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Principal extracellular fluid osmole maintaining extracellular volume, arterial blood pressure, and secondary active nutrient transport.",
+    "mechanismsOfAction": [
+      "Primary determinant of extracellular fluid (ECF) tonicity and intravascular plasma volume",
+      "Generation of the transmembrane electrochemical gradient via Na+/K+-ATPase driving secondary active transport of glucose (SGLT1) and amino acids",
+      "Initiation of rapid upstroke in neuronal and myocardial action potentials via voltage-gated sodium channels (Nav)",
+      "Renal regulation of acid-base balance via apical Na+/H+ exchanger (NHE3)"
+    ],
+    "targetTissues": [
+      "Extracellular fluid compartment",
+      "Vascular endothelium",
+      "Renal nephrons",
+      "Peripheral nerve axons"
+    ],
+    "enzymesAndCofactors": [
+      "Na+/K+-ATPase",
+      "SGLT1",
+      "ENaC",
+      "NHE3",
+      "Renin-angiotensin-aldosterone system (RAAS)"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "adequateIntake": {
+      "value": 1500,
+      "unit": "mg/day (adults)",
+      "population": "Adult men and women (19+ years)",
+      "authority": "National Academies of Sciences, Engineering, and Medicine (NASEM 2019)"
+    },
+    "tolerableUpperIntakeLevel": {
+      "value": 2300,
+      "unit": "mg/day (Chronic Disease Risk Reduction level / CDRR)",
+      "population": "Adults (19+ years, based on cardiovascular and hypertension risk)",
+      "authority": "National Academies of Sciences, Engineering, and Medicine (NASEM 2019)"
+    },
+    "measuredDietaryDensity": "1 to 200 mg per 100 g unprocessed whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Skinless Roasted Chicken Breast (74 mg/100g, natural whole-tissue sodium)",
+      "Roasted Turkey Breast (54 mg/100g)",
+      "Hard-Boiled Eggs (124 mg/100g)",
+      "Firm Tofu (14 mg/100g)",
+      "Cooked Red Kidney Beans (2 mg/100g, unseasoned)",
+      "Baked Russet Potato (5 mg/100g, unseasoned)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:chicken_breast_roasted",
+      "VERA:food:turkey_breast_roasted",
+      "VERA:food:egg_hard_boiled",
+      "VERA:food:tofu_firm",
+      "VERA:food:red_kidney_beans_boiled",
+      "VERA:food:potato_russet_baked"
+    ],
+    "matrixEffects": "Naturally occurring whole food matrices possess extremely low sodium concentrations; over 70% of dietary sodium in modernized populations derives from commercial food processing."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Near 100% absorption throughout the small intestine via nutrient-coupled transport (SGLT1), electroneutral NaCl absorption (NHE3/DRA coupling), and electrogenic absorption via ENaC in the distal colon.",
+    "absorptionTransporters": [
+      "SGLT1 (SLC5A1)",
+      "NHE3 (SLC9A3)",
+      "ENaC (SCNN1A)"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "D-Glucose and Amino Acids",
+        "mechanism": "Co-transport across apical enterocyte brush border via SGLT1 and amino acid carriers.",
+        "effect": "Drives rapid water solvent drag and systemic rehydration."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Excess Dietary Sodium vs. Potassium and Calcium",
+        "mechanism": "High sodium intake downregulates renal tubular calcium reabsorption and increases kaliuresis.",
+        "effect": "Promotes hypercalciuria and urinary potassium loss."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Sodium and Potassium (National Academies 2019)"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-05064",
+      "NASEM-DRI-SODIUM-POTASSIUM-2019"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Inter-individual blood pressure responsiveness to dietary sodium reduction varies based on renal genetics, age, and background potassium intake."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

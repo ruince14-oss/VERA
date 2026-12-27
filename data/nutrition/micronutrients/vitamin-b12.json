@@ -1,0 +1,138 @@
+{
+  "id": "VERA:nutrient:vitamin_b12",
+  "canonicalName": "Cobalamin / Vitamin B12",
+  "commonName": "Vitamin B12 (Cobalamin)",
+  "aliases": [
+    "cobalamin",
+    "cyanocobalamin",
+    "methylcobalamin",
+    "adenosylcobalamin",
+    "extrinsic factor"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "vitamin",
+    "chemicalClass": "Corrinoid ring coordinating a central cobalt ion",
+    "solubility": "water_soluble"
+  },
+  "status": "provisional",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Methylcobalamin",
+      "formula": "C63H91CoN13O14P",
+      "bioactivity": "Cytosolic coenzyme for methionine synthase"
+    },
+    {
+      "name": "5'-Deoxyadenosylcobalamin",
+      "formula": "C72H100CoN18O17P",
+      "bioactivity": "Mitochondrial coenzyme for methylmalonyl-CoA mutase"
+    },
+    {
+      "name": "Hydroxocobalamin",
+      "formula": "C62H89CoN13O15P",
+      "bioactivity": "Naturally occurring bacterial vitamer"
+    },
+    {
+      "name": "Cyanocobalamin",
+      "formula": "C63H88CoN14O14P",
+      "bioactivity": "Synthetic shelf-stable vitamer"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Essential organometallic cofactor for methionine synthase (homocysteine remethylation) and methylmalonyl-CoA mutase (myelin and odd-chain fatty acid metabolism).",
+    "mechanismsOfAction": [
+      "Methyl group transfer from 5-MTHF to homocysteine forming methionine via methionine synthase",
+      "Isomerization of methylmalonyl-CoA to succinyl-CoA entering the Krebs cycle",
+      "Prevention of toxic methylmalonic acid (MMA) accumulation preserving central nervous system myelin sheaths",
+      "Support of erythroblast nuclear maturation preventing megaloblastic erythropoiesis"
+    ],
+    "targetTissues": [
+      "Hematopoietic bone marrow",
+      "Central and peripheral nervous system myelinated axons",
+      "Liver (primary storage reservoir)"
+    ],
+    "enzymesAndCofactors": [
+      "Methionine synthase (MTR)",
+      "Methylmalonyl-CoA mutase (MUT)",
+      "Gastric intrinsic factor (GIF)",
+      "Transcobalamin II (TCN2)"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "recommendedDietaryAllowance": {
+      "value": 2.4,
+      "unit": "mcg/day",
+      "population": "Adult men and women (19+ years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "0 to 10.0 mcg per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Canned Light Tuna (2.99 mcg/100g)",
+      "Wild Atlantic Salmon (2.80 mcg/100g)",
+      "Hard-Boiled Eggs (1.11 mcg/100g)",
+      "Nonfat Plain Greek Yogurt (0.75 mcg/100g)",
+      "Roasted Turkey Breast (0.40 mcg/100g)",
+      "Skinless Roasted Chicken Breast (0.34 mcg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:canned_tuna_water",
+      "VERA:food:wild_atlantic_salmon",
+      "VERA:food:egg_hard_boiled",
+      "VERA:food:greek_yogurt_plain",
+      "VERA:food:turkey_breast_roasted",
+      "VERA:food:chicken_breast_roasted"
+    ],
+    "matrixEffects": "Bound tightly to animal dietary proteins; requires gastric acid and pepsin to release cobalamin for binding to salivary haptocorrin."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Gastric acid/pepsin release, haptocorrin binding in stomach, pancreatic protease cleavage in duodenum, binding to gastric intrinsic factor (IF), endocytosis of IF-B12 complex via cubam receptor in terminal ileum.",
+    "absorptionTransporters": [
+      "Cubam receptor complex (Cubilin / Amnionless)",
+      "MDR1 (ABCB1)"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Folate (Vitamin B9)",
+        "mechanism": "Methylcobalamin accepts methyl group from 5-MTHF in the methionine synthase reaction.",
+        "effect": "Permits reciprocal recycling of folate and homocysteine clearance."
+      },
+      {
+        "nutrientOrCompound": "Gastric Hydrochloric Acid",
+        "mechanism": "Acidic denaturation is strictly required to uncouple protein-bound food cobalamin.",
+        "effect": "Essential pre-requisite for food cobalamin bioavailability."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Proton Pump Inhibitors and Atrophic Gastritis",
+        "mechanism": "Hypochlorhydria suppresses peptic cleavage of protein-bound B12.",
+        "effect": "Induces progressive food-cobalamin malabsorption."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Vitamin B12 (National Academies)"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-15077",
+      "USDA-SR-LEGACY-05064",
+      "IOM-DRI-BCOMPLEX-1998"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Enterohepatic recirculation recovers several micrograms daily, delaying onset of overt clinical deficiency by years during low intake."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

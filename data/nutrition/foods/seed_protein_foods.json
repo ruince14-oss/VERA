@@ -1,0 +1,1429 @@
+[
+  {
+    "id": "VERA:food:chicken_breast_roasted",
+    "canonicalName": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+    "commonName": "Roasted Chicken Breast",
+    "aliases": [
+      "roasted chicken breast",
+      "chicken breast",
+      "skinless chicken breast cooked"
+    ],
+    "foodCategory": "Poultry Products",
+    "preparation": "cooked, roasted",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 85,
+      "unit": "g",
+      "description": "3 oz cooked fillet"
+    },
+    "composition": {
+      "energy": {
+        "value": 165,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 31.02,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 0,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 3.57,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0,
+          "unit": "g"
+        },
+        "water": {
+          "value": 65.26,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 15,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 1.04,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 1,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 29,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 74,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 256,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0.34,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "171477",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "171477",
+      "ndbNumber": "05064",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Values apply specifically to roasted broiler/fryer breast meat without skin. Thermal moisture loss during roasting concentrates macronutrient and mineral density relative to raw state."
+  },
+  {
+    "id": "VERA:food:turkey_breast_roasted",
+    "canonicalName": "Turkey, whole, breast, meat only, cooked, roasted",
+    "commonName": "Roasted Turkey Breast",
+    "aliases": [
+      "roasted turkey breast",
+      "turkey breast",
+      "skinless turkey breast cooked"
+    ],
+    "foodCategory": "Poultry Products",
+    "preparation": "cooked, roasted",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 85,
+      "unit": "g",
+      "description": "3 oz cooked portion"
+    },
+    "composition": {
+      "energy": {
+        "value": 147,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 30.06,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 0,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 2.08,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0,
+          "unit": "g"
+        },
+        "water": {
+          "value": 67.06,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 14,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 1.43,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 1.72,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 30,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 54,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 293,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0.4,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "171496",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "171496",
+      "ndbNumber": "05194",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Values apply to meat only from whole roasted turkey breast with skin removed. Lean avian myofibrillar protein matrix."
+  },
+  {
+    "id": "VERA:food:egg_whole_hard_boiled",
+    "canonicalName": "Egg, whole, cooked, hard-boiled",
+    "commonName": "Hard-Boiled Egg",
+    "aliases": [
+      "hard boiled egg",
+      "boiled egg",
+      "whole egg cooked"
+    ],
+    "foodCategory": "Dairy and Egg Products",
+    "preparation": "cooked, hard-boiled",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 50,
+      "unit": "g",
+      "description": "1 large egg"
+    },
+    "composition": {
+      "energy": {
+        "value": 155,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 12.58,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 1.12,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 10.61,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0,
+          "unit": "g"
+        },
+        "water": {
+          "value": 74.62,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 50,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 1.19,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 1.05,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 10,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 124,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 126,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 1.11,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "173424",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "173424",
+      "ndbNumber": "01129",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Per 100 g standardized basis (equivalent to approximately 2 large 50 g eggs). Complete amino acid score matrix comprising ovalbumin, ovotransferrin, and yolk phosphoproteins."
+  },
+  {
+    "id": "VERA:food:salmon_atlantic_wild_cooked",
+    "canonicalName": "Fish, salmon, Atlantic, wild, cooked, dry heat",
+    "commonName": "Cooked Wild Atlantic Salmon",
+    "aliases": [
+      "wild salmon cooked",
+      "cooked salmon",
+      "atlantic salmon wild dry heat"
+    ],
+    "foodCategory": "Finfish and Marine Products",
+    "preparation": "cooked, dry heat",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 85,
+      "unit": "g",
+      "description": "3 oz cooked fillet"
+    },
+    "composition": {
+      "energy": {
+        "value": 182,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 25.44,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 0,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 8.13,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0,
+          "unit": "g"
+        },
+        "water": {
+          "value": 65.41,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 12,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.8,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.64,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 37,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 56,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 628,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 3.05,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "171998",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "171998",
+      "ndbNumber": "15077",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Values apply to wild Atlantic salmon fillet prepared by dry heat without added cooking fat. Marine protein matrix rich in long-chain polyunsaturated fatty acids."
+  },
+  {
+    "id": "VERA:food:tuna_light_canned_water",
+    "canonicalName": "Fish, tuna, light, canned in water, without salt, drained solids",
+    "commonName": "Canned Light Tuna in Water",
+    "aliases": [
+      "canned tuna",
+      "tuna in water",
+      "light tuna canned drained"
+    ],
+    "foodCategory": "Finfish and Marine Products",
+    "preparation": "canned in water, drained solids",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 85,
+      "unit": "g",
+      "description": "3 oz drained solids"
+    },
+    "composition": {
+      "energy": {
+        "value": 116,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 25.51,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 0,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.82,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0,
+          "unit": "g"
+        },
+        "water": {
+          "value": 72.58,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 11,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 1.54,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.92,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 31,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 43,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 237,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 2.99,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "171986",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "171986",
+      "ndbNumber": "15121",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Drained solids of light tuna canned in water without added salt. Exceptionally lean marine muscle protein matrix."
+  },
+  {
+    "id": "VERA:food:ground_beef_90_10_cooked",
+    "canonicalName": "Beef, ground, 90% lean meat / 10% fat, patty, cooked, pan-broiled",
+    "commonName": "Cooked Ground Beef (90% Lean)",
+    "aliases": [
+      "ground beef 90/10",
+      "lean ground beef cooked",
+      "beef patty 90 lean"
+    ],
+    "foodCategory": "Beef Products",
+    "preparation": "cooked, pan-broiled",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 85,
+      "unit": "g",
+      "description": "3 oz cooked patty"
+    },
+    "composition": {
+      "energy": {
+        "value": 204,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 25.2,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 0,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 10.7,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0,
+          "unit": "g"
+        },
+        "water": {
+          "value": 63.3,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 18,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 2.61,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 5.74,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 21,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 66,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 342,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 2.55,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "171793",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "171793",
+      "ndbNumber": "13346",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Pan-broiled patty prepared from raw 90% lean / 10% fat ground beef. Mammalian myofibrillar and connective tissue protein matrix with bioavailable heme iron."
+  },
+  {
+    "id": "VERA:food:greek_yogurt_nonfat_plain",
+    "canonicalName": "Yogurt, Greek, plain, nonfat",
+    "commonName": "Nonfat Plain Greek Yogurt",
+    "aliases": [
+      "plain greek yogurt",
+      "nonfat greek yogurt",
+      "greek yogurt zero fat"
+    ],
+    "foodCategory": "Dairy and Egg Products",
+    "preparation": "cultured, strained",
+    "rawVsCooked": "not_applicable",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 170,
+      "unit": "g",
+      "description": "1 standard container (approx. 6 oz)"
+    },
+    "composition": {
+      "energy": {
+        "value": 59,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 10.19,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 3.6,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.39,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0,
+          "unit": "g"
+        },
+        "water": {
+          "value": 85.1,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 110,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.05,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.52,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 11,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 36,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 141,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0.75,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "170894",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "170894",
+      "ndbNumber": "01256",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Strained cultured dairy product with liquid whey removed, concentrating micellar casein and lactalbumin proteins."
+  },
+  {
+    "id": "VERA:food:cottage_cheese_lowfat_2pct",
+    "canonicalName": "Cheese, cottage, lowfat, 2% milkfat",
+    "commonName": "2% Lowfat Cottage Cheese",
+    "aliases": [
+      "cottage cheese 2%",
+      "lowfat cottage cheese",
+      "2% cottage cheese curd"
+    ],
+    "foodCategory": "Dairy and Egg Products",
+    "preparation": "cultured, unripened curd",
+    "rawVsCooked": "not_applicable",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 113,
+      "unit": "g",
+      "description": "1/2 cup curd"
+    },
+    "composition": {
+      "energy": {
+        "value": 81,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 10.45,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 4.76,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 2.27,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0,
+          "unit": "g"
+        },
+        "water": {
+          "value": 81.24,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 111,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.14,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.4,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 9,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 308,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 125,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0.47,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "172182",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "172182",
+      "ndbNumber": "01015",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Unripened acid/rennet-coagulated dairy curd with 2% cream dressing added. Slowly digested casein-rich matrix."
+  },
+  {
+    "id": "VERA:food:milk_whole_3_25_fat",
+    "canonicalName": "Milk, whole, 3.25% milkfat, with added vitamin D",
+    "commonName": "Whole Milk (3.25%)",
+    "aliases": [
+      "whole milk",
+      "fluid whole milk",
+      "cow milk 3.25%"
+    ],
+    "foodCategory": "Dairy and Egg Products",
+    "preparation": "pasteurized, fluid",
+    "rawVsCooked": "not_applicable",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 244,
+      "unit": "g",
+      "description": "1 cup (8 fl oz)"
+    },
+    "composition": {
+      "energy": {
+        "value": 61,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 3.15,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 4.78,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 3.27,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0,
+          "unit": "g"
+        },
+        "water": {
+          "value": 88.13,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 113,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.03,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.37,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 10,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 43,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 132,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0.45,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "171265",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "171265",
+      "ndbNumber": "01211",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Standard fluid bovine milk. Protein fraction consists of approximately 80% micellar casein and 20% soluble whey proteins."
+  },
+  {
+    "id": "VERA:food:lentils_mature_cooked_boiled",
+    "canonicalName": "Lentils, mature seeds, cooked, boiled, without salt",
+    "commonName": "Cooked Lentils",
+    "aliases": [
+      "cooked lentils",
+      "boiled lentils",
+      "lentils"
+    ],
+    "foodCategory": "Legumes and Legume Products",
+    "preparation": "cooked, boiled",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 198,
+      "unit": "g",
+      "description": "1 cup cooked"
+    },
+    "composition": {
+      "energy": {
+        "value": 116,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 9.02,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 20.13,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.38,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 7.9,
+          "unit": "g"
+        },
+        "water": {
+          "value": 69.64,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 19,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 3.33,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 1.27,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 36,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 2,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 369,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "172421",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "172421",
+      "ndbNumber": "16070",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Cooked boiled from mature dried seeds without added sodium. High-fiber intact botanical legume matrix rich in globulin and albumin storage proteins."
+  },
+  {
+    "id": "VERA:food:tofu_firm_prepared",
+    "canonicalName": "Tofu, firm, prepared with calcium sulfate and magnesium chloride",
+    "commonName": "Firm Tofu",
+    "aliases": [
+      "firm tofu",
+      "soybean curd firm",
+      "tofu nigari calcium"
+    ],
+    "foodCategory": "Legumes and Legume Products",
+    "preparation": "precipitated curd, pressed",
+    "rawVsCooked": "not_applicable",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 126,
+      "unit": "g",
+      "description": "1/2 cup firm block"
+    },
+    "composition": {
+      "energy": {
+        "value": 78,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 9.04,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 2.85,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 4.17,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0.9,
+          "unit": "g"
+        },
+        "water": {
+          "value": 82.35,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 201,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 1.62,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.8,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 37,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 8,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 146,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "172448",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "172448",
+      "ndbNumber": "16126",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Soybean curd coagulated with calcium sulfate and nigari (magnesium chloride). Precipitated glycinin and conglycinin protein network."
+  },
+  {
+    "id": "VERA:food:chickpeas_cooked_boiled",
+    "canonicalName": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+    "commonName": "Cooked Chickpeas (Garbanzo Beans)",
+    "aliases": [
+      "cooked chickpeas",
+      "garbanzo beans cooked",
+      "boiled chickpeas",
+      "boiled chhole",
+      "cooked kabuli chana"
+    ],
+    "foodCategory": "Legumes and Legume Products",
+    "preparation": "cooked, boiled",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 164,
+      "unit": "g",
+      "description": "1 cup cooked"
+    },
+    "composition": {
+      "energy": {
+        "value": 164,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 8.86,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 27.42,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 2.59,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 7.6,
+          "unit": "g"
+        },
+        "water": {
+          "value": 60.21,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 49,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 2.89,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 1.53,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 48,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 7,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 291,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "173757",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "173757",
+      "ndbNumber": "16057",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Boiled mature pulse seeds without salt. Starchy pulse matrix delivering non-heme iron, resistant starch, and vicilin storage proteins."
+  },
+  {
+    "id": "VERA:food:black_beans_cooked_boiled",
+    "canonicalName": "Beans, black, mature seeds, cooked, boiled, without salt",
+    "commonName": "Cooked Black Beans",
+    "aliases": [
+      "cooked black beans",
+      "boiled black beans",
+      "black beans mature"
+    ],
+    "foodCategory": "Legumes and Legume Products",
+    "preparation": "cooked, boiled",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 172,
+      "unit": "g",
+      "description": "1 cup cooked"
+    },
+    "composition": {
+      "energy": {
+        "value": 132,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 8.86,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 23.71,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.54,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 8.7,
+          "unit": "g"
+        },
+        "water": {
+          "value": 65.44,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 27,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 2.1,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 1.12,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 60,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 1,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 355,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "173735",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "173735",
+      "ndbNumber": "16015",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Boiled mature black turtle beans without added sodium. Phaseolin protein matrix with high soluble and insoluble cell-wall fibers."
+  },
+  {
+    "id": "VERA:food:edamame_frozen_prepared",
+    "canonicalName": "Edamame, frozen, prepared",
+    "commonName": "Prepared Edamame (Soybeans)",
+    "aliases": [
+      "edamame",
+      "green soybeans prepared",
+      "edamame beans"
+    ],
+    "foodCategory": "Legumes and Legume Products",
+    "preparation": "cooked, boiled/steamed",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 155,
+      "unit": "g",
+      "description": "1 cup shelled edamame"
+    },
+    "composition": {
+      "energy": {
+        "value": 121,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 11.91,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 8.91,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 5.2,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 5.2,
+          "unit": "g"
+        },
+        "water": {
+          "value": 72.82,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 63,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 2.27,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 1.37,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 64,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 6,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 436,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "168411",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "168411",
+      "ndbNumber": "11212",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Immature whole soybean pods harvested before seed hardening; prepared from frozen state. Natural combination of complete plant protein and dietary fibers."
+  },
+  {
+    "id": "VERA:food:peanuts_dry_roasted_unsalted",
+    "canonicalName": "Peanuts, all types, dry-roasted, without salt",
+    "commonName": "Dry-Roasted Peanuts",
+    "aliases": [
+      "roasted peanuts",
+      "dry roasted peanuts",
+      "unsalted peanuts"
+    ],
+    "foodCategory": "Legumes and Legume Products",
+    "preparation": "cooked, dry-roasted",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 28.35,
+      "unit": "g",
+      "description": "1 oz (approx. 28 g)"
+    },
+    "composition": {
+      "energy": {
+        "value": 587,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 24.35,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 21.26,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 49.66,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 8.4,
+          "unit": "g"
+        },
+        "water": {
+          "value": 1.76,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 54,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 2.05,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 3.31,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 176,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 6,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 658,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "173806",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "173806",
+      "ndbNumber": "16390",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Botanical subterranean legume; dense mono/polyunsaturated lipid and arachin/conarachin protein matrix dry-roasted without salt."
+  }
+]

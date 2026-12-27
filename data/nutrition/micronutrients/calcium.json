@@ -1,0 +1,138 @@
+{
+  "id": "VERA:nutrient:calcium",
+  "canonicalName": "Calcium (Ca2+)",
+  "commonName": "Calcium",
+  "aliases": [
+    "calcium cation",
+    "Ca",
+    "Ca2+",
+    "hydroxyapatite calcium"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "mineral",
+    "chemicalClass": "Alkaline earth metal divalent cation",
+    "solubility": "not_applicable"
+  },
+  "status": "verified",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Ionic Calcium (Ca2+)",
+      "formula": "Ca2+",
+      "bioactivity": "Physiologically active ionized signaling species"
+    },
+    {
+      "name": "Hydroxyapatite",
+      "formula": "Ca10(PO4)6(OH)2",
+      "bioactivity": "Crystalline structural skeletal matrix mineral"
+    },
+    {
+      "name": "Calcium carbonate / Calcium citrate",
+      "bioactivity": "Dietary and supplemental salt forms"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Primary skeletal bone structural mineral, neuromuscular excitation-contraction coupling mediator, and intracellular second messenger.",
+    "mechanismsOfAction": [
+      "Deposition into bone osteoid matrix forming crystalline hydroxyapatite providing compressive skeletal rigidity",
+      "Binding to troponin C initiating actin-myosin cross-bridge cycling in skeletal and cardiac muscle",
+      "Triggering vesicular exocytosis of neurotransmitters at presynaptic terminals and hormones (insulin) from endocrine cells",
+      "Obligate cofactor (Factor IV) in the enzymatic blood clotting cascade"
+    ],
+    "targetTissues": [
+      "Skeletal bones and teeth (99% of total body calcium)",
+      "Myocardium and skeletal muscle",
+      "Neuromuscular junctions",
+      "Vascular smooth muscle"
+    ],
+    "enzymesAndCofactors": [
+      "TRPV6",
+      "Calbindin-D9k",
+      "PMCA1b",
+      "Calcium/calmodulin-dependent protein kinase (CaMK)",
+      "Phospholipase C"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "recommendedDietaryAllowance": {
+      "value": 1000,
+      "unit": "mg/day (adults 19–50 years) / 1200 mg/day (women 51+, men 71+)",
+      "population": "Adult men and women (19–50 years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "tolerableUpperIntakeLevel": {
+      "value": 2500,
+      "unit": "mg/day",
+      "population": "Adults (19–50 years, based on nephrolithiasis and milk-alkali risk)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "10 to 683 mg per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Firm Tofu with Calcium Sulfate (683 mg/100g)",
+      "Nonfat Plain Greek Yogurt (110 mg/100g)",
+      "Cooked Spinach (99 mg/100g)",
+      "Cooked Red Kidney Beans (35 mg/100g)",
+      "Skinless Roasted Chicken Breast (15 mg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:tofu_firm",
+      "VERA:food:greek_yogurt_plain",
+      "VERA:food:red_kidney_beans_boiled",
+      "VERA:food:chicken_breast_roasted"
+    ],
+    "matrixEffects": "Spinach and beet greens contain high oxalic acid which binds calcium into insoluble calcium oxalate, suppressing fractional absorption to under 5%."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Saturable transcellular active transport in duodenum/jejunum regulated by calcitriol (via TRPV6, calbindin-D9k, PMCA1b); nonsaturable paracellular passive diffusion throughout jejunum and ileum.",
+    "absorptionTransporters": [
+      "TRPV6",
+      "Calbindin-D9k",
+      "PMCA1b (ATP2B1)",
+      "NCX1 (SLC8A1)"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Vitamin D (Calcitriol)",
+        "mechanism": "VDR activation upregulates apical TRPV6 channels, intracellular calbindin shuttles, and basolateral PMCA1b pumps.",
+        "effect": "Triples fractional intestinal calcium absorption."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Non-Heme Iron and Zinc",
+        "mechanism": "High luminal calcium concentrations compete with non-heme iron and zinc for mucosal transport channels.",
+        "effect": "Dampens acute iron uptake when co-ingested in large amounts."
+      },
+      {
+        "nutrientOrCompound": "Dietary Oxalates and Phytates",
+        "mechanism": "Form insoluble precipitate complexes in the intestinal lumen that resist enzymatic cleavage.",
+        "effect": "Sharply restricts calcium bioavailability."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Calcium and Vitamin D (National Academies)"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-16159",
+      "USDA-SR-LEGACY-05064",
+      "IOM-DRI-CALCIUM-VITD-2011"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Tight homeostatic defense of ionized serum calcium by PTH and calcitriol obscures skeletal resorption status on routine serum panels."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

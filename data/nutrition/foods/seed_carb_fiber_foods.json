@@ -1,0 +1,1433 @@
+[
+  {
+    "id": "VERA:food:oats_rolled_dry",
+    "canonicalName": "Cereals, oats, regular and quick, not fortified, dry",
+    "commonName": "Oats, Regular and Quick (Dry)",
+    "aliases": [
+      "rolled oats",
+      "oatmeal dry",
+      "quick oats",
+      "rolled oats dry",
+      "regular oats",
+      "oats dry"
+    ],
+    "foodCategory": "Cereal Grains and Pasta",
+    "preparation": "dry, rolled",
+    "rawVsCooked": "raw",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 40,
+      "unit": "g",
+      "description": "1/2 cup dry"
+    },
+    "composition": {
+      "energy": {
+        "value": 379,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 13.15,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 67.7,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 6.52,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 10.1,
+          "unit": "g"
+        },
+        "water": {
+          "value": 10.84,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 52,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 4.25,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 3.64,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 138,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 6,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 362,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "173904",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "173904",
+      "ndbNumber": "08120",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-09",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Unfortified dry oats (regular and quick oats) assayed by USDA SR Legacy. Whole grain groats delivering starch endosperm encased in beta-glucan soluble fiber matrix."
+  },
+  {
+    "id": "VERA:food:rice_brown_longgrain_cooked",
+    "canonicalName": "Rice, brown, long-grain, cooked",
+    "commonName": "Cooked Long-Grain Brown Rice",
+    "aliases": [
+      "cooked brown rice",
+      "brown rice cooked",
+      "long grain brown rice cooked"
+    ],
+    "foodCategory": "Cereal Grains and Pasta",
+    "preparation": "cooked, boiled/steamed",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 195,
+      "unit": "g",
+      "description": "1 cup cooked"
+    },
+    "composition": {
+      "energy": {
+        "value": 123,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 2.74,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 25.58,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.97,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 1.6,
+          "unit": "g"
+        },
+        "water": {
+          "value": 70.37,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 10,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.56,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.71,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 44,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 4,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 79,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "169704",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "169704",
+      "ndbNumber": "20037",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Intact caryopsis grain cooked without salt, retaining the bran layer and germ delivering complex amylose/amylopectin starch."
+  },
+  {
+    "id": "VERA:food:quinoa_cooked",
+    "canonicalName": "Quinoa, cooked",
+    "commonName": "Cooked Quinoa",
+    "aliases": [
+      "cooked quinoa",
+      "quinoa cooked",
+      "boiled quinoa"
+    ],
+    "foodCategory": "Cereal Grains and Pasta",
+    "preparation": "cooked, boiled",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 185,
+      "unit": "g",
+      "description": "1 cup cooked"
+    },
+    "composition": {
+      "energy": {
+        "value": 120,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 4.4,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 21.3,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 1.92,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 2.8,
+          "unit": "g"
+        },
+        "water": {
+          "value": 71.61,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 17,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 1.49,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 1.09,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 64,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 7,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 172,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "168917",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "168917",
+      "ndbNumber": "20137",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Chenopodium quinoa pseudocereal seed cooked without salt; provides complex starch alongside all essential amino acids."
+  },
+  {
+    "id": "VERA:food:bread_whole_wheat",
+    "canonicalName": "Bread, whole-wheat, commercially prepared",
+    "commonName": "Whole-Wheat Bread",
+    "aliases": [
+      "whole wheat bread",
+      "whole grain bread",
+      "100 percent whole wheat bread"
+    ],
+    "foodCategory": "Baked Products",
+    "preparation": "baked, commercially prepared",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 32,
+      "unit": "g",
+      "description": "1 slice"
+    },
+    "composition": {
+      "energy": {
+        "value": 252,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 12.45,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 42.71,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 3.5,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 6,
+          "unit": "g"
+        },
+        "water": {
+          "value": 39.01,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 161,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 2.47,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 1.77,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 75,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 455,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 254,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "172688",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "172688",
+      "ndbNumber": "18075",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Leavened baked product formulated from 100% whole-wheat flour containing bran, germ, and endosperm starch with arabinoxylan fiber."
+  },
+  {
+    "id": "VERA:food:pasta_whole_wheat_cooked",
+    "canonicalName": "Pasta, whole-wheat, cooked",
+    "commonName": "Cooked Whole-Wheat Pasta",
+    "aliases": [
+      "cooked whole wheat pasta",
+      "whole wheat spaghetti cooked",
+      "boiled whole wheat pasta"
+    ],
+    "foodCategory": "Cereal Grains and Pasta",
+    "preparation": "cooked, boiled",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 140,
+      "unit": "g",
+      "description": "1 cup cooked"
+    },
+    "composition": {
+      "energy": {
+        "value": 149,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 5.99,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 30.07,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 1.71,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 3.9,
+          "unit": "g"
+        },
+        "water": {
+          "value": 61.8,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 13,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 1.72,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 1.34,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 54,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 4,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 96,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "168910",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "168910",
+      "ndbNumber": "20125",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-09",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Extruded whole-durum wheat alimentary paste boiled without salt; compact protein-starch matrix moderating enzymatic amylolysis. Verified against USDA SR Legacy FDC 168910 / NDB 20125."
+  },
+  {
+    "id": "VERA:food:sweet_potato_baked",
+    "canonicalName": "Sweet potato, cooked, baked in skin, flesh, without salt",
+    "commonName": "Baked Sweet Potato",
+    "aliases": [
+      "baked sweet potato",
+      "sweet potato cooked",
+      "cooked sweet potato flesh"
+    ],
+    "foodCategory": "Vegetables and Vegetable Products",
+    "preparation": "cooked, baked in skin",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 114,
+      "unit": "g",
+      "description": "1 medium (approx. 2 inch diameter)"
+    },
+    "composition": {
+      "energy": {
+        "value": 90,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 2.01,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 20.71,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.15,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 3.3,
+          "unit": "g"
+        },
+        "water": {
+          "value": 75.78,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 38,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.69,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.32,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 27,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 36,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 475,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "168483",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "168483",
+      "ndbNumber": "11508",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Ipomoea batatas storage root baked in skin without salt; gelatinized complex starch with endogenous maltose and pectin."
+  },
+  {
+    "id": "VERA:food:potato_russet_baked",
+    "canonicalName": "Potatoes, Russet, flesh and skin, baked",
+    "commonName": "Baked Russet Potato (Flesh & Skin)",
+    "aliases": [
+      "baked potato",
+      "baked russet potato",
+      "potato baked with skin",
+      "russet potato baked"
+    ],
+    "foodCategory": "Vegetables and Vegetable Products",
+    "preparation": "cooked, baked",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 173,
+      "unit": "g",
+      "description": "1 medium potato (approx. 2-1/4 to 3-1/4 inch diameter)"
+    },
+    "composition": {
+      "energy": {
+        "value": 95,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 2.63,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 21.44,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.13,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 2.3,
+          "unit": "g"
+        },
+        "water": {
+          "value": 74.45,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 18,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 1.07,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.35,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 30,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 14,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 550,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "170030",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "170030",
+      "ndbNumber": "11356",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-09",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Solanum tuberosum Russet cultivar tuber baked with skin intact without salt; rich in potassium, complex amylopectin starch, and cell-wall fiber. Verified against USDA SR Legacy FDC 170030 / NDB 11356."
+  },
+  {
+    "id": "VERA:food:apple_raw_with_skin",
+    "canonicalName": "Apples, raw, with skin",
+    "commonName": "Raw Apple (With Skin)",
+    "aliases": [
+      "raw apple",
+      "apple with skin",
+      "fresh apple"
+    ],
+    "foodCategory": "Fruits and Fruit Juices",
+    "preparation": "raw, unpeeled",
+    "rawVsCooked": "raw",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 182,
+      "unit": "g",
+      "description": "1 medium apple (approx. 3 inch diameter)"
+    },
+    "composition": {
+      "energy": {
+        "value": 52,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 0.26,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 13.81,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.17,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 2.4,
+          "unit": "g"
+        },
+        "water": {
+          "value": 85.56,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 6,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.12,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.04,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 5,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 1,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 107,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "171688",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "171688",
+      "ndbNumber": "09003",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Whole pome fruit with intact epidermal peel; rich in soluble pectin and insoluble cellulose fiber fractions."
+  },
+  {
+    "id": "VERA:food:banana_raw",
+    "canonicalName": "Bananas, raw",
+    "commonName": "Raw Banana",
+    "aliases": [
+      "raw banana",
+      "fresh banana",
+      "yellow banana"
+    ],
+    "foodCategory": "Fruits and Fruit Juices",
+    "preparation": "raw, peeled",
+    "rawVsCooked": "raw",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 118,
+      "unit": "g",
+      "description": "1 medium banana (approx. 7 to 8 inches long)"
+    },
+    "composition": {
+      "energy": {
+        "value": 89,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 1.09,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 22.84,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.33,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 2.6,
+          "unit": "g"
+        },
+        "water": {
+          "value": 74.91,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 5,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.26,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.15,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 27,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 1,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 358,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "173944",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "173944",
+      "ndbNumber": "09040",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Musa acuminata fruit flesh edible portion; delivers digestible hexoses alongside resistant starch and fructooligosaccharides."
+  },
+  {
+    "id": "VERA:food:blueberries_raw",
+    "canonicalName": "Blueberries, raw",
+    "commonName": "Raw Blueberries",
+    "aliases": [
+      "raw blueberries",
+      "fresh blueberries",
+      "blueberries"
+    ],
+    "foodCategory": "Fruits and Fruit Juices",
+    "preparation": "raw, fresh",
+    "rawVsCooked": "raw",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 148,
+      "unit": "g",
+      "description": "1 cup"
+    },
+    "composition": {
+      "energy": {
+        "value": 57,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 0.74,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 14.49,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.33,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 2.4,
+          "unit": "g"
+        },
+        "water": {
+          "value": 84.21,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 6,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.28,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.16,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 6,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 1,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 77,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "171711",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "171711",
+      "ndbNumber": "09050",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Vaccinium corymbosum berry edible portion; intact pericarp providing pectinaceous and hemicellulosic dietary fiber."
+  },
+  {
+    "id": "VERA:food:orange_raw",
+    "canonicalName": "Oranges, raw, all commercial varieties",
+    "commonName": "Raw Orange",
+    "aliases": [
+      "raw orange",
+      "fresh orange",
+      "navel orange raw"
+    ],
+    "foodCategory": "Fruits and Fruit Juices",
+    "preparation": "raw, peeled",
+    "rawVsCooked": "raw",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 131,
+      "unit": "g",
+      "description": "1 medium (approx. 2-5/8 inch diameter)"
+    },
+    "composition": {
+      "energy": {
+        "value": 47,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 0.94,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 11.75,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.12,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 2.4,
+          "unit": "g"
+        },
+        "water": {
+          "value": 86.75,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 40,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.1,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.07,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 10,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 0,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 181,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "169097",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "169097",
+      "ndbNumber": "09200",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Citrus sinensis fruit flesh and segment membranes; high water content with soluble pectin fibers and simple hexoses."
+  },
+  {
+    "id": "VERA:food:broccoli_cooked_boiled",
+    "canonicalName": "Broccoli, cooked, boiled, drained, without salt",
+    "commonName": "Cooked Broccoli",
+    "aliases": [
+      "cooked broccoli",
+      "boiled broccoli",
+      "steamed broccoli drained"
+    ],
+    "foodCategory": "Vegetables and Vegetable Products",
+    "preparation": "cooked, boiled, drained",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 156,
+      "unit": "g",
+      "description": "1 cup chopped"
+    },
+    "composition": {
+      "energy": {
+        "value": 35,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 2.38,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 7.18,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.41,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 3.3,
+          "unit": "g"
+        },
+        "water": {
+          "value": 89.3,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 40,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.67,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.45,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 21,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 41,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 293,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "169967",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "169967",
+      "ndbNumber": "11091",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Brassica oleracea var. italica florets and tender stalks boiled without salt; rich in plant cell wall structural fiber."
+  },
+  {
+    "id": "VERA:food:carrots_raw",
+    "canonicalName": "Carrots, raw",
+    "commonName": "Raw Carrots",
+    "aliases": [
+      "raw carrots",
+      "fresh carrots",
+      "whole carrots raw"
+    ],
+    "foodCategory": "Vegetables and Vegetable Products",
+    "preparation": "raw",
+    "rawVsCooked": "raw",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 61,
+      "unit": "g",
+      "description": "1 medium carrot (approx. 61 g)"
+    },
+    "composition": {
+      "energy": {
+        "value": 41,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 0.93,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 9.58,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.24,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 2.8,
+          "unit": "g"
+        },
+        "water": {
+          "value": 88.29,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 33,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.3,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.24,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 12,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 69,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 320,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "170393",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "170393",
+      "ndbNumber": "11124",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Daucus carota taproot edible portion; dense parenchyma matrix providing cellulose, hemicellulose, and calcium pectate."
+  },
+  {
+    "id": "VERA:food:spinach_cooked_boiled",
+    "canonicalName": "Spinach, cooked, boiled, drained, without salt",
+    "commonName": "Cooked Spinach",
+    "aliases": [
+      "cooked spinach",
+      "boiled spinach",
+      "steamed spinach drained"
+    ],
+    "foodCategory": "Vegetables and Vegetable Products",
+    "preparation": "cooked, boiled, drained",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 180,
+      "unit": "g",
+      "description": "1 cup cooked"
+    },
+    "composition": {
+      "energy": {
+        "value": 23,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 2.97,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 3.75,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.26,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 2.4,
+          "unit": "g"
+        },
+        "water": {
+          "value": 91.21,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 136,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 3.57,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.76,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 87,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 70,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 466,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "168463",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "168463",
+      "ndbNumber": "11458",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Spinacia oleracea leaves boiled and drained without salt; high moisture foliar matrix concentrated in minerals and dietary fiber."
+  },
+  {
+    "id": "VERA:food:beans_kidney_red_cooked",
+    "canonicalName": "Beans, kidney, red, mature seeds, cooked, boiled, without salt",
+    "commonName": "Cooked Red Kidney Beans",
+    "aliases": [
+      "cooked red kidney beans",
+      "boiled red kidney beans",
+      "red kidney beans cooked",
+      "cooked rajma",
+      "boiled rajma"
+    ],
+    "foodCategory": "Legumes and Legume Products",
+    "preparation": "cooked, boiled",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 177,
+      "unit": "g",
+      "description": "1 cup cooked"
+    },
+    "composition": {
+      "energy": {
+        "value": 127,
+        "unit": "kcal"
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 8.67,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 22.8,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.5,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 7.4,
+          "unit": "g"
+        },
+        "water": {
+          "value": 66.94,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 28,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 2.94,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 1.07,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 42,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 2,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 403,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central",
+    "sourceIdentifier": "175194",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "175194",
+      "ndbNumber": "16033",
+      "releaseVersion": "SR Legacy (April 2018 / October 2019)",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service",
+      "acquisitionDate": "2026-10-08",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Phaseolus vulgaris mature seeds boiled without salt; delivering amylose and resistant starches, soluble fiber, and phaseolin."
+  }
+]

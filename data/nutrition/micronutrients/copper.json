@@ -1,0 +1,131 @@
+{
+  "id": "VERA:nutrient:copper",
+  "canonicalName": "Copper (Cu+ / Cu2+)",
+  "commonName": "Copper",
+  "aliases": [
+    "copper cation",
+    "Cu",
+    "cuprous copper",
+    "cupric copper"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "trace_element",
+    "chemicalClass": "Transition metal multivalent cation",
+    "solubility": "not_applicable"
+  },
+  "status": "provisional",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Cuprous Copper (Cu+)",
+      "formula": "Cu+",
+      "bioactivity": "Reduced substrate transported into enterocytes via CTR1"
+    },
+    {
+      "name": "Cupric Copper (Cu2+)",
+      "formula": "Cu2+",
+      "bioactivity": "Oxidized luminal state requiring apical reduction"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Essential catalytic redox trace element in cytochrome c oxidase, superoxide dismutase, ceruloplasmin ferroxidase, and lysyl oxidase crosslinking.",
+    "mechanismsOfAction": [
+      "Terminal electron transfer to oxygen in complex IV (cytochrome c oxidase) driving mitochondrial ATP synthesis",
+      "Oxidation of ferrous iron (Fe2+) to ferric iron (Fe3+) via ceruloplasmin and hephaestin permitting transferrin binding and iron mobilization",
+      "Cross-linking of collagen and elastin fibers via lysyl oxidase ensuring tensile strength of connective tissue and blood vessels",
+      "Superoxide radical dismutation via cytoplasmic Cu/Zn superoxide dismutase (SOD1)"
+    ],
+    "targetTissues": [
+      "Liver (primary storage and ceruloplasmin synthesis)",
+      "Central nervous system myelinated pathways",
+      "Myocardium",
+      "Vascular extracellular matrix"
+    ],
+    "enzymesAndCofactors": [
+      "Ceruloplasmin",
+      "Hephaestin",
+      "Cytochrome c oxidase",
+      "Lysyl oxidase",
+      "Dopamine beta-hydroxylase",
+      "CTR1 (SLC31A1)",
+      "ATP7A",
+      "ATP7B"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "recommendedDietaryAllowance": {
+      "value": 900,
+      "unit": "mcg/day (adults 19+ years)",
+      "population": "Adult men and women (19+ years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "tolerableUpperIntakeLevel": {
+      "value": 10000,
+      "unit": "mcg/day (10 mg/day)",
+      "population": "Adults (19+ years, based on hepatic damage protection)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "0.05 to 1.5 mg per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Dry-Roasted Peanuts (0.67 mg/100g)",
+      "Cooked Lentils (0.25 mg/100g)",
+      "Firm Tofu (0.20 mg/100g)",
+      "Cooked Red Kidney Beans (0.22 mg/100g)",
+      "Wild Atlantic Salmon (0.06 mg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:peanuts_dry_roasted",
+      "VERA:food:lentils_boiled",
+      "VERA:food:tofu_firm",
+      "VERA:food:red_kidney_beans_boiled",
+      "VERA:food:wild_atlantic_salmon"
+    ],
+    "matrixEffects": "Shellfish, organ meats, seeds, nuts, and dark chocolate are naturally richest in copper; high zinc intakes can displace copper."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Reduction of luminal Cu2+ to Cu+ by duodenal reductases, uptake via copper transporter 1 (CTR1) in the proximal small intestine, intracellular chaperoning by ATOX1, and basolateral export into portal blood via ATP7A.",
+    "absorptionTransporters": [
+      "CTR1 (SLC31A1)",
+      "ATP7A",
+      "ATOX1 chaperone"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Iron Mobilization",
+        "mechanism": "Copper-dependent ferroxidases (ceruloplasmin and hephaestin) are obligate catalysts for iron oxidation and export.",
+        "effect": "Essential to prevent secondary microcytic anemia from iron trapping."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Pharmacological Zinc",
+        "mechanism": "High zinc intake upregulates mucosal metallothionein, which preferentially sequesters luminal copper and causes it to be shed in sloughed enterocytes.",
+        "effect": "Severe reduction of systemic copper bioavailability."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Vitamin A, Vitamin K, Arsenic, Boron, Chromium, Copper, Iodine, Iron, Manganese, Molybdenum, Nickel, Silicon, Vanadium, and Zinc (National Academies)"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-16087",
+      "IOM-DRI-VITAMINA-2001"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Primary copper excretion occurs via biliary secretion into feces (approx. 95%), which adapts homeostatically to dietary intake."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

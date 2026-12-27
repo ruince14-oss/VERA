@@ -1,0 +1,131 @@
+{
+  "id": "VERA:nutrient:magnesium",
+  "canonicalName": "Magnesium (Mg2+)",
+  "commonName": "Magnesium",
+  "aliases": [
+    "magnesium cation",
+    "Mg",
+    "Mg2+"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "mineral",
+    "chemicalClass": "Alkaline earth metal divalent cation",
+    "solubility": "not_applicable"
+  },
+  "status": "provisional",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Ionic Magnesium (Mg2+)",
+      "formula": "Mg2+",
+      "bioactivity": "Active intracellular catalytic cofactor and counter-ion"
+    },
+    {
+      "name": "Magnesium-ATP (MgATP2-)",
+      "bioactivity": "True biological substrate for kinases and ATP-utilizing enzymes"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Essential intracellular divalent cation and catalytic cofactor for over 300 enzymatic reactions, stabilizing ATP complexes, nucleic acid structures, and neuromuscular excitability.",
+    "mechanismsOfAction": [
+      "Chelation to beta- and gamma-phosphate groups of ATP forming MgATP2-, the obligate substrate for all phosphotransferases and kinases",
+      "Stabilization of DNA and RNA tertiary conformations and ribosome subunit assembly",
+      "Voltage-dependent blockade of NMDA glutamate receptors in the central nervous system preventing excitotoxicity",
+      "Regulation of vascular smooth muscle tone and myocardial electrical conduction via Na+/K+-ATPase and Ca2+ channel modulation"
+    ],
+    "targetTissues": [
+      "Skeletal bones (60% of total body magnesium)",
+      "Skeletal muscle (20%)",
+      "Myocardium",
+      "Central nervous system neurons"
+    ],
+    "enzymesAndCofactors": [
+      "TRPM6",
+      "TRPM7",
+      "Na+/K+-ATPase",
+      "Hexokinase",
+      "DNA polymerase",
+      "Adenylyl cyclase"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "recommendedDietaryAllowance": {
+      "value": 420,
+      "unit": "mg/day (men) / 320 mg/day (women)",
+      "population": "Adult men and women (19–30 years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "tolerableUpperIntakeLevel": {
+      "value": 350,
+      "unit": "mg/day (supplemental/pharmacological non-food magnesium)",
+      "population": "Adults (19+ years, based on osmotic laxative threshold)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "10 to 270 mg per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Dry-Roasted Peanuts (176 mg/100g)",
+      "Rolled Oats (138 mg/100g)",
+      "Firm Tofu (58 mg/100g)",
+      "Cooked Red Kidney Beans (45 mg/100g)",
+      "Cooked Lentils (36 mg/100g)",
+      "Roasted Chicken Breast (29 mg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:peanuts_dry_roasted",
+      "VERA:food:oats_rolled",
+      "VERA:food:tofu_firm",
+      "VERA:food:red_kidney_beans_boiled",
+      "VERA:food:lentils_boiled",
+      "VERA:food:chicken_breast_roasted"
+    ],
+    "matrixEffects": "Chlorophyll porphyrin rings in leafy green vegetables coordinate central magnesium atoms; highly processed grain refining removes up to 80% of magnesium."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Active saturable transcellular transport in cecum and colon via TRPM6; nonsaturable paracellular passive diffusion across the jejunum and ileum driven by solvent drag and claudins.",
+    "absorptionTransporters": [
+      "TRPM6",
+      "TRPM7",
+      "Claudin-16",
+      "Claudin-19"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Vitamin D and Thiamin",
+        "mechanism": "Calcitriol modestly stimulates intestinal magnesium absorption; magnesium is strictly required to activate thiamin pyrophosphokinase.",
+        "effect": "Supports reciprocal micronutrient activation."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Excess Luminal Calcium, Phosphates, and Phytates",
+        "mechanism": "Formation of insoluble mixed calcium-magnesium phosphate and phytate complexes in the intestine.",
+        "effect": "Reduces fractional magnesium absorption."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Calcium, Phosphorus, Magnesium, Vitamin D, and Fluoride (National Academies)"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-16087",
+      "USDA-SR-LEGACY-05064",
+      "IOM-DRI-CALCIUM-MAGNESIUM-1997"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Serum magnesium accounts for less than 1% of total body stores, making standard serum levels insensitive to intracellular or skeletal depletion."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

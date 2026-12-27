@@ -1,0 +1,131 @@
+{
+  "id": "VERA:nutrient:vitamin_e",
+  "canonicalName": "Alpha-Tocopherol / Vitamin E",
+  "commonName": "Vitamin E",
+  "aliases": [
+    "alpha-tocopherol",
+    "d-alpha-tocopherol",
+    "RRR-alpha-tocopherol",
+    "tocopherol"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "vitamin",
+    "chemicalClass": "Chroman-6-ol ring methylated with a phytyl isoprenoid side chain",
+    "solubility": "fat_soluble"
+  },
+  "status": "provisional",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "RRR-alpha-tocopherol (natural d-alpha)",
+      "formula": "C29H50O2",
+      "bioactivity": "Preferred high-affinity ligand for hepatic alpha-TTP"
+    },
+    {
+      "name": "All-rac-alpha-tocopherol (synthetic dl-alpha)",
+      "formula": "C29H50O2",
+      "bioactivity": "Equimolar mixture of 8 stereoisomers with approx. 50% relative bioactivity"
+    },
+    {
+      "name": "Gamma-tocopherol",
+      "formula": "C28H48O2",
+      "bioactivity": "Abundant in plant oils with potent reactive nitrogen species scavenging"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Major lipid-soluble chain-breaking antioxidant protecting cellular polyunsaturated phospholipid membranes from lipid peroxidation.",
+    "mechanismsOfAction": [
+      "Donation of phenolic hydrogen atom to lipid peroxyl radicals (LOO•) terminating auto-catalytic lipid peroxidation chains",
+      "Protection of polyunsaturated fatty acids (PUFA) in erythrocyte and neuronal cell membranes from oxidative lysis",
+      "Inhibition of protein kinase C (PKC) activity attenuating smooth muscle proliferation and platelet aggregation",
+      "Modulation of endothelial nitric oxide synthase (eNOS) activity supporting vascular elasticity"
+    ],
+    "targetTissues": [
+      "Cellular lipid bilayers",
+      "Central and peripheral nervous system axons",
+      "Erythrocyte membranes",
+      "Vascular endothelium"
+    ],
+    "enzymesAndCofactors": [
+      "Hepatic alpha-tocopherol transfer protein (alpha-TTP)",
+      "Lipoprotein lipase"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "recommendedDietaryAllowance": {
+      "value": 15,
+      "unit": "mg alpha-tocopherol/day (adults)",
+      "population": "Adult men and women (19+ years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "tolerableUpperIntakeLevel": {
+      "value": 1000,
+      "unit": "mg/day (any form of supplemental alpha-tocopherol)",
+      "population": "Adults (19+ years, based on hemorrhagic risk through vitamin K antagonism)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "0.1 to 30.0 mg per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Dry-Roasted Peanuts (7.80 mg/100g)",
+      "Avocados (2.07 mg/100g)",
+      "Cooked Spinach (2.03 mg/100g)",
+      "Wild Atlantic Salmon (1.20 mg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:peanuts_dry_roasted",
+      "VERA:food:wild_atlantic_salmon"
+    ],
+    "matrixEffects": "Co-ingested fats are strictly required to assemble mixed micelles in the duodenal lumen for tocopherol enterocyte uptake."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Emulsification, mixed micelle dissolution, enterocyte apical uptake via SR-BI and NPC1L1, chylomicron secretion into mesenteric lymph, hepatic uptake, and selective resecretion into VLDL by alpha-TTP.",
+    "absorptionTransporters": [
+      "SR-BI (SCARB1)",
+      "NPC1L1"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Vitamin C (Ascorbic Acid)",
+        "mechanism": "Ascorbic acid donates an electron to regenerate the oxidized alpha-tocopheroxyl radical back to active alpha-tocopherol at the membrane surface.",
+        "effect": "Prevents tocopherol depletion and preserves continuous membrane antioxidant defense."
+      },
+      {
+        "nutrientOrCompound": "Selenium (Glutathione Peroxidase)",
+        "mechanism": "Glutathione peroxidase (GPx4) reduces lipid hydroperoxides (LOOH) into harmless lipid alcohols (LOH).",
+        "effect": "Synergistic complementary protection against membrane ferroptosis."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "High-Dose Supplemental Vitamin E vs. Vitamin K",
+        "mechanism": "Alpha-tocopherol metabolites interfere with vitamin K epoxide reductase (VKOR) and hepatic phylloquinone metabolism.",
+        "effect": "Antagonizes prothrombin gamma-carboxylation and exacerbates bleeding tendencies at megadoses."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Vitamin C, Vitamin E, Selenium, and Carotenoids (National Academies)"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-16087",
+      "USDA-SR-LEGACY-15077",
+      "IOM-DRI-ANTIOXIDANTS-2000"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Only 2R-stereoisomers of alpha-tocopherol are retained by hepatic alpha-TTP; gamma-tocopherol is predominantly metabolized by CYP4F2 and excreted."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

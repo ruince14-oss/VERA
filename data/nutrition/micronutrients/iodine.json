@@ -1,0 +1,130 @@
+{
+  "id": "VERA:nutrient:iodine",
+  "canonicalName": "Iodine / Iodide (I-)",
+  "commonName": "Iodine",
+  "aliases": [
+    "iodide",
+    "I",
+    "I-",
+    "thyroid trace element"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "trace_element",
+    "chemicalClass": "Halogen trace monovalent anion",
+    "solubility": "water_soluble"
+  },
+  "status": "provisional",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Ionic Iodide (I-)",
+      "formula": "I-",
+      "bioactivity": "Absorbed and concentrated substrate form"
+    },
+    {
+      "name": "Iodate (IO3-)",
+      "formula": "IO3-",
+      "bioactivity": "Common stable salt form used in table salt iodization"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Obligate substrate for thyroid hormone synthesis (thyroxine / T4 and triiodothyronine / T3), directing systemic basal metabolic rate, neurodevelopment, and thermogenesis.",
+    "mechanismsOfAction": [
+      "Organification into thyroglobulin tyrosine residues by thyroid peroxidase (TPO) forming MIT and DIT",
+      "Coupling of iodotyrosines into active thyroid hormones T4 and T3",
+      "Binding of T3 to nuclear thyroid hormone receptors (TRalpha, TRbeta) regulating gene transcription across all organ systems",
+      "Crucial fetal and neonatal neuronal migration, myelination, and central nervous system arborization"
+    ],
+    "targetTissues": [
+      "Thyroid gland follicular cells (contains 70–80% of total body iodine)",
+      "Central nervous system",
+      "Skeletal growth plates",
+      "Mammary tissue"
+    ],
+    "enzymesAndCofactors": [
+      "Sodium/iodide symporter (NIS / SLC5A5)",
+      "Thyroid peroxidase (TPO)",
+      "Pendrin (SLC26A4)",
+      "Deiodinases (DIO1, DIO2, DIO3)"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "recommendedDietaryAllowance": {
+      "value": 150,
+      "unit": "mcg/day (adults 19+ years) / 220 mcg/day (pregnancy)",
+      "population": "Adult men and women (19+ years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "tolerableUpperIntakeLevel": {
+      "value": 1100,
+      "unit": "mcg/day",
+      "population": "Adults (19+ years, based on thyroid dysfunction and Wolff-Chaikoff effect)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "1 to 200 mcg per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Marine Seaweeds (Nori, Kelp) (100 to 2000+ mcg/100g)",
+      "Iodized Table Salt (approx. 45 mcg per 1/4 tsp / 1.5g)",
+      "Marine Fish (Wild Atlantic Salmon, Cod) (30 to 100 mcg/100g)",
+      "Dairy Milk and Greek Yogurt (approx. 20–40 mcg/100g due to iodine sanitizers and feed)",
+      "Hard-Boiled Eggs (approx. 25 mcg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:wild_atlantic_salmon",
+      "VERA:food:greek_yogurt_plain",
+      "VERA:food:egg_hard_boiled"
+    ],
+    "matrixEffects": "Soil iodine concentration determines plant content; cruciferous vegetables contain glucosinolates whose breakdown products (goitrogens) can competitively inhibit iodine uptake."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Iodate is rapidly reduced in the gut lumen to iodide; iodide is completely absorbed (>90%) throughout the stomach and duodenum into circulation.",
+    "absorptionTransporters": [
+      "Sodium/iodide symporter (NIS / SLC5A5)",
+      "SMVT"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Selenium (Selenodeiodinases)",
+        "mechanism": "Deiodinases converting inactive T4 to metabolically active T3 are obligate selenoproteins.",
+        "effect": "Essential for peripheral thyroid hormone metabolic activation."
+      },
+      {
+        "nutrientOrCompound": "Iron (Thyroid Peroxidase)",
+        "mechanism": "Thyroid peroxidase is a heme-dependent enzyme.",
+        "effect": "Iron deficiency impairs thyroid hormone synthesis."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Dietary Goitrogens, Perchlorate, and Thiocyanate",
+        "mechanism": "Competitive inhibition of the sodium/iodide symporter (NIS) in thyroid follicular basolateral membranes.",
+        "effect": "Reduces thyroid gland iodine uptake."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Iodine (National Academies)",
+      "WHO/UNICEF/IGN Assessment of Iodine Deficiency Disorders"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-15077",
+      "IOM-DRI-VITAMINA-2001"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Median urinary iodine concentration (UIC) in 24-hour or spot collections is the recognized population status biomarker."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

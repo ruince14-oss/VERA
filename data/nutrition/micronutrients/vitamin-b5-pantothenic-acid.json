@@ -1,0 +1,123 @@
+{
+  "id": "VERA:nutrient:vitamin_b5_pantothenic_acid",
+  "canonicalName": "Pantothenic Acid / Vitamin B5",
+  "commonName": "Vitamin B5 (Pantothenic Acid)",
+  "aliases": [
+    "pantothenate",
+    "pantoyl-beta-alanine",
+    "coenzyme A precursor"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "vitamin",
+    "chemicalClass": "Amide of pantoic acid and beta-alanine",
+    "solubility": "water_soluble"
+  },
+  "status": "provisional",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Pantothenic acid",
+      "formula": "C9H17NO5",
+      "bioactivity": "Absorbed free vitamin form"
+    },
+    {
+      "name": "Coenzyme A (CoA-SH)",
+      "formula": "C21H36N7O16P3S",
+      "bioactivity": "Central cellular acyl carrier molecule"
+    },
+    {
+      "name": "4'-Phosphopantetheine",
+      "formula": "C11H23N2O7PS",
+      "bioactivity": "Prosthetic group for fatty acid synthase (FAS)"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Essential constituent of Coenzyme A (CoA) and acyl carrier protein (ACP), directing acyl group transfer across metabolic pathways.",
+    "mechanismsOfAction": [
+      "Formation of thioester bonds with acetate generating acetyl-CoA for citric acid cycle entry",
+      "Beta-oxidation of fatty acids and cholesterol biosynthesis via HMG-CoA",
+      "Fatty acid synthase complex operation via 4'-phosphopantetheine prosthetic arm",
+      "Post-translational acetylation of proteins and histone tails regulating chromatin structure"
+    ],
+    "targetTissues": [
+      "All human cells",
+      "Adrenal glands",
+      "Liver",
+      "Skeletal muscle",
+      "Central nervous system"
+    ],
+    "enzymesAndCofactors": [
+      "Pantothenate kinase (PANK1–4)",
+      "Phosphopantothenoylcysteine synthetase",
+      "Fatty acid synthase"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "adequateIntake": {
+      "value": 5,
+      "unit": "mg/day",
+      "population": "Adult men and women (19+ years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "0.2 to 2.5 mg per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Cooked Chicken Breast (1.50 mg/100g)",
+      "Hard-Boiled Eggs (1.40 mg/100g)",
+      "Cooked Lentils (0.64 mg/100g)",
+      "Rolled Oats (1.30 mg/100g)",
+      "Baked Sweet Potato (0.88 mg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:chicken_breast_roasted",
+      "VERA:food:egg_hard_boiled",
+      "VERA:food:lentils_boiled",
+      "VERA:food:oats_rolled",
+      "VERA:food:sweet_potato_baked"
+    ],
+    "matrixEffects": "Widely ubiquitous across plant and animal cellular matrices; unstable in high heat and extreme acidic/alkaline conditions."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Hydrolysis of dietary CoA to pantetheine and free pantothenate by intestinal pyrophosphatases; transport via SMVT into enterocytes.",
+    "absorptionTransporters": [
+      "Sodium-dependent multivitamin transporter (SMVT / SLC5A6)"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Biotin and Alpha-Lipoic Acid",
+        "mechanism": "Share intestinal uptake via the SMVT apical transporter.",
+        "effect": "Physiologically coordinated micronutrient transport."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Pharmacological Biotin Doses",
+        "mechanism": "Competitive substrate competition for the shared SMVT transporter.",
+        "effect": "Can modestly decrease pantothenic acid uptake at extreme molar excess."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Pantothenic Acid (National Academies)"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-05064",
+      "IOM-DRI-BCOMPLEX-1998"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Primary deficiency is extremely rare due to widespread food matrix presence."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

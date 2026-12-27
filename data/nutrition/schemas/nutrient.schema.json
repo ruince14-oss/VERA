@@ -1,0 +1,267 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://vera.science/schemas/nutrition/nutrient.schema.json",
+  "title": "VERA Canonical Nutrient Record Schema",
+  "description": "Scientific data contract for modular VERA nutrient records across macronutrients and micronutrients.",
+  "type": "object",
+  "required": [
+    "id",
+    "canonicalName",
+    "commonName",
+    "classification",
+    "status",
+    "schemaVersion"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^VERA:nutrient:[a-z0-9_]+$",
+      "description": "Unique canonical identifier adhering to VERA:nutrient:<snake_case> standard."
+    },
+    "canonicalName": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Full formal scientific/biochemical name of the nutrient."
+    },
+    "commonName": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Standard recognized dietary name."
+    },
+    "aliases": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Synonyms, chemical descriptors, and alternate biochemical notations."
+    },
+    "classification": {
+      "type": "object",
+      "required": ["category", "subCategory"],
+      "properties": {
+        "category": {
+          "type": "string",
+          "enum": ["macronutrient", "micronutrient"]
+        },
+        "subCategory": {
+          "type": "string",
+          "enum": [
+            "protein",
+            "carbohydrate",
+            "fat",
+            "water",
+            "vitamin",
+            "mineral",
+            "trace_element",
+            "electrolyte"
+          ]
+        },
+        "chemicalClass": {
+          "type": "string"
+        },
+        "solubility": {
+          "type": "string",
+          "enum": ["water_soluble", "fat_soluble", "not_applicable"]
+        }
+      },
+      "additionalProperties": false
+    },
+    "status": {
+      "type": "string",
+      "enum": ["verified", "provisional", "unpopulated", "deprecated"],
+      "description": "Scientific verification status. Unpopulated records are explicit."
+    },
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "chemicalForms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string" },
+          "formula": { "type": "string" },
+          "bioactivity": { "type": "string" },
+          "casNumber": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "physiologicalFunctions": {
+      "type": "object",
+      "required": ["primaryRole"],
+      "properties": {
+        "primaryRole": { "type": "string" },
+        "mechanismsOfAction": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "targetTissues": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "enzymesAndCofactors": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    },
+    "quantitativeReferenceValues": {
+      "type": "object",
+      "description": "Strictly segregated reference intake, composition ranges, and experimental amounts.",
+      "properties": {
+        "referenceBasis": {
+          "type": "string",
+          "description": "Standardized calibration basis (e.g. per 100 g dietary matrix or daily adult reference)."
+        },
+        "recommendedDietaryAllowance": {
+          "type": "object",
+          "properties": {
+            "value": { "type": "number" },
+            "unit": { "type": "string" },
+            "population": { "type": "string" },
+            "authority": { "type": "string" }
+          }
+        },
+        "adequateIntake": {
+          "type": "object",
+          "properties": {
+            "value": { "type": "number" },
+            "unit": { "type": "string" },
+            "population": { "type": "string" },
+            "authority": { "type": "string" }
+          }
+        },
+        "dailyValue": {
+          "type": "object",
+          "description": "Regulatory food labelling Daily Value (e.g. US FDA 21 CFR 101.9) based on a reference caloric intake.",
+          "properties": {
+            "value": { "type": "number" },
+            "unit": { "type": "string" },
+            "referenceDiet": { "type": "string" },
+            "authority": { "type": "string" }
+          },
+          "additionalProperties": false
+        },
+        "tolerableUpperIntakeLevel": {
+          "type": "object",
+          "properties": {
+            "value": { "type": "number" },
+            "unit": { "type": "string" },
+            "population": { "type": "string" },
+            "authority": { "type": "string" }
+          }
+        },
+        "measuredDietaryDensity": {
+          "type": "string",
+          "description": "Observed natural concentration across whole foods per reference basis."
+        },
+        "therapeuticOrExperimentalAmounts": {
+          "type": "object",
+          "description": "Amounts evaluated in clinical research. Strictly demarcated as NOT dietary recommendations.",
+          "properties": {
+            "range": { "type": "string" },
+            "experimentalContext": { "type": "string" },
+            "safetyFirewallNotice": { "type": "string" }
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "dietarySources": {
+      "type": "object",
+      "properties": {
+        "verifiedFoodSources": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "canonicalFoodReferences": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^VERA:food:[a-z0-9_]+$"
+          }
+        },
+        "matrixEffects": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "bioavailabilityAndInteractions": {
+      "type": "object",
+      "properties": {
+        "absorptionPathway": { "type": "string" },
+        "absorptionTransporters": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "synergies": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["nutrientOrCompound", "mechanism", "effect"],
+            "properties": {
+              "nutrientOrCompound": { "type": "string" },
+              "mechanism": { "type": "string" },
+              "effect": { "type": "string" }
+            },
+            "additionalProperties": false
+          }
+        },
+        "antagonisms": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["nutrientOrCompound", "mechanism", "effect"],
+            "properties": {
+              "nutrientOrCompound": { "type": "string" },
+              "mechanism": { "type": "string" },
+              "effect": { "type": "string" }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "evidenceAndProvenance": {
+      "type": "object",
+      "properties": {
+        "authoritativeSources": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "sourceIdentifiers": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "evidenceQuality": {
+          "type": "string",
+          "enum": ["high", "moderate", "low", "unverified"]
+        },
+        "uncertaintyNotes": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "reviewMetadata": {
+      "type": "object",
+      "properties": {
+        "reviewStatus": { "type": "string" },
+        "lastReviewed": { "type": "string" },
+        "reviewedBy": { "type": "string" },
+        "supersedes": { "type": "string" },
+        "retractionStatus": {
+          "type": "object",
+          "required": ["isRetracted"],
+          "properties": {
+            "isRetracted": { "type": "boolean" },
+            "reason": { "type": "string" }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

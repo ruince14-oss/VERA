@@ -1,0 +1,10 @@
+.DS_Store
+.env*
+node_modules/
+coverage/
+scratch/
+archive/
+*.log
+*.zip
+*.local.*
+* copy.*

@@ -1,0 +1,118 @@
+{
+  "id": "VERA:nutrient:chloride",
+  "canonicalName": "Chloride (Cl-)",
+  "commonName": "Chloride",
+  "aliases": [
+    "chloride anion",
+    "Cl",
+    "Cl-",
+    "hydrochloric acid anion"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "electrolyte",
+    "chemicalClass": "Halogen monovalent anion",
+    "solubility": "water_soluble"
+  },
+  "status": "provisional",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Ionic Chloride (Cl-)",
+      "formula": "Cl-",
+      "bioactivity": "Major extracellular monovalent anion"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Major extracellular fluid anion maintaining electroneutrality, osmotic pressure, gastric hydrochloric acid secretion, and erythrocyte bicarbonate exchange.",
+    "mechanismsOfAction": [
+      "Maintenance of extracellular fluid electroneutrality balancing sodium cations",
+      "Gastric parietal cell secretion of hydrochloric acid (HCl) facilitating native protein denaturation and pepsin activation",
+      "Erythrocyte chloride-bicarbonate shift (Hamburger phenomenon) mediated by Band 3 (AE1) facilitating CO2 transport from tissues to lungs",
+      "Inhibitory neurotransmission in the central nervous system via GABAA receptor chloride channel opening hyperpolarizing postsynaptic membranes"
+    ],
+    "targetTissues": [
+      "Extracellular fluid compartment",
+      "Gastric parietal cells",
+      "Erythrocytes",
+      "Renal loop of Henle and collecting ducts"
+    ],
+    "enzymesAndCofactors": [
+      "CFTR",
+      "NKCC2 (SLC12A1)",
+      "AE1 / Band 3 (SLC4A1)",
+      "H+/K+-ATPase"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "adequateIntake": {
+      "value": 2300,
+      "unit": "mg/day (adults 19–50 years)",
+      "population": "Adult men and women (19–50 years)",
+      "authority": "National Academies of Sciences, Engineering, and Medicine (NASEM 2019)"
+    },
+    "tolerableUpperIntakeLevel": {
+      "value": 3600,
+      "unit": "mg/day (CDRR)",
+      "population": "Adults (19+ years, equimolar to 2300 mg sodium)",
+      "authority": "National Academies of Sciences, Engineering, and Medicine (NASEM 2019)"
+    },
+    "measuredDietaryDensity": "10 to 300 mg per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Dietary Salt (NaCl) (60,660 mg/100g pure salt)",
+      "Seaweeds and Kelp",
+      "Rye and Whole Grains",
+      "Tomatoes and Celery",
+      "Fresh Meat and Poultry tissues (natural cellular chloride)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:chicken_breast_roasted",
+      "VERA:food:turkey_breast_roasted"
+    ],
+    "matrixEffects": "Chloride intake closely tracks dietary sodium chloride ingestion; rapidly and almost completely bioavailable from the gastrointestinal tract."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Nearly 100% absorbed across the small intestine and colon through paracellular diffusion alongside sodium and transcellular exchange via apical Cl-/HCO3- exchangers (DRA / SLC26A3).",
+    "absorptionTransporters": [
+      "DRA (SLC26A3)",
+      "CFTR",
+      "NKCC1"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Sodium and Hydrogen Ions",
+        "mechanism": "Absorbed alongside sodium to preserve electroneutrality; coupled with H+ secretion by parietal H+/K+-ATPase to form gastric HCl.",
+        "effect": "Essential for digestive proteolysis and gastric sterilization."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Loop Diuretics and Bicarbonate Retention",
+        "mechanism": "Blockade of renal NKCC2 transporter produces profound urinary chloride loss.",
+        "effect": "Can induce hypochloremic metabolic alkalosis."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Sodium and Potassium / Chloride (National Academies 2019)"
+    ],
+    "sourceIdentifiers": [
+      "NASEM-DRI-SODIUM-POTASSIUM-2019"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Isolated dietary chloride deficiency in healthy humans is exceedingly rare without pathological vomiting or chronic secretory diarrhea."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

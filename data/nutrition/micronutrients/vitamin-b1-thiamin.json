@@ -1,0 +1,113 @@
+{
+  "id": "VERA:nutrient:vitamin_b1_thiamin",
+  "canonicalName": "Thiamin / Vitamin B1",
+  "commonName": "Vitamin B1 (Thiamin)",
+  "aliases": [
+    "thiamine",
+    "thiamin pyrophosphate",
+    "TPP",
+    "aneurin"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "vitamin",
+    "chemicalClass": "Thiazole and pyrimidine substituted heterocyclic compound",
+    "solubility": "water_soluble"
+  },
+  "status": "provisional",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Thiamin pyrophosphate (TPP / ThDP)",
+      "formula": "C12H19N4O7P2S+",
+      "bioactivity": "Active coenzyme form for decarboxylation reactions"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Essential coenzyme in mitochondrial carbohydrate decarboxylation, Krebs cycle entry, and the pentose phosphate pathway.",
+    "mechanismsOfAction": [
+      "Coenzyme for pyruvate dehydrogenase complex decarboxylating pyruvate to acetyl-CoA",
+      "Coenzyme for alpha-ketoglutarate dehydrogenase in the citric acid cycle",
+      "Cofactor for transketolase in the cytosolic pentose phosphate pathway",
+      "Maintenance of neural axonal transmission and acetylcholine synthesis"
+    ],
+    "targetTissues": [
+      "Central and peripheral nervous system",
+      "Myocardium",
+      "Skeletal muscle",
+      "Liver"
+    ],
+    "enzymesAndCofactors": [
+      "Pyruvate dehydrogenase",
+      "Alpha-ketoglutarate dehydrogenase",
+      "Branched-chain alpha-keto acid dehydrogenase",
+      "Transketolase"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "recommendedDietaryAllowance": {
+      "value": 1.2,
+      "unit": "mg/day (men) / 1.1 mg/day (women)",
+      "population": "Adult men and women (19+ years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "0.05 to 0.70 mg per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Whole Grain Oats (0.46 mg/100g)",
+      "Dry-Roasted Peanuts (0.44 mg/100g)",
+      "Cooked Red Kidney Beans (0.16 mg/100g)",
+      "Cooked Brown Rice (0.10 mg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:oats_rolled",
+      "VERA:food:peanuts_dry_roasted",
+      "VERA:food:red_kidney_beans_boiled",
+      "VERA:food:brown_rice_cooked"
+    ],
+    "matrixEffects": "High thermal processing and alkaline pH accelerate thiamin thiazole ring cleavage."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Active carrier-mediated transport via THTR-1 and THTR-2 at physiological luminal concentrations; passive diffusion at high concentrations.",
+    "absorptionTransporters": [
+      "THTR-1 (SLC19A2)",
+      "THTR-2 (SLC19A3)"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Magnesium",
+        "mechanism": "Thiamin pyrophosphokinase strictly requires magnesium as an obligate catalytic cofactor to convert thiamin to active TPP.",
+        "effect": "Essential for enzymatic activation of thiamin."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Dietary Polyphenols / Tannins and Thiaminases",
+        "mechanism": "Oxidative cleavage of the methylene bridge or enzymatic destruction by unheated fish thiaminase.",
+        "effect": "Renders thiamin biologically inactive."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Thiamin, Riboflavin, Niacin, Vitamin B6, Folate, Vitamin B12, Pantothenic Acid, Biotin, and Choline (National Academies)"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-20038",
+      "IOM-DRI-BCOMPLEX-1998"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Requirements scale proportionally with total metabolic carbohydrate intake."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

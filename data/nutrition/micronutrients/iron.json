@@ -1,0 +1,156 @@
+{
+  "id": "VERA:nutrient:iron",
+  "canonicalName": "Iron (Fe2+ / Fe3+)",
+  "commonName": "Iron",
+  "aliases": [
+    "iron",
+    "ferrous iron",
+    "ferric iron",
+    "heme iron",
+    "non-heme iron",
+    "Fe"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "trace_element",
+    "chemicalClass": "Transition metal multivalent cation",
+    "solubility": "not_applicable"
+  },
+  "status": "verified",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Ferrous Iron (Fe2+)",
+      "formula": "Fe2+",
+      "bioactivity": "Soluble reduced form transported across enterocyte apical membrane via DMT1"
+    },
+    {
+      "name": "Ferric Iron (Fe3+)",
+      "formula": "Fe3+",
+      "bioactivity": "Insoluble oxidized form requiring duodenal enzymatic reduction"
+    },
+    {
+      "name": "Heme Iron (Protoporphyrin IX-Fe)",
+      "bioactivity": "High-bioavailability iron complex absorbed via distinct endocytic/HCP1 pathways"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Essential trace element central to heme porphyrin ring synthesis, hemoglobin oxygen transport, myoglobin oxygen storage, and mitochondrial cytochromes.",
+    "mechanismsOfAction": [
+      "Catalytic core of hemoglobin tetramers transporting molecular O2 from alveoli to peripheral capillary beds",
+      "Core of myoglobin facilitating oxygen diffusion within contracting myofibrils",
+      "Electron carrier across mitochondrial respiratory chain complexes (cytochromes a, b, c, c1 and iron-sulfur clusters)",
+      "Substrate for catalase, ribonucleotide reductase, and peroxidases"
+    ],
+    "targetTissues": [
+      "Erythroid bone marrow (70% of functional iron)",
+      "Reticuloendothelial macrophages",
+      "Skeletal muscle",
+      "Hepatic parenchymal cells"
+    ],
+    "enzymesAndCofactors": [
+      "Hemoglobin",
+      "Myoglobin",
+      "Divalent metal transporter 1 (DMT1)",
+      "Ferroportin",
+      "Hepcidin",
+      "Duodenal cytochrome b (Dcytb)",
+      "Ceruloplasmin / Hephaestin"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "recommendedDietaryAllowance": {
+      "value": 8,
+      "unit": "mg/day (men & postmenopausal women) / 18 mg/day (premenopausal women)",
+      "population": "Adult men and women (19–50 years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "tolerableUpperIntakeLevel": {
+      "value": 45,
+      "unit": "mg/day",
+      "population": "Adults (19+ years, based on gastrointestinal mucosal irritation and oxidative hemochromatosis risk)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "0.2 to 3.57 mg per 100 g whole food matrix (USDA SR Legacy)",
+    "therapeuticOrExperimentalAmounts": {
+      "range": "65 to 200 mg elemental iron/day",
+      "experimentalContext": "Investigated in clinical treatment of iron-deficiency anemia under physician supervision.",
+      "safetyFirewallNotice": "Reflects clinical hematology protocols; strictly NOT prescriptive dietary advice."
+    }
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Boiled Spinach (3.57 mg/100g)",
+      "Cooked Lentils (3.33 mg/100g)",
+      "Firm Tofu (2.04 mg/100g)",
+      "Cooked Red Kidney Beans (1.50 mg/100g)",
+      "Roasted Turkey Breast (1.43 mg/100g)",
+      "Skinless Roasted Chicken Breast (1.04 mg/100g)",
+      "Wild Atlantic Salmon (0.80 mg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:lentils_boiled",
+      "VERA:food:tofu_firm",
+      "VERA:food:red_kidney_beans_boiled",
+      "VERA:food:turkey_breast_roasted",
+      "VERA:food:chicken_breast_roasted",
+      "VERA:food:wild_atlantic_salmon"
+    ],
+    "matrixEffects": "Presence of animal muscle tissue ('meat factor') enhances non-heme iron absorption; tea polyphenols and phytates in unfermented grains sharply suppress absorption."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Non-heme dietary ferric iron (Fe3+) is reduced to ferrous iron (Fe2+) by apical duodenal cytochrome b (Dcytb) or dietary reducing agents (vitamin C); transport into enterocyte via DMT1; basolateral export via ferroportin under systemic endocrine regulation by hepatic hepcidin; oxidized by hephaestin and bound to transferrin in plasma.",
+    "absorptionTransporters": [
+      "DMT1 (SLC11A2)",
+      "Ferroportin-1 (SLC40A1)",
+      "HCP1 / HRG1"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Vitamin C (Ascorbic Acid)",
+        "mechanism": "Ascorbic acid donates an electron to chemically reduce insoluble ferric iron (Fe3+) into soluble ferrous iron (Fe2+) and forms soluble chelate complexes preventing alkaline precipitation.",
+        "effect": "Markedly increases duodenal non-heme iron absorption via DMT1."
+      },
+      {
+        "nutrientOrCompound": "Copper (Ceruloplasmin and Hephaestin)",
+        "mechanism": "Copper-dependent ferroxidases oxidize exported Fe2+ back to Fe3+ to permit high-affinity binding to plasma apotransferrin.",
+        "effect": "Essential for iron mobilization from enterocytes and macrophages into systemic circulation."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Calcium",
+        "mechanism": "High luminal calcium concentrations compete with iron for apical uptake or downregulate DMT1 enterocyte transport.",
+        "effect": "Mucosal iron transport inhibition when co-ingested."
+      },
+      {
+        "nutrientOrCompound": "Dietary Phytates and Polyphenols",
+        "mechanism": "Phytic acid and condensed tannins bind Fe2+ into insoluble coordination chelates.",
+        "effect": "Dampens non-heme iron bioavailability."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Vitamin A, Iron, and Trace Elements (National Academies)",
+      "WHO Guideline on Iron Deficiency and Anemia"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-05064",
+      "USDA-SR-LEGACY-16070",
+      "IOM-DRI-VITAMINA-2001"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Systemic absorption ranges from under 2% in iron-replete individuals on high-phytate meals to over 35% in iron-deficient individuals consuming heme-rich meals."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

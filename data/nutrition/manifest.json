@@ -1,0 +1,338 @@
+{
+  "manifestVersion": "1.0.0",
+  "generatedAt": "2026-10-11T23:58:59Z",
+  "authoritativeSource": "USDA FoodData Central SR Legacy & National Academies Dietary Reference Intakes (DRI)",
+  "schema": "schemas/nutrient.schema.json",
+  "totalNutrients": 32,
+  "countsByClassification": {
+    "macronutrients": 5,
+    "micronutrients": 27
+  },
+  "countsByStatus": {
+    "verified": 9,
+    "provisional": 20,
+    "unpopulated": 3
+  },
+  "nutrients": [
+    {
+      "id": "VERA:nutrient:protein",
+      "canonicalName": "Dietary Polypeptides and Amino Acids",
+      "commonName": "Protein",
+      "category": "macronutrient",
+      "subCategory": "protein",
+      "relativePath": "macronutrients/protein.json",
+      "schemaVersion": "1.0.0",
+      "status": "verified"
+    },
+    {
+      "id": "VERA:nutrient:carbohydrates",
+      "canonicalName": "Dietary Carbohydrates and Glycans",
+      "commonName": "Carbohydrates",
+      "category": "macronutrient",
+      "subCategory": "carbohydrate",
+      "relativePath": "macronutrients/carbohydrates.json",
+      "schemaVersion": "1.0.0",
+      "status": "verified"
+    },
+    {
+      "id": "VERA:nutrient:fats",
+      "canonicalName": "Dietary Lipids and Fatty Acids",
+      "commonName": "Fats",
+      "category": "macronutrient",
+      "subCategory": "fat",
+      "relativePath": "macronutrients/fats.json",
+      "schemaVersion": "1.0.0",
+      "status": "verified"
+    },
+    {
+      "id": "VERA:nutrient:water",
+      "canonicalName": "Dihydrogen Monoxide / Water",
+      "commonName": "Water",
+      "category": "macronutrient",
+      "subCategory": "water",
+      "relativePath": "macronutrients/water.json",
+      "schemaVersion": "1.0.0",
+      "status": "verified"
+    },
+    {
+      "id": "VERA:nutrient:dietary_fibre",
+      "canonicalName": "Dietary Fiber and Functional Non-Starch Polysaccharides",
+      "commonName": "Dietary Fibre",
+      "category": "macronutrient",
+      "subCategory": "carbohydrate",
+      "relativePath": "macronutrients/fibre.json",
+      "schemaVersion": "1.0.0",
+      "status": "verified"
+    },
+    {
+      "id": "VERA:nutrient:vitamin_a",
+      "canonicalName": "Retinol and Provitamin A Carotenoids",
+      "commonName": "Vitamin A",
+      "category": "micronutrient",
+      "subCategory": "vitamin",
+      "relativePath": "micronutrients/vitamin-a.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:vitamin_b1_thiamin",
+      "canonicalName": "Thiamin / Vitamin B1",
+      "commonName": "Vitamin B1 (Thiamin)",
+      "category": "micronutrient",
+      "subCategory": "vitamin",
+      "relativePath": "micronutrients/vitamin-b1-thiamin.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:vitamin_b2_riboflavin",
+      "canonicalName": "Riboflavin / Vitamin B2",
+      "commonName": "Vitamin B2 (Riboflavin)",
+      "category": "micronutrient",
+      "subCategory": "vitamin",
+      "relativePath": "micronutrients/vitamin-b2-riboflavin.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:vitamin_b3_niacin",
+      "canonicalName": "Niacin / Nicotinic Acid and Nicotinamide",
+      "commonName": "Vitamin B3 (Niacin)",
+      "category": "micronutrient",
+      "subCategory": "vitamin",
+      "relativePath": "micronutrients/vitamin-b3-niacin.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:vitamin_b5_pantothenic_acid",
+      "canonicalName": "Pantothenic Acid / Vitamin B5",
+      "commonName": "Vitamin B5 (Pantothenic Acid)",
+      "category": "micronutrient",
+      "subCategory": "vitamin",
+      "relativePath": "micronutrients/vitamin-b5-pantothenic-acid.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:vitamin_b6",
+      "canonicalName": "Pyridoxine and Pyridoxal 5'-Phosphate",
+      "commonName": "Vitamin B6",
+      "category": "micronutrient",
+      "subCategory": "vitamin",
+      "relativePath": "micronutrients/vitamin-b6.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:vitamin_b7_biotin",
+      "canonicalName": "Biotin / Vitamin B7",
+      "commonName": "Vitamin B7 (Biotin)",
+      "category": "micronutrient",
+      "subCategory": "vitamin",
+      "relativePath": "micronutrients/vitamin-b7-biotin.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:vitamin_b9_folate",
+      "canonicalName": "Folate / Tetrahydrofolate and Methylfolate",
+      "commonName": "Vitamin B9 (Folate)",
+      "category": "micronutrient",
+      "subCategory": "vitamin",
+      "relativePath": "micronutrients/vitamin-b9-folate.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:vitamin_b12",
+      "canonicalName": "Cobalamin / Vitamin B12",
+      "commonName": "Vitamin B12 (Cobalamin)",
+      "category": "micronutrient",
+      "subCategory": "vitamin",
+      "relativePath": "micronutrients/vitamin-b12.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:vitamin_c",
+      "canonicalName": "L-Ascorbic Acid / Vitamin C",
+      "commonName": "Vitamin C",
+      "category": "micronutrient",
+      "subCategory": "vitamin",
+      "relativePath": "micronutrients/vitamin-c.json",
+      "schemaVersion": "1.0.0",
+      "status": "verified"
+    },
+    {
+      "id": "VERA:nutrient:vitamin_d",
+      "canonicalName": "Cholecalciferol and Ergocalciferol / Vitamin D",
+      "commonName": "Vitamin D",
+      "category": "micronutrient",
+      "subCategory": "vitamin",
+      "relativePath": "micronutrients/vitamin-d.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:vitamin_e",
+      "canonicalName": "Alpha-Tocopherol / Vitamin E",
+      "commonName": "Vitamin E",
+      "category": "micronutrient",
+      "subCategory": "vitamin",
+      "relativePath": "micronutrients/vitamin-e.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:vitamin_k",
+      "canonicalName": "Phylloquinone and Menaquinones / Vitamin K",
+      "commonName": "Vitamin K",
+      "category": "micronutrient",
+      "subCategory": "vitamin",
+      "relativePath": "micronutrients/vitamin-k.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:calcium",
+      "canonicalName": "Calcium (Ca2+)",
+      "commonName": "Calcium",
+      "category": "micronutrient",
+      "subCategory": "mineral",
+      "relativePath": "micronutrients/calcium.json",
+      "schemaVersion": "1.0.0",
+      "status": "verified"
+    },
+    {
+      "id": "VERA:nutrient:iron",
+      "canonicalName": "Iron (Fe2+ / Fe3+)",
+      "commonName": "Iron",
+      "category": "micronutrient",
+      "subCategory": "trace_element",
+      "relativePath": "micronutrients/iron.json",
+      "schemaVersion": "1.0.0",
+      "status": "verified"
+    },
+    {
+      "id": "VERA:nutrient:magnesium",
+      "canonicalName": "Magnesium (Mg2+)",
+      "commonName": "Magnesium",
+      "category": "micronutrient",
+      "subCategory": "mineral",
+      "relativePath": "micronutrients/magnesium.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:zinc",
+      "canonicalName": "Zinc (Zn2+)",
+      "commonName": "Zinc",
+      "category": "micronutrient",
+      "subCategory": "trace_element",
+      "relativePath": "micronutrients/zinc.json",
+      "schemaVersion": "1.0.0",
+      "status": "verified"
+    },
+    {
+      "id": "VERA:nutrient:potassium",
+      "canonicalName": "Potassium (K+)",
+      "commonName": "Potassium",
+      "category": "micronutrient",
+      "subCategory": "electrolyte",
+      "relativePath": "micronutrients/potassium.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:sodium",
+      "canonicalName": "Sodium (Na+)",
+      "commonName": "Sodium",
+      "category": "micronutrient",
+      "subCategory": "electrolyte",
+      "relativePath": "micronutrients/sodium.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:phosphorus",
+      "canonicalName": "Phosphorus / Phosphate (PO4^3-)",
+      "commonName": "Phosphorus",
+      "category": "micronutrient",
+      "subCategory": "mineral",
+      "relativePath": "micronutrients/phosphorus.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:chloride",
+      "canonicalName": "Chloride (Cl-)",
+      "commonName": "Chloride",
+      "category": "micronutrient",
+      "subCategory": "electrolyte",
+      "relativePath": "micronutrients/chloride.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:copper",
+      "canonicalName": "Copper (Cu+ / Cu2+)",
+      "commonName": "Copper",
+      "category": "micronutrient",
+      "subCategory": "trace_element",
+      "relativePath": "micronutrients/copper.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:iodine",
+      "canonicalName": "Iodine / Iodide (I-)",
+      "commonName": "Iodine",
+      "category": "micronutrient",
+      "subCategory": "trace_element",
+      "relativePath": "micronutrients/iodine.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:selenium",
+      "canonicalName": "Selenium / Selenocysteine",
+      "commonName": "Selenium",
+      "category": "micronutrient",
+      "subCategory": "trace_element",
+      "relativePath": "micronutrients/selenium.json",
+      "schemaVersion": "1.0.0",
+      "status": "provisional"
+    },
+    {
+      "id": "VERA:nutrient:manganese",
+      "canonicalName": "Manganese (Mn2+ / Mn3+)",
+      "commonName": "Manganese",
+      "category": "micronutrient",
+      "subCategory": "trace_element",
+      "relativePath": "micronutrients/manganese.json",
+      "schemaVersion": "1.0.0",
+      "status": "unpopulated"
+    },
+    {
+      "id": "VERA:nutrient:molybdenum",
+      "canonicalName": "Molybdenum / Molybdate",
+      "commonName": "Molybdenum",
+      "category": "micronutrient",
+      "subCategory": "trace_element",
+      "relativePath": "micronutrients/molybdenum.json",
+      "schemaVersion": "1.0.0",
+      "status": "unpopulated"
+    },
+    {
+      "id": "VERA:nutrient:chromium",
+      "canonicalName": "Chromium (Cr3+)",
+      "commonName": "Chromium",
+      "category": "micronutrient",
+      "subCategory": "trace_element",
+      "relativePath": "micronutrients/chromium.json",
+      "schemaVersion": "1.0.0",
+      "status": "unpopulated"
+    }
+  ]
+}

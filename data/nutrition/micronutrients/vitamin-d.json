@@ -1,0 +1,141 @@
+{
+  "id": "VERA:nutrient:vitamin_d",
+  "canonicalName": "Cholecalciferol and Ergocalciferol / Vitamin D",
+  "commonName": "Vitamin D",
+  "aliases": [
+    "cholecalciferol",
+    "ergocalciferol",
+    "calcidiol",
+    "calcitriol",
+    "vitamin D3",
+    "vitamin D2"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "vitamin",
+    "chemicalClass": "Secosteroid hormone precursor with cleaved 9,10 carbon bond",
+    "solubility": "fat_soluble"
+  },
+  "status": "provisional",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Cholecalciferol (Vitamin D3)",
+      "formula": "C27H44O",
+      "bioactivity": "Naturally synthesized cutaneous and dietary animal form"
+    },
+    {
+      "name": "Ergocalciferol (Vitamin D2)",
+      "formula": "C28H44O",
+      "bioactivity": "Plant and fungal UV-irradiated form"
+    },
+    {
+      "name": "25-Hydroxycholecalciferol [25(OH)D / Calcidiol]",
+      "formula": "C27H44O2",
+      "bioactivity": "Major circulating biomarker of systemic vitamin D status"
+    },
+    {
+      "name": "1,25-Dihydroxycholecalciferol [1,25(OH)2D / Calcitriol]",
+      "formula": "C27H44O3",
+      "bioactivity": "Active endocrine secosteroid hormone ligand for the VDR"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Endocrine regulation of systemic calcium and phosphate homeostasis, bone mineral remodeling, and nuclear vitamin D receptor (VDR) gene transcription.",
+    "mechanismsOfAction": [
+      "Binding to nuclear VDR heterodimerizing with RXR to induce intestinal TRPV6 and calbindin expression",
+      "Stimulation of osteoblast-mediated RANKL secretion regulating osteoclastogenesis and bone resorption",
+      "Renal distal tubule calcium reabsorption facilitation alongside parathyroid hormone",
+      "Immunomodulatory suppression of pro-inflammatory cytokines and induction of cathelicidin antimicrobial peptides"
+    ],
+    "targetTissues": [
+      "Duodenal and jejunal enterocytes",
+      "Skeletal osteoblasts and osteoclasts",
+      "Renal distal convoluted tubules",
+      "Immune macrophages and dendritic cells"
+    ],
+    "enzymesAndCofactors": [
+      "Hepatic 25-hydroxylase (CYP2R1)",
+      "Renal 1alpha-hydroxylase (CYP27B1)",
+      "24-hydroxylase (CYP24A1)"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "recommendedDietaryAllowance": {
+      "value": 15,
+      "unit": "mcg/day (600 IU/day, adults 19–70 years) / 20 mcg/day (800 IU/day, 70+ years)",
+      "population": "Adult men and women (19–70 years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "tolerableUpperIntakeLevel": {
+      "value": 100,
+      "unit": "mcg/day (4000 IU/day)",
+      "population": "Adults (19+ years, based on hypercalcemia risk)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "0 to 13.0 mcg per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Wild Atlantic Salmon (13.0 mcg/100g, approx. 520 IU)",
+      "Hard-Boiled Eggs (2.2 mcg/100g, concentrated in yolk)",
+      "Fortified Milk and Plant Milks (approx. 1.0–2.0 mcg/100g)",
+      "Canned Light Tuna (1.0 mcg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:wild_atlantic_salmon",
+      "VERA:food:egg_hard_boiled",
+      "VERA:food:canned_tuna_water"
+    ],
+    "matrixEffects": "Co-ingestion with dietary lipids is critical for micellar packaging and subsequent lymphatic chylomicron absorption."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Solubilization in bile salt micelles, passive and carrier-mediated uptake across jejunal brush border via SR-BI and CD36, chylomicron incorporation, and lymphatic transport.",
+    "absorptionTransporters": [
+      "SR-BI (SCARB1)",
+      "CD36",
+      "NPC1L1"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Calcium and Phosphorus",
+        "mechanism": "Calcitriol induces apical TRPV6 calcium channels and basolateral PMCA1b pumps, tripling intestinal calcium absorption.",
+        "effect": "Ensures supersaturating ion concentrations for bone mineralization."
+      },
+      {
+        "nutrientOrCompound": "Magnesium",
+        "mechanism": "Hepatic CYP2R1 and renal CYP27B1 hydroxylases require magnesium as an obligate enzymatic cofactor.",
+        "effect": "Essential for conversion of vitamin D into active calcitriol."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Glucocorticoids and Bile Acid Sequestrants",
+        "mechanism": "Downregulate mucosal VDR expression or bind luminal biliary acids preventing micelle assembly.",
+        "effect": "Reduces vitamin D bioaccessibility and cellular signaling."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Calcium and Vitamin D (National Academies)",
+      "Endocrine Society Clinical Practice Guidelines on Vitamin D"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-15077",
+      "IOM-DRI-CALCIUM-VITD-2011"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Endogenous cutaneous synthesis from 7-dehydrocholesterol depends strongly on solar zenith angle, latitude, skin pigmentation, and season."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

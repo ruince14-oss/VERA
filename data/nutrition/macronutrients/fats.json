@@ -1,0 +1,146 @@
+{
+  "id": "VERA:nutrient:fats",
+  "canonicalName": "Dietary Lipids and Fatty Acids",
+  "commonName": "Fats",
+  "aliases": [
+    "fat",
+    "fat (lipids)",
+    "fats (lipids)",
+    "lipids",
+    "total fat",
+    "triacylglycerols",
+    "triglycerides",
+    "fatty acids"
+  ],
+  "classification": {
+    "category": "macronutrient",
+    "subCategory": "fat",
+    "chemicalClass": "Triacylglycerol esters of glycerol and long-chain fatty acids",
+    "solubility": "fat_soluble"
+  },
+  "status": "verified",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Triacylglycerols (Triglycerides)",
+      "formula": "C3H5(OOCR)3",
+      "bioactivity": "Predominant dietary storage lipid (>95% of dietary fat)"
+    },
+    {
+      "name": "Phospholipids (Phosphatidylcholine, Phosphatidylethanolamine)",
+      "bioactivity": "Bilayer membrane constituents and emulsifiers"
+    },
+    {
+      "name": "Sterols (Cholesterol, Phytosterols)",
+      "formula": "C27H46O",
+      "bioactivity": "Membrane rigidity modulators and bile acid/steroid hormone precursors"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Energy-dense fuel reservoir, structural biological membrane bilayers, essential fatty acid substrate, and obligate vehicle for fat-soluble vitamin absorption.",
+    "mechanismsOfAction": [
+      "Beta-oxidation in mitochondria yielding high-efficiency ATP (approximately 9 kcal/g)",
+      "Incorporation of polyunsaturated fatty acids into lipid bilayers regulating membrane fluidity and receptor function",
+      "Substrate for eicosanoid and docosanoid synthesis (prostaglandins, thromboxanes, leukotrienes, resolvins)",
+      "Endocrine signaling via steroid hormones and lipid-sensing nuclear receptors (PPARs, LXR, SREBP)"
+    ],
+    "targetTissues": [
+      "Adipose tissue",
+      "Skeletal muscle",
+      "Hepatic tissue",
+      "Central nervous system myelin",
+      "Vascular endothelium"
+    ],
+    "enzymesAndCofactors": [
+      "Gastric lipase",
+      "Pancreatic lipase-colipase",
+      "Cholesterol esterase",
+      "Phospholipase A2",
+      "Lipoprotein lipase",
+      "Carnitine palmitoyltransferase-1"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "adequateIntake": {
+      "value": 20,
+      "unit": "% to 35% of total energy intake",
+      "population": "Adult men and women (19+ years, AMDR)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "0.1 to 100.0 g per 100 g whole food matrix (USDA SR Legacy)",
+    "therapeuticOrExperimentalAmounts": {
+      "range": "10% to 75% of total caloric intake",
+      "experimentalContext": "Studied across ultra-low-fat cardiovascular trials (Ornish) and very-high-fat ketogenic interventions.",
+      "safetyFirewallNotice": "Values reflect research designs; strictly NOT therapeutic clinical recommendations."
+    }
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Extra Virgin Olive Oil (100.0 g/100g)",
+      "Dry-Roasted Peanuts (49.24 g/100g)",
+      "Avocados (14.66 g/100g)",
+      "Wild Atlantic Salmon (6.34 g/100g)",
+      "Roasted Chicken Breast (3.57 g/100g)",
+      "Hard-Boiled Eggs (9.51 g/100g)",
+      "Firm Tofu (8.72 g/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:peanuts_dry_roasted",
+      "VERA:food:wild_atlantic_salmon",
+      "VERA:food:chicken_breast_roasted",
+      "VERA:food:egg_hard_boiled",
+      "VERA:food:tofu_firm"
+    ],
+    "matrixEffects": "Food matrix composition (oil droplet size, cell wall encapsulation in nuts) alters lipolysis rate and micellar incorporation."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Gastric emulsification, biliary micelle dispersion by bile acids in duodenum, hydrolysis by pancreatic lipase into 2-monoacylglycerols and free fatty acids, apical diffusion/transport across enterocyte membrane via CD36 and FATP4, intracellular re-esterification into triacylglycerols, and packaging into chylomicrons secreted into mesenteric lymph.",
+    "absorptionTransporters": [
+      "CD36 / FAT",
+      "FATP4 (SLC27A4)",
+      "NPC1L1"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Fat-Soluble Vitamins (A, D, E, K)",
+        "mechanism": "Mixed micelle formation requires co-ingested dietary triacylglycerols and biliary phospholipids to solubilize hydrophobic vitamins.",
+        "effect": "Essential pre-requisite for enterocyte uptake and lymphatic transport of fat-soluble vitamins."
+      },
+      {
+        "nutrientOrCompound": "Carotenoids (Lycopene, Beta-Carotene)",
+        "mechanism": "Dissolves lipid-bound pigments during gastric processing into lipid droplets.",
+        "effect": "Markedly increases carotenoid intestinal bioaccessibility."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Unabsorbed Divalent Cations (Excess Calcium)",
+        "mechanism": "Formation of insoluble calcium fatty acid soaps in the distal small intestine.",
+        "effect": "Slightly reduces saturated fat absorption and increases fecal fatty acid excretion."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes (DRI) for Fatty Acids and Lipids (National Academies)",
+      "AHA/ACC Dietary Guidelines"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-05064",
+      "USDA-SR-LEGACY-15077",
+      "IOM-DRI-FATS-2005"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Proportion of saturated, monounsaturated, polyunsaturated, and trans isomers must be tracked analytically."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

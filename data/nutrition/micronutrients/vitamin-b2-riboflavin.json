@@ -1,0 +1,121 @@
+{
+  "id": "VERA:nutrient:vitamin_b2_riboflavin",
+  "canonicalName": "Riboflavin / Vitamin B2",
+  "commonName": "Vitamin B2 (Riboflavin)",
+  "aliases": [
+    "riboflavin",
+    "lactoflavin",
+    "vitamin G",
+    "FMN precursor",
+    "FAD precursor"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "vitamin",
+    "chemicalClass": "Isoalloxazine ring substituted with D-ribityl side chain",
+    "solubility": "water_soluble"
+  },
+  "status": "provisional",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Flavin mononucleotide (FMN)",
+      "formula": "C17H21N4O9P",
+      "bioactivity": "Phosphorylated coenzyme form"
+    },
+    {
+      "name": "Flavin adenine dinucleotide (FAD)",
+      "formula": "C27H33N9O15P2",
+      "bioactivity": "Major cellular redox flavoprotein prosthetic group"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Universal prosthetic coenzyme in cellular oxidation-reduction reactions, mitochondrial respiratory chain electron transport, and glutathione redox cycling.",
+    "mechanismsOfAction": [
+      "Electron carrier in complex I and complex II of the mitochondrial electron transport chain",
+      "Prosthetic group for succinate dehydrogenase in the Krebs cycle",
+      "Cofactor for glutathione reductase maintaining reduced glutathione (GSH) reserves",
+      "Required for pyridoxine activation (PNPO) and methylenetetrahydrofolate reductase (MTHFR) function"
+    ],
+    "targetTissues": [
+      "Mitochondria",
+      "Hepatic tissue",
+      "Erythrocytes",
+      "Retinal tissue",
+      "Mucocutaneous borders"
+    ],
+    "enzymesAndCofactors": [
+      "Flavokinase",
+      "FAD synthetase",
+      "Glutathione reductase",
+      "Succinate dehydrogenase",
+      "Acyl-CoA dehydrogenase"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "recommendedDietaryAllowance": {
+      "value": 1.3,
+      "unit": "mg/day (men) / 1.1 mg/day (women)",
+      "population": "Adult men and women (19+ years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "0.08 to 0.50 mg per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Hard-Boiled Eggs (0.51 mg/100g)",
+      "Nonfat Plain Greek Yogurt (0.28 mg/100g)",
+      "Cooked Spinach (0.24 mg/100g)",
+      "Skinless Roasted Chicken Breast (0.12 mg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:egg_hard_boiled",
+      "VERA:food:greek_yogurt_plain",
+      "VERA:food:chicken_breast_roasted"
+    ],
+    "matrixEffects": "Highly sensitive to photodegradation when exposed to visible light wavelengths (400–500 nm)."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Hydrolyzed from dietary flavoproteins in lumen to free riboflavin; absorbed in proximal small intestine via RFVT1 and RFVT3 transporters.",
+    "absorptionTransporters": [
+      "RFVT1 (SLC52A1)",
+      "RFVT2 (SLC52A2)",
+      "RFVT3 (SLC52A3)"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Vitamin B6 and Folate",
+        "mechanism": "FAD is the obligate prosthetic cofactor for pyridoxine 5'-phosphate oxidase (PNPO) and MTHFR.",
+        "effect": "Essential for vitamin B6 conversion and one-carbon methyl cycle function."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Metals (Zinc, Iron) and Alcohol",
+        "mechanism": "Ethanol impairs intestinal carrier-mediated transport expression.",
+        "effect": "Reduces riboflavin mucosal absorption."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for B-Vitamins (National Academies)"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-01129",
+      "IOM-DRI-BCOMPLEX-1998"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Functional deficiency evaluated via erythrocyte glutathione reductase activation coefficient (EGRAC)."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

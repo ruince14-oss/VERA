@@ -1,0 +1,124 @@
+{
+  "id": "VERA:nutrient:vitamin_k",
+  "canonicalName": "Phylloquinone and Menaquinones / Vitamin K",
+  "commonName": "Vitamin K",
+  "aliases": [
+    "phylloquinone",
+    "menaquinone",
+    "vitamin K1",
+    "vitamin K2",
+    "MK-4",
+    "MK-7",
+    "antihemorrhagic factor"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "vitamin",
+    "chemicalClass": "2-Methyl-1,4-naphthoquinone derivative with lipophilic polyisoprenoid side chain",
+    "solubility": "fat_soluble"
+  },
+  "status": "provisional",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Phylloquinone (Vitamin K1)",
+      "formula": "C31H46O2",
+      "bioactivity": "Plant-derived form active in hepatic clotting factor synthesis"
+    },
+    {
+      "name": "Menaquinone-4 (MK-4)",
+      "formula": "C31H40O2",
+      "bioactivity": "Tissue-converted vitamer synthesized via UBIAD1 enzyme"
+    },
+    {
+      "name": "Menaquinone-7 (MK-7)",
+      "formula": "C46H64O2",
+      "bioactivity": "Fermentation-derived vitamer with extended circulating half-life"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Essential cofactor for gamma-glutamyl carboxylase catalyzing post-translational carboxylation of glutamate residues into gamma-carboxyglutamate (Gla) in clotting factors and bone matrix proteins.",
+    "mechanismsOfAction": [
+      "Gamma-carboxylation of hepatic coagulation factors II (prothrombin), VII, IX, and X enabling Ca2+-mediated platelet phospholipid binding",
+      "Carboxylation of osteocalcin (bone Gla protein) promoting hydroxyapatite mineral binding in bone matrix",
+      "Carboxylation of matrix Gla protein (MGP) inhibiting ectopic arterial and soft-tissue calcification",
+      "Cofactor in the vitamin K cycle (oxidation to vitamin K epoxide and recycling by VKOR)"
+    ],
+    "targetTissues": [
+      "Hepatocytes",
+      "Osteoblasts",
+      "Arterial vascular smooth muscle cells"
+    ],
+    "enzymesAndCofactors": [
+      "Gamma-glutamyl carboxylase (GGCX)",
+      "Vitamin K epoxide reductase (VKOR)",
+      "UBIAD1"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "adequateIntake": {
+      "value": 120,
+      "unit": "mcg/day (men) / 90 mcg/day (women)",
+      "population": "Adult men and women (19+ years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "0.5 to 500 mcg per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Cooked Spinach (493.6 mcg/100g)",
+      "Cooked Broccoli (141.1 mcg/100g)",
+      "Raw Carrots (13.2 mcg/100g)",
+      "Hard-Boiled Eggs (0.3 mcg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:carrots_raw",
+      "VERA:food:egg_hard_boiled"
+    ],
+    "matrixEffects": "Phylloquinone tightly bound within chloroplast thylakoid membranes exhibits low bioavailability (approx. 10–15%) unless consumed with dietary fats or cooked."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Solubilization into biliary mixed micelles, apical uptake in the jejunum/ileum, chylomicron transport through mesenteric lymphatics, and uptake by hepatic parenchymal cells.",
+    "absorptionTransporters": [
+      "SR-BI (SCARB1)",
+      "CD36",
+      "NPC1L1"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Vitamin D and Calcium",
+        "mechanism": "Vitamin D upregulates osteocalcin and MGP gene expression; vitamin K carboxylates these proteins to activate their calcium-binding Gla domains.",
+        "effect": "Promotes bone mineral deposition while preventing ectopic arterial vascular calcification."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Coumarin Anticoagulants (Warfarin) and Excess Vitamin E",
+        "mechanism": "Competitive inhibition of VKOR preventing regeneration of active vitamin K hydroquinone.",
+        "effect": "Inhibits clotting factor gamma-carboxylation."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Vitamin A, Vitamin K, and Trace Elements (National Academies)"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-11457",
+      "USDA-SR-LEGACY-11090",
+      "IOM-DRI-VITAMINA-2001"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Relative contribution of long-chain bacterial menaquinones (MK-7 through MK-11) absorbed from the distal gut remains an area of ongoing quantification."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

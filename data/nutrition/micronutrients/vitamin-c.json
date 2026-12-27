@@ -1,0 +1,141 @@
+{
+  "id": "VERA:nutrient:vitamin_c",
+  "canonicalName": "L-Ascorbic Acid / Vitamin C",
+  "commonName": "Vitamin C",
+  "aliases": [
+    "ascorbic acid",
+    "L-ascorbate",
+    "dehydroascorbic acid",
+    "antiscorbutic vitamin"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "vitamin",
+    "chemicalClass": "Six-carbon lactone carbohydrate derivative",
+    "solubility": "water_soluble"
+  },
+  "status": "verified",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "L-Ascorbic acid",
+      "formula": "C6H8O6",
+      "bioactivity": "Reduced active aqueous antioxidant and electron donor"
+    },
+    {
+      "name": "Dehydroascorbic acid (DHA)",
+      "formula": "C6H6O6",
+      "bioactivity": "Oxidized form transported across GLUT transporters and reduced intracellularly"
+    },
+    {
+      "name": "Monodehydroascorbyl radical (semidehydroascorbate)",
+      "bioactivity": "Transient resonance-stabilized radical intermediate"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Essential water-soluble electron donor, antioxidant, and monooxygenase/dioxygenase enzyme cofactor required for collagen biosynthesis, carnitine synthesis, and catecholamine production.",
+    "mechanismsOfAction": [
+      "Maintains active-site iron in Fe2+ state for prolyl and lysyl hydroxylases in collagen triple-helix stabilization",
+      "Cofactor for dopamine beta-hydroxylase synthesizing norepinephrine in adrenal medulla and sympathetic neurons",
+      "Cofactor for trimethyllysine dioxygenase and gamma-butyrobetaine dioxygenase in carnitine biosynthesis",
+      "Scavenging of reactive oxygen species (ROS) in aqueous cytoplasm and plasma, and regeneration of oxidized alpha-tocopherol"
+    ],
+    "targetTissues": [
+      "Adrenal cortex and medulla",
+      "Leukocytes",
+      "Central nervous system neurons",
+      "Connective tissue fibroblasts",
+      "Vascular endothelium"
+    ],
+    "enzymesAndCofactors": [
+      "Prolyl 4-hydroxylase",
+      "Lysyl hydroxylase",
+      "Dopamine beta-hydroxylase",
+      "Peptidylglycine alpha-amidating monooxygenase"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "recommendedDietaryAllowance": {
+      "value": 90,
+      "unit": "mg/day (men) / 75 mg/day (women, +35 mg for smokers)",
+      "population": "Adult men and women (19+ years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "tolerableUpperIntakeLevel": {
+      "value": 2000,
+      "unit": "mg/day",
+      "population": "Adults (19+ years, based on osmotic diarrhea and gastrointestinal distress)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "0 to 127.7 mg per 100 g whole food matrix (USDA SR Legacy)",
+    "therapeuticOrExperimentalAmounts": {
+      "range": "500 to 2000 mg/day",
+      "experimentalContext": "Investigated in endothelial flow-mediated dilation trials, intense exercise recovery, and acute upper respiratory symptom duration studies.",
+      "safetyFirewallNotice": "Reflects clinical research protocols; strictly NOT prescriptive clinical guidance."
+    }
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Raw Red Bell Pepper (127.7 mg/100g)",
+      "Raw Kiwi Fruit (92.7 mg/100g)",
+      "Cooked Broccoli (64.9 mg/100g)",
+      "Raw Strawberries (58.8 mg/100g)",
+      "Raw Orange (53.2 mg/100g)",
+      "Baked Russet Potato (9.6 mg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:potato_russet_baked"
+    ],
+    "matrixEffects": "Highly thermolabile; susceptible to rapid oxidation and enzymatic degradation (ascorbate oxidase) during cooking and alkaline storage."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Active stereoselective uptake across the intestinal brush border via sodium-dependent vitamin C transporter 1 (SVCT1); DHA absorbed through GLUT1 and GLUT3 and reduced intracellularly.",
+    "absorptionTransporters": [
+      "SVCT1 (SLC23A1)",
+      "SVCT2 (SLC23A2)",
+      "GLUT1 (SLC2A1)",
+      "GLUT3 (SLC2A3)"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Non-Heme Dietary Iron (Fe3+)",
+        "mechanism": "Ascorbic acid donates an electron to reduce insoluble luminal ferric iron (Fe3+) into soluble ferrous iron (Fe2+) and forms stable chelate complexes.",
+        "effect": "Markedly increases duodenal non-heme iron uptake via DMT1 transporter."
+      },
+      {
+        "nutrientOrCompound": "Vitamin E (Alpha-Tocopherol)",
+        "mechanism": "Reduces oxidized alpha-tocopheroxyl radicals at the lipid-aqueous membrane interface back into functional alpha-tocopherol.",
+        "effect": "Recycles membrane antioxidant defense network."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "High Luminal Glucose",
+        "mechanism": "Excess luminal D-glucose competitively inhibits DHA enterocyte uptake via shared GLUT transporters.",
+        "effect": "Can modestly slow dehydroascorbic acid uptake kinetics."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Vitamin C, Vitamin E, Selenium, and Carotenoids (National Academies)",
+      "Linus Pauling Institute Micronutrient Information Center"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-11367",
+      "IOM-DRI-ANTIOXIDANTS-2000"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Intestinal absorption fractional efficiency decreases nonlinearly from approx. 80% at 100 mg intake to less than 50% at single doses above 1000 mg."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

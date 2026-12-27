@@ -1,0 +1,149 @@
+{
+  "id": "VERA:nutrient:protein",
+  "canonicalName": "Dietary Polypeptides and Amino Acids",
+  "commonName": "Protein",
+  "aliases": [
+    "polypeptide",
+    "amino acids",
+    "dietary protein",
+    "complete protein"
+  ],
+  "classification": {
+    "category": "macronutrient",
+    "subCategory": "protein",
+    "chemicalClass": "Polypeptide chain composed of peptide-bonded alpha-amino acids",
+    "solubility": "water_soluble"
+  },
+  "status": "verified",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Native quaternary/tertiary polypeptide",
+      "bioactivity": "Substrate for gastric pepsin and pancreatic protease cleavage"
+    },
+    {
+      "name": "Free L-amino acids",
+      "formula": "R-CH(NH2)-COOH",
+      "bioactivity": "Directly transportable cellular building blocks"
+    },
+    {
+      "name": "Small peptides (dipeptides / tripeptides)",
+      "bioactivity": "Absorbed via enterocyte PepT1 apical transporter"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Substrate provider for cellular protein synthesis, structural tissue architecture, peptide hormones, and enzymatic catalysts.",
+    "mechanismsOfAction": [
+      "Amino acid polymerization into contractile proteins (actin, myosin) and structural matrices (collagen, elastin)",
+      "Catalytic enzyme and peptide hormone synthesis (insulin, glucagon, growth hormone)",
+      "Immunoglobulin production and immune receptor structural maintenance",
+      "Glucogenic and ketogenic substrate oxidation during energy deficit"
+    ],
+    "targetTissues": [
+      "Skeletal muscle",
+      "Hepatic tissue",
+      "Connective tissue",
+      "Immune organs",
+      "Gastrointestinal mucosa"
+    ],
+    "enzymesAndCofactors": [
+      "Pepsin",
+      "Trypsin",
+      "Chymotrypsin",
+      "Carboxypeptidase",
+      "Aminopeptidase",
+      "Branched-chain aminotransferase"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "recommendedDietaryAllowance": {
+      "value": 0.8,
+      "unit": "g/kg body weight/day",
+      "population": "Sedentary adult men and women (19+ years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "0 to 31.02 g per 100 g whole food matrix (USDA SR Legacy)",
+    "therapeuticOrExperimentalAmounts": {
+      "range": "1.2 to 2.2 g/kg body weight/day",
+      "experimentalContext": "Investigated in resistance-trained athletes, catabolic post-operative recovery, and sarcopenia management in older adults.",
+      "safetyFirewallNotice": "Values reflect clinical research protocols and athletic conditioning observations; strictly NOT therapeutic or prescriptive directives."
+    }
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Skinless Chicken Breast (31.02 g/100g)",
+      "Roasted Turkey Breast (30.06 g/100g)",
+      "Wild Atlantic Salmon (25.44 g/100g)",
+      "Canned Light Tuna (25.51 g/100g)",
+      "Dry-Roasted Peanuts (23.68 g/100g)",
+      "Firm Tofu (17.30 g/100g)",
+      "Hard-Boiled Eggs (12.56 g/100g)",
+      "Nonfat Greek Yogurt (10.19 g/100g)",
+      "Cooked Lentils (9.02 g/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:chicken_breast_roasted",
+      "VERA:food:turkey_breast_roasted",
+      "VERA:food:wild_atlantic_salmon",
+      "VERA:food:canned_tuna_water",
+      "VERA:food:tofu_firm",
+      "VERA:food:egg_hard_boiled",
+      "VERA:food:greek_yogurt_plain",
+      "VERA:food:lentils_boiled",
+      "VERA:food:peanuts_dry_roasted"
+    ],
+    "matrixEffects": "Co-ingested lipids and dietary fibers moderate gastric emptying rate and subsequent systemic amino acid absorption kinetics."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Gastric acid denaturation, luminal endopeptidase cleavage, enterocyte uptake via PepT1 and specific apical Na+-dependent amino acid solute carriers (SLC families), basolateral transport into portal circulation.",
+    "absorptionTransporters": [
+      "PepT1 (SLC15A1)",
+      "SLC1A5",
+      "SLC7A9",
+      "SLC3A1",
+      "SLC6A19"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Co-ingested Carbohydrates",
+        "mechanism": "Stimulates pancreatic insulin secretion which activates muscle cell amino acid uptake and suppresses systemic proteolysis.",
+        "effect": "Enhances muscular amino acid fractional synthetic rate and reduces nitrogen excretion."
+      },
+      {
+        "nutrientOrCompound": "Gastric Hydrochloric Acid",
+        "mechanism": "Denatures tertiary protein folds and cleaves pepsinogen into active endopeptidase pepsin at pH 1.5–2.5.",
+        "effect": "Essential pre-requisite for efficient proteolysis."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Raw Legume Trypsin Inhibitors",
+        "mechanism": "Competitive inhibition of pancreatic trypsin and chymotrypsin catalytic pockets.",
+        "effect": "Significantly lowers intestinal protein digestibility unless deactivated by thermal processing."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes (DRI) for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids (National Academies)",
+      "FAO/WHO Protein and Amino Acid Requirements in Human Nutrition"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-05064",
+      "USDA-SR-LEGACY-05186",
+      "IOM-DRI-MACRONUTRIENTS-2005"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Digestibility variations between plant-based DIAAS matrices and animal reference proteins are documented in FAO models."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

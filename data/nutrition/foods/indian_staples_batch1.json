@@ -1,0 +1,1581 @@
+[
+  {
+    "id": "VERA:food:cheese_cheddar",
+    "canonicalName": "Cheese, cheddar, natural",
+    "commonName": "Cheddar Cheese",
+    "aliases": [
+      "cheddar cheese",
+      "cheddar",
+      "natural cheese slice"
+    ],
+    "foodCategory": "Dairy and Egg Products",
+    "preparation": "aged natural hard cheese",
+    "rawVsCooked": "not_applicable",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 28,
+      "unit": "g",
+      "description": "1 slice / 1 oz (28 g)"
+    },
+    "composition": {
+      "energy": {
+        "value": 403,
+        "unit": "kcal",
+        "kJ": 1686
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 24.9,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 1.28,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 33.14,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 21.09,
+          "unit": "g"
+        },
+        "totalSugars": {
+          "value": 0.52,
+          "unit": "g"
+        },
+        "water": {
+          "value": 36.75,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 721,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.68,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 28,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 3.11,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 98,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 621,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0.83,
+          "unit": "mcg"
+        },
+        "folate": {
+          "value": 18,
+          "unit": "mcg"
+        },
+        "vitaminD": {
+          "value": 0.6,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "173414",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "173414",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory assay"
+    },
+    "notes": "Natural aged cheddar cheese; concentrated dairy protein, calcium, and milk lipids."
+  },
+  {
+    "id": "VERA:food:rice_white_raw",
+    "canonicalName": "Rice, white, long-grain, regular, raw, dry grain",
+    "commonName": "White Rice (Dry, Uncooked)",
+    "aliases": [
+      "white rice dry",
+      "raw white rice",
+      "uncooked white rice",
+      "chawal kacha"
+    ],
+    "foodCategory": "Cereal Grains and Pasta",
+    "preparation": "dry, uncooked polished grain",
+    "rawVsCooked": "dry",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 50,
+      "unit": "g",
+      "description": "50 g raw dry grain (yields approx. 140 g cooked)"
+    },
+    "composition": {
+      "energy": {
+        "value": 365,
+        "unit": "kcal",
+        "kJ": 1527
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 7.13,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 79.95,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.66,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 1.3,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 0.18,
+          "unit": "g"
+        },
+        "totalSugars": {
+          "value": 0.12,
+          "unit": "g"
+        },
+        "water": {
+          "value": 11.62,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 9,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.8,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 25,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 1.09,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 115,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 5,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        },
+        "folate": {
+          "value": 8,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "169756",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "169756",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory assay"
+    },
+    "notes": "Uncooked dry polished long-grain rice; high starch density prior to water uptake during boiling."
+  },
+  {
+    "id": "VERA:food:rice_white_cooked",
+    "canonicalName": "Rice, white, long-grain, regular, cooked, steamed",
+    "commonName": "White Rice (Cooked, Steamed)",
+    "aliases": [
+      "cooked white rice",
+      "steamed white rice",
+      "boiled white rice",
+      "cooked rice",
+      "chawal"
+    ],
+    "foodCategory": "Cereal Grains and Pasta",
+    "preparation": "cooked, steamed without salt",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 158,
+      "unit": "g",
+      "description": "1 cup cooked (158 g)"
+    },
+    "composition": {
+      "energy": {
+        "value": 130,
+        "unit": "kcal",
+        "kJ": 544
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 2.69,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 28.17,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.28,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0.4,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 0.08,
+          "unit": "g"
+        },
+        "totalSugars": {
+          "value": 0.05,
+          "unit": "g"
+        },
+        "water": {
+          "value": 68.44,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 10,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.2,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 12,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.49,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 35,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 1,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        },
+        "folate": {
+          "value": 3,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "168878",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "168878",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory assay"
+    },
+    "notes": "Steamed white rice without added oil or salt; reflects gelatinized starch and significant cooking water expansion."
+  },
+  {
+    "id": "VERA:food:rice_brown_raw",
+    "canonicalName": "Rice, brown, long-grain, raw, dry grain",
+    "commonName": "Brown Rice (Dry, Uncooked)",
+    "aliases": [
+      "brown rice dry",
+      "raw brown rice",
+      "uncooked brown rice"
+    ],
+    "foodCategory": "Cereal Grains and Pasta",
+    "preparation": "dry, uncooked whole grain",
+    "rawVsCooked": "dry",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 45,
+      "unit": "g",
+      "description": "45 g raw dry grain (yields approx. 120 g cooked)"
+    },
+    "composition": {
+      "energy": {
+        "value": 370,
+        "unit": "kcal",
+        "kJ": 1548
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 7.94,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 77.24,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 2.92,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 3.5,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 0.58,
+          "unit": "g"
+        },
+        "totalSugars": {
+          "value": 0.85,
+          "unit": "g"
+        },
+        "water": {
+          "value": 10.37,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 23,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 1.47,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 143,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 2.02,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 223,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 7,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        },
+        "folate": {
+          "value": 20,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "169703",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "169703",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory assay"
+    },
+    "notes": "Whole grain brown rice with intact bran and germ prior to cooking; higher fiber, magnesium, and lipid content than polished rice."
+  },
+  {
+    "id": "VERA:food:semolina_suji_dry",
+    "canonicalName": "Wheat flour, semolina / suji / rava, coarse durum, raw",
+    "commonName": "Semolina / Suji / Rava (Dry, Raw)",
+    "aliases": [
+      "suji",
+      "rava",
+      "semolina",
+      "sooji",
+      "durum wheat semolina"
+    ],
+    "foodCategory": "Cereal Grains and Pasta",
+    "preparation": "dry coarse durum wheat middlings, raw",
+    "rawVsCooked": "dry",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 50,
+      "unit": "g",
+      "description": "50 g dry rava (approx. 1/3 cup, base for upma / halwa)"
+    },
+    "composition": {
+      "energy": {
+        "value": 360,
+        "unit": "kcal",
+        "kJ": 1506
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 12.68,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 72.83,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 1.05,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 3.9,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 0.15,
+          "unit": "g"
+        },
+        "totalSugars": {
+          "value": 0.43,
+          "unit": "g"
+        },
+        "water": {
+          "value": 12.67,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 17,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 1.23,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 47,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 1.05,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 186,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 1,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        },
+        "folate": {
+          "value": 72,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "168933",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "168933",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical assay"
+    },
+    "notes": "Coarse durum wheat endosperm middlings; primary substrate for upma, sheera, and idli batters."
+  },
+  {
+    "id": "VERA:food:rajma_dry_raw",
+    "canonicalName": "Beans, kidney, red, mature seeds, raw, dry legume",
+    "commonName": "Rajma / Red Kidney Beans (Dry, Raw)",
+    "aliases": [
+      "rajma dry",
+      "red kidney beans dry",
+      "raw rajma",
+      "uncooked kidney beans"
+    ],
+    "foodCategory": "Legumes and Legume Products",
+    "preparation": "dry mature seeds, uncooked",
+    "rawVsCooked": "dry",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 50,
+      "unit": "g",
+      "description": "50 g dry beans (yields approx. 130 g cooked)"
+    },
+    "composition": {
+      "energy": {
+        "value": 337,
+        "unit": "kcal",
+        "kJ": 1410
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 22.53,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 61.29,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 1.06,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 15.2,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 0.15,
+          "unit": "g"
+        },
+        "totalSugars": {
+          "value": 2.1,
+          "unit": "g"
+        },
+        "water": {
+          "value": 11.75,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 83,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 6.69,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 138,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 2.69,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 1359,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 12,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        },
+        "folate": {
+          "value": 394,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "175193",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "175193",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory assay"
+    },
+    "notes": "Raw dry Phaseolus vulgaris seeds; requires thorough soaking and boiling to eliminate phytohaemagglutinin lectins before consumption."
+  },
+  {
+    "id": "VERA:food:chickpeas_raw_dry",
+    "canonicalName": "Chickpeas (garbanzo beans, kabuli chana), mature seeds, raw, dry",
+    "commonName": "Chickpeas / Kabuli Chana (Dry, Raw)",
+    "aliases": [
+      "kabuli chana dry",
+      "raw chickpeas",
+      "dry garbanzo beans",
+      "safed chana dry"
+    ],
+    "foodCategory": "Legumes and Legume Products",
+    "preparation": "dry mature seeds, uncooked",
+    "rawVsCooked": "dry",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 50,
+      "unit": "g",
+      "description": "50 g dry chickpeas (yields approx. 125 g cooked)"
+    },
+    "composition": {
+      "energy": {
+        "value": 378,
+        "unit": "kcal",
+        "kJ": 1582
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 20.47,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 62.95,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 6.04,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 12.2,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 0.6,
+          "unit": "g"
+        },
+        "totalSugars": {
+          "value": 10.7,
+          "unit": "g"
+        },
+        "water": {
+          "value": 7.68,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 57,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 4.31,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 79,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 2.76,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 718,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 24,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        },
+        "folate": {
+          "value": 437,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "173756",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "173756",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory assay"
+    },
+    "notes": "Uncooked dry kabuli chickpeas; high in folate, resistant starch, and globulin plant protein."
+  },
+  {
+    "id": "VERA:food:masoor_dal_cooked",
+    "canonicalName": "Lentils, red split (masoor dal), cooked, boiled",
+    "commonName": "Red Masoor Dal (Cooked, Boiled)",
+    "aliases": [
+      "cooked masoor dal",
+      "boiled red lentils",
+      "masoor dal soup"
+    ],
+    "foodCategory": "Legumes and Legume Products",
+    "preparation": "cooked, boiled in water without added fat",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 180,
+      "unit": "g",
+      "description": "1 medium katori / bowl (180 g cooked dal)"
+    },
+    "composition": {
+      "energy": {
+        "value": 116,
+        "unit": "kcal",
+        "kJ": 485
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 9.02,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 20.13,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.38,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 7.9,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 0.05,
+          "unit": "g"
+        },
+        "totalSugars": {
+          "value": 1.8,
+          "unit": "g"
+        },
+        "water": {
+          "value": 69.64,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 19,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 3.33,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 36,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 1.27,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 369,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 2,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        },
+        "folate": {
+          "value": 181,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "172421",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "172421",
+      "evidenceTier": "reproducible_calculation",
+      "derivationMethod": "hydration_yield_model"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Calculated from raw masoor dal analytical assay via hydration yield model; cooked food not directly assayed"
+    },
+    "notes": "Boiled split red lentils; nutrient-dense pulse providing over 16g protein per 180g bowl."
+  },
+  {
+    "id": "VERA:food:soybeans_mature_dry",
+    "canonicalName": "Soybeans, mature seeds, raw, dry",
+    "commonName": "Mature Soybeans (Dry, Raw)",
+    "aliases": [
+      "soybeans dry",
+      "raw soybeans",
+      "whole dry soybeans",
+      "bhatmash"
+    ],
+    "foodCategory": "Legumes and Legume Products",
+    "preparation": "dry mature whole seeds, uncooked",
+    "rawVsCooked": "dry",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 40,
+      "unit": "g",
+      "description": "40 g dry soybeans (yields approx. 95 g cooked)"
+    },
+    "composition": {
+      "energy": {
+        "value": 446,
+        "unit": "kcal",
+        "kJ": 1866
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 36.49,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 30.16,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 19.94,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 9.3,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 2.88,
+          "unit": "g"
+        },
+        "totalSugars": {
+          "value": 7.33,
+          "unit": "g"
+        },
+        "water": {
+          "value": 8.54,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 277,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 15.7,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 280,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 4.89,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 1797,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 2,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        },
+        "folate": {
+          "value": 375,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "174270",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "174270",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory assay"
+    },
+    "notes": "Uncooked mature Glycine max seeds; high in protein and unsaturated fatty acids."
+  },
+  {
+    "id": "VERA:food:soybeans_mature_cooked",
+    "canonicalName": "Soybeans, mature cooked, boiled, without salt",
+    "commonName": "Mature Soybeans (Cooked, Boiled)",
+    "aliases": [
+      "cooked soybeans",
+      "boiled soybeans",
+      "mature soybeans boiled"
+    ],
+    "foodCategory": "Legumes and Legume Products",
+    "preparation": "cooked, boiled without salt",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 172,
+      "unit": "g",
+      "description": "1 cup cooked boiled soybeans (172 g)"
+    },
+    "composition": {
+      "energy": {
+        "value": 172,
+        "unit": "kcal",
+        "kJ": 720
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 18.2,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 8.4,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 8.96,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 6,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 1.3,
+          "unit": "g"
+        },
+        "totalSugars": {
+          "value": 3,
+          "unit": "g"
+        },
+        "water": {
+          "value": 62.5,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 102,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 5.14,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 86,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 1.15,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 515,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 1,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        },
+        "folate": {
+          "value": 54,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "174271",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "174271",
+      "evidenceTier": "reproducible_calculation",
+      "derivationMethod": "hydration_yield_model"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Calculated from raw mature soybean analytical assay via hydration yield model; cooked food not directly assayed"
+    },
+    "notes": "Boiled whole mature soybeans; excellent source of complete plant protein and dietary isoflavones."
+  },
+  {
+    "id": "VERA:food:soy_flour_defatted",
+    "canonicalName": "Soy flour, defatted, raw",
+    "commonName": "Soy Flour (Defatted)",
+    "aliases": [
+      "defatted soy flour",
+      "soy flour",
+      "soya atta"
+    ],
+    "foodCategory": "Legumes and Legume Products",
+    "preparation": "defatted roasted soy flour",
+    "rawVsCooked": "raw",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 30,
+      "unit": "g",
+      "description": "30 g soy flour (typically blended into wheat atta for high-protein rotis)"
+    },
+    "composition": {
+      "energy": {
+        "value": 327,
+        "unit": "kcal",
+        "kJ": 1368
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 51.46,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 33.92,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 1.22,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 17.5,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 0.19,
+          "unit": "g"
+        },
+        "totalSugars": {
+          "value": 8.45,
+          "unit": "g"
+        },
+        "water": {
+          "value": 7.42,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 241,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 9.24,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 290,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 4.88,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 2384,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 15,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        },
+        "folate": {
+          "value": 305,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "174275",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "174275",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory assay"
+    },
+    "notes": "Finely milled defatted soybean flour; provides over 51g protein per 100g."
+  },
+  {
+    "id": "VERA:food:egg_whole_raw",
+    "canonicalName": "Egg, whole, raw, fresh",
+    "commonName": "Whole Egg (Raw)",
+    "aliases": [
+      "raw egg",
+      "whole raw egg",
+      "fresh egg",
+      "anda kacha"
+    ],
+    "foodCategory": "Dairy and Egg Products",
+    "preparation": "raw fresh whole egg",
+    "rawVsCooked": "raw",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 50,
+      "unit": "g",
+      "description": "1 large raw egg without shell (50 g)"
+    },
+    "composition": {
+      "energy": {
+        "value": 143,
+        "unit": "kcal",
+        "kJ": 598
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 12.56,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 0.72,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 9.51,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 3.13,
+          "unit": "g"
+        },
+        "totalSugars": {
+          "value": 0.37,
+          "unit": "g"
+        },
+        "water": {
+          "value": 76.15,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 56,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 1.75,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 12,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 1.29,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 138,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 142,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0.89,
+          "unit": "mcg"
+        },
+        "folate": {
+          "value": 47,
+          "unit": "mcg"
+        },
+        "vitaminD": {
+          "value": 2,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "171287",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "171287",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory assay"
+    },
+    "notes": "Raw whole chicken egg without shell; gold standard reference protein score (DIAAS/PDCAAS 1.0) with choline and lutein."
+  },
+  {
+    "id": "VERA:food:almonds_raw",
+    "canonicalName": "Nuts, almonds, whole, raw, unroasted",
+    "commonName": "Almonds (Raw, Whole)",
+    "aliases": [
+      "almonds",
+      "raw almonds",
+      "badam",
+      "whole almonds"
+    ],
+    "foodCategory": "Nut and Seed Products",
+    "preparation": "raw unroasted whole nuts with brown skin",
+    "rawVsCooked": "raw",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 28,
+      "unit": "g",
+      "description": "1 oz (approx. 23 almonds, 28 g)"
+    },
+    "composition": {
+      "energy": {
+        "value": 579,
+        "unit": "kcal",
+        "kJ": 2423
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 21.15,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 21.55,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 49.93,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 12.5,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 3.8,
+          "unit": "g"
+        },
+        "totalSugars": {
+          "value": 4.35,
+          "unit": "g"
+        },
+        "water": {
+          "value": 4.41,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 269,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 3.71,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 270,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 3.12,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 733,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 1,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        },
+        "folate": {
+          "value": 44,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "170567",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "170567",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory assay"
+    },
+    "notes": "Prunus dulcis kernels with intact skins; rich in monounsaturated oleic acid, alpha-tocopherol (vitamin E), and magnesium."
+  },
+  {
+    "id": "VERA:food:peanut_butter_natural",
+    "canonicalName": "Peanut butter, smooth style, without salt or added sugar",
+    "commonName": "Natural Peanut Butter (100% Peanuts)",
+    "aliases": [
+      "peanut butter",
+      "natural peanut butter",
+      "creamy peanut butter 100%"
+    ],
+    "foodCategory": "Nut and Seed Products",
+    "preparation": "roasted peanuts ground to smooth paste, no hydrogenated oil or added sugar",
+    "rawVsCooked": "not_applicable",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 32,
+      "unit": "g",
+      "description": "2 tbsp (32 g)"
+    },
+    "composition": {
+      "energy": {
+        "value": 588,
+        "unit": "kcal",
+        "kJ": 2460
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 25.09,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 20,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 50.39,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 6,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 10.3,
+          "unit": "g"
+        },
+        "totalSugars": {
+          "value": 9.2,
+          "unit": "g"
+        },
+        "water": {
+          "value": 1.8,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 43,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 1.9,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 154,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 2.9,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 649,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 17,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        },
+        "folate": {
+          "value": 86,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "174266",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "174266",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory assay"
+    },
+    "notes": "Pure ground roasted peanut paste; energy-dense staple providing 8g protein per 2 tbsp serving."
+  },
+  {
+    "id": "VERA:food:potato_boiled",
+    "canonicalName": "Potatoes, boiled, cooked in skin, flesh, without salt",
+    "commonName": "Potato (Boiled, Flesh)",
+    "aliases": [
+      "boiled potato",
+      "potato boiled",
+      "aloo boiled",
+      "boiled aloo"
+    ],
+    "foodCategory": "Vegetables and Vegetable Products",
+    "preparation": "cooked, boiled without peel in unsalted water",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 150,
+      "unit": "g",
+      "description": "1 medium boiled potato (150 g)"
+    },
+    "composition": {
+      "energy": {
+        "value": 87,
+        "unit": "kcal",
+        "kJ": 364
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 1.87,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 20.13,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.1,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 1.8,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 0.03,
+          "unit": "g"
+        },
+        "totalSugars": {
+          "value": 0.89,
+          "unit": "g"
+        },
+        "water": {
+          "value": 77,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 5,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.31,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 22,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.3,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 379,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 4,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        },
+        "folate": {
+          "value": 10,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "170028",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "170028",
+      "evidenceTier": "reproducible_calculation",
+      "derivationMethod": "hydration_yield_model"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Calculated from raw potato analytical assay via hydration yield model; cooked food not directly assayed"
+    },
+    "notes": "Boiled potato flesh; high satiety index tuber rich in potassium and easily digestible starches."
+  }
+]

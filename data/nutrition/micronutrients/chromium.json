@@ -1,0 +1,38 @@
+{
+  "id": "VERA:nutrient:chromium",
+  "canonicalName": "Chromium (Cr3+)",
+  "commonName": "Chromium",
+  "aliases": [
+    "trivalent chromium",
+    "Cr",
+    "Cr3+",
+    "chromodulin cofactor"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "trace_element",
+    "chemicalClass": "Transition metal trivalent cation",
+    "solubility": "not_applicable"
+  },
+  "status": "unpopulated",
+  "schemaVersion": "1.0.0",
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "National Academies Dietary Reference Intakes (DRI)",
+      "USDA FoodData Central"
+    ],
+    "sourceIdentifiers": [
+      "IOM-DRI-TRACE-2001"
+    ],
+    "evidenceQuality": "unverified",
+    "uncertaintyNotes": "Record flagged explicitly as unpopulated pending verified USDA SR Legacy and DRI analytical ingestion. No physiological, dietary, or clinical values fabricated."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "unpopulated_stub",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

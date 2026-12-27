@@ -1,0 +1,37 @@
+{
+  "id": "VERA:nutrient:molybdenum",
+  "canonicalName": "Molybdenum / Molybdate",
+  "commonName": "Molybdenum",
+  "aliases": [
+    "molybdate",
+    "Mo",
+    "molybdopterin"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "trace_element",
+    "chemicalClass": "Transition metal oxyanion cofactor",
+    "solubility": "not_applicable"
+  },
+  "status": "unpopulated",
+  "schemaVersion": "1.0.0",
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "National Academies Dietary Reference Intakes (DRI)",
+      "USDA FoodData Central"
+    ],
+    "sourceIdentifiers": [
+      "IOM-DRI-TRACE-2001"
+    ],
+    "evidenceQuality": "unverified",
+    "uncertaintyNotes": "Record flagged explicitly as unpopulated pending verified USDA SR Legacy and DRI analytical ingestion. No physiological, dietary, or clinical values fabricated."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "unpopulated_stub",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

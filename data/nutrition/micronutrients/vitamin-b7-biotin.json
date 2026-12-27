@@ -1,0 +1,122 @@
+{
+  "id": "VERA:nutrient:vitamin_b7_biotin",
+  "canonicalName": "Biotin / Vitamin B7",
+  "commonName": "Vitamin B7 (Biotin)",
+  "aliases": [
+    "biotin",
+    "vitamin H",
+    "coenzyme R",
+    "hexahydro-2-oxo-1H-thieno[3,4-d]imidazole-4-valeric acid"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "vitamin",
+    "chemicalClass": "Ureido ring fused with a tetrahydrothiophene ring and valeric acid side chain",
+    "solubility": "water_soluble"
+  },
+  "status": "provisional",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "D-Biotin",
+      "formula": "C10H16N2O3S",
+      "bioactivity": "Naturally occurring bioactive stereoisomer"
+    },
+    {
+      "name": "Biotinyl-5'-AMP",
+      "bioactivity": "Intermediate in holocarboxylase synthetase reaction"
+    },
+    {
+      "name": "Biotin-lysine (Biocytin)",
+      "formula": "C16H28N4O4S",
+      "bioactivity": "Proteolytic cleavage product requiring biotinidase"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Obligate covalently bound coenzyme for carboxylase enzymes in gluconeogenesis, fatty acid synthesis, and amino acid catabolism.",
+    "mechanismsOfAction": [
+      "Carboxylation of pyruvate to oxaloacetate via pyruvate carboxylase in gluconeogenesis",
+      "Carboxylation of acetyl-CoA to malonyl-CoA via acetyl-CoA carboxylase initiating de novo lipogenesis",
+      "Carboxylation of propionyl-CoA in odd-chain fatty acid and branched-chain amino acid oxidation",
+      "Histone biotinylation by holocarboxylase synthetase modulating chromatin accessibility and gene silencing"
+    ],
+    "targetTissues": [
+      "Liver",
+      "Kidneys",
+      "Central nervous system",
+      "Dermal hair follicles and nails"
+    ],
+    "enzymesAndCofactors": [
+      "Holocarboxylase synthetase",
+      "Biotinidase",
+      "Pyruvate carboxylase",
+      "Acetyl-CoA carboxylase",
+      "Propionyl-CoA carboxylase"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "adequateIntake": {
+      "value": 30,
+      "unit": "mcg/day",
+      "population": "Adult men and women (19+ years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "1 to 30 mcg per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Hard-Boiled Eggs (approx. 20 mcg/100g, concentrated in yolk)",
+      "Dry-Roasted Peanuts (17.5 mcg/100g)",
+      "Cooked Salmon (5 mcg/100g)",
+      "Cooked Sweet Potato (4 mcg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:egg_hard_boiled",
+      "VERA:food:peanuts_dry_roasted",
+      "VERA:food:wild_atlantic_salmon",
+      "VERA:food:sweet_potato_baked"
+    ],
+    "matrixEffects": "Protein-bound biotin in food matrices requires cleavage by pancreatic and intestinal biotinidase before absorption can occur."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Cleavage of biocytin by mucosal biotinidase releasing free biotin; absorbed in proximal jejunum via SMVT transporter.",
+    "absorptionTransporters": [
+      "Sodium-dependent multivitamin transporter (SMVT / SLC5A6)"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Magnesium and ATP",
+        "mechanism": "Holocarboxylase synthetase requires ATP and Mg2+ to adenylate biotin and link it to carboxylase lysine residues.",
+        "effect": "Essential for enzymatic activation of carboxylases."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Raw Egg White Avidin",
+        "mechanism": "Avidin forms an extraordinarily high-affinity non-covalent tetrameric complex with biotin (Kd approx. 10^-15 M) that resists gastrointestinal proteases.",
+        "effect": "Completely blocks biotin intestinal absorption unless avidin is thermally denatured by cooking."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Biotin (National Academies)"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-01129",
+      "IOM-DRI-BCOMPLEX-1998"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Colonic microbial synthesis contributes an unquantified endogenous fraction to total systemic pool."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

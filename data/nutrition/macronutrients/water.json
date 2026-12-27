@@ -1,0 +1,126 @@
+{
+  "id": "VERA:nutrient:water",
+  "canonicalName": "Dihydrogen Monoxide / Water",
+  "commonName": "Water",
+  "aliases": [
+    "H2O",
+    "moisture",
+    "hydration fluid",
+    "total water"
+  ],
+  "classification": {
+    "category": "macronutrient",
+    "subCategory": "water",
+    "chemicalClass": "Inorganic polar solvent molecule",
+    "solubility": "not_applicable"
+  },
+  "status": "verified",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Liquid dihydrogen monoxide",
+      "formula": "H2O",
+      "bioactivity": "Universal aqueous solvent for human biochemical reactions"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Universal physiological solvent, thermoregulatory medium, vascular volume determinant, and transport vehicle for nutrients and metabolic waste.",
+    "mechanismsOfAction": [
+      "Aqueous solvent sustaining cellular cytoplasm, organelle structure, and biochemical enzyme kinetics",
+      "Thermoregulation via eccrine perspiration and evaporative heat dissipation",
+      "Circulatory intravascular volume support and arterial blood pressure maintenance",
+      "Substrate for metabolic hydrolytic cleavage reactions and respiratory lubrication"
+    ],
+    "targetTissues": [
+      "Intravascular plasma",
+      "Interstitial space",
+      "Intracellular cytosol",
+      "Renal tubules",
+      "Eccrine sweat glands"
+    ],
+    "enzymesAndCofactors": [
+      "Aquaporin water channels (AQP1, AQP2, AQP3, AQP4)",
+      "Arginine vasopressin (ADH)",
+      "Renin-angiotensin-aldosterone axis"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "adequateIntake": {
+      "value": 3.7,
+      "unit": "L/day total fluid (men) / 2.7 L/day (women)",
+      "population": "Adult men and women (19+ years, inclusive of beverage and food moisture)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "0.2 to 95.8 g per 100 g whole food matrix (USDA SR Legacy)",
+    "therapeuticOrExperimentalAmounts": {
+      "range": "1.5 to 6.0 L/day",
+      "experimentalContext": "Investigated in athletic hypohydration, nephrolithiasis prevention protocols, and heat-stress trials.",
+      "safetyFirewallNotice": "Values reflect clinical physiology; strictly NOT individualized therapeutic prescriptions."
+    }
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Drinking Water (100.0 g/100g)",
+      "Raw Cucumber (95.23 g/100g)",
+      "Raw Carrots (88.29 g/100g)",
+      "Raw Banana (74.91 g/100g)",
+      "Cooked Red Kidney Beans (66.94 g/100g)",
+      "Roasted Turkey Breast (67.06 g/100g)",
+      "Roasted Chicken Breast (65.26 g/100g)",
+      "Wild Atlantic Salmon (63.85 g/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:chicken_breast_roasted",
+      "VERA:food:turkey_breast_roasted",
+      "VERA:food:wild_atlantic_salmon",
+      "VERA:food:banana_raw",
+      "VERA:food:carrots_raw",
+      "VERA:food:red_kidney_beans_boiled"
+    ],
+    "matrixEffects": "Cellular water bound in whole plant matrices (pectin gel networks) exhibits modulated intestinal absorption transit compared to free liquid water."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Passive transcellular flux facilitated by aquaporins and paracellular solvent drag across the small intestinal and colonic epithelium driven by active sodium and solute transport.",
+    "absorptionTransporters": [
+      "Aquaporin-1 (AQP1)",
+      "Aquaporin-3 (AQP3)",
+      "SGLT1-mediated water cotransport"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Sodium and Glucose (Oral Rehydration Solution principle)",
+        "mechanism": "Active Na+-glucose cotransport via apical enterocyte SGLT1 establishes an osmotic gradient that drives rapid solvent water drag.",
+        "effect": "Accelerates mucosal rehydration and intravascular fluid expansion."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Hyperosmolar Solutes in Chyme",
+        "mechanism": "Excess unabsorbed luminal osmoles draw water from the interstitial space into the intestinal lumen.",
+        "effect": "Delays net systemic fluid absorption and can provoke osmotic diarrhea."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes (DRI) for Water, Potassium, Sodium, Chloride, and Sulfate (National Academies)",
+      "EFSA Scientific Opinion on Dietary Reference Values for Water"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-05064",
+      "IOM-DRI-WATER-2005"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Individual water requirements vary dynamically with ambient temperature, physical activity, and metabolic rate."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

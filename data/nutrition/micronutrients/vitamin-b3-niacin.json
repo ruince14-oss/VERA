@@ -1,0 +1,138 @@
+{
+  "id": "VERA:nutrient:vitamin_b3_niacin",
+  "canonicalName": "Niacin / Nicotinic Acid and Nicotinamide",
+  "commonName": "Vitamin B3 (Niacin)",
+  "aliases": [
+    "nicotinic acid",
+    "nicotinamide",
+    "niacinamide",
+    "vitamin PP",
+    "NAD precursor"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "vitamin",
+    "chemicalClass": "Pyridine derivative (pyridine-3-carboxylic acid)",
+    "solubility": "water_soluble"
+  },
+  "status": "provisional",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Nicotinic acid",
+      "formula": "C6H5NO2",
+      "bioactivity": "Precursor converted via Preiss-Handler pathway"
+    },
+    {
+      "name": "Nicotinamide",
+      "formula": "C6H6N2O",
+      "bioactivity": "Amide form active in salvage pathways"
+    },
+    {
+      "name": "Nicotinamide adenine dinucleotide (NAD+/NADH)",
+      "formula": "C21H27N7O14P2",
+      "bioactivity": "Central cellular hydride transfer cofactor"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Precursor for coenzymes NAD and NADP participating in catabolic ATP generation, reductive biosynthesis, DNA repair, and sirtuin signaling.",
+    "mechanismsOfAction": [
+      "Hydride ion transfer in glycolysis, beta-oxidation, and the Krebs cycle (NAD+/NADH)",
+      "Substrate for poly(ADP-ribose) polymerases (PARP) facilitating chromosomal DNA base excision repair",
+      "Substrate for NAD+-dependent deacetylases (sirtuins, SIRT1–7) regulating mitochondrial biogenesis and longevity pathways",
+      "Reducing equivalent donor (NADPH) for fatty acid synthesis and steroidogenesis"
+    ],
+    "targetTissues": [
+      "Liver",
+      "Skeletal muscle",
+      "Central nervous system",
+      "Dermal epithelium",
+      "Vascular endothelium"
+    ],
+    "enzymesAndCofactors": [
+      "Nicotinamide phosphoribosyltransferase (NAMPT)",
+      "NMN adenylyltransferase (NMNAT)",
+      "PARP-1",
+      "SIRT1"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "recommendedDietaryAllowance": {
+      "value": 16,
+      "unit": "mg NE/day (men) / 14 mg NE/day (women)",
+      "population": "Adult men and women (19+ years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "tolerableUpperIntakeLevel": {
+      "value": 35,
+      "unit": "mg/day (free nicotinic acid)",
+      "population": "Adults (19+ years, based on flushing response)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "0.5 to 14.8 mg NE per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Skinless Roasted Chicken Breast (13.71 mg/100g)",
+      "Dry-Roasted Peanuts (13.53 mg/100g)",
+      "Canned Light Tuna (13.28 mg/100g)",
+      "Roasted Turkey Breast (10.08 mg/100g)",
+      "Wild Atlantic Salmon (8.54 mg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:chicken_breast_roasted",
+      "VERA:food:peanuts_dry_roasted",
+      "VERA:food:canned_tuna_water",
+      "VERA:food:turkey_breast_roasted",
+      "VERA:food:wild_atlantic_salmon"
+    ],
+    "matrixEffects": "Niacin bound to hemicellulose in mature maize (niacytin) has low bioaccessibility unless treated with alkaline lime (nixtamalization)."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Rapid facilitated diffusion at low concentrations and passive diffusion across the stomach and small intestine into portal circulation.",
+    "absorptionTransporters": [
+      "Sodium-coupled monocarboxylate transporter (SMCT1 / SLC5A8)"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Dietary Tryptophan",
+        "mechanism": "De novo hepatic synthesis converts approximately 60 mg dietary tryptophan into 1 mg niacin equivalent (NE).",
+        "effect": "Supplements dietary niacin pool."
+      },
+      {
+        "nutrientOrCompound": "Vitamin B6 and Iron",
+        "mechanism": "Kynureninase and indoleamine 2,3-dioxygenase in tryptophan pathway require PLP and heme iron.",
+        "effect": "Essential for endogenous niacin synthesis."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Excess Leucine",
+        "mechanism": "High dietary leucine interferes with quinolinate phosphoribosyltransferase (QPRT).",
+        "effect": "Dampens tryptophan conversion to NAD."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Niacin (National Academies)"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-05064",
+      "USDA-SR-LEGACY-15077",
+      "IOM-DRI-BCOMPLEX-1998"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Bioavailability calculations must distinguish preformed nicotinamide from cereal niacytin."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

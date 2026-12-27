@@ -1,0 +1,143 @@
+{
+  "id": "VERA:nutrient:vitamin_b9_folate",
+  "canonicalName": "Folate / Tetrahydrofolate and Methylfolate",
+  "commonName": "Vitamin B9 (Folate)",
+  "aliases": [
+    "folate",
+    "folacin",
+    "pteroylglutamic acid",
+    "5-MTHF",
+    "THF"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "vitamin",
+    "chemicalClass": "Pteridine ring conjugated to p-aminobenzoic acid and L-glutamate residues",
+    "solubility": "water_soluble"
+  },
+  "status": "provisional",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Tetrahydrofolate (THF)",
+      "formula": "C19H23N7O6",
+      "bioactivity": "Core active one-carbon carrier unit"
+    },
+    {
+      "name": "5-Methyltetrahydrofolate (5-MTHF)",
+      "formula": "C20H25N7O6",
+      "bioactivity": "Predominant circulating plasma vitamer"
+    },
+    {
+      "name": "5,10-Methylenetetrahydrofolate",
+      "bioactivity": "Substrate for thymidylate synthase and MTHFR"
+    },
+    {
+      "name": "Folic acid (synthetic pteroylmonoglutamate)",
+      "formula": "C19H19N7O6",
+      "bioactivity": "Unreduced form requiring DHFR reduction"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Universal carrier of one-carbon units in de novo nucleotide synthesis (thymidylate, purines) and remethylation of homocysteine to methionine.",
+    "mechanismsOfAction": [
+      "Transfer of one-carbon moiety to dUMP via thymidylate synthase producing dTMP for DNA synthesis",
+      "Formyl transfer to GAR and AICAR intermediates in de novo purine ring assembly",
+      "5-MTHF methyl group donation to cobalamin (forming methylcobalamin) for methionine synthase homocysteine remethylation",
+      "Maintenance of S-adenosylmethionine (SAM) universal cellular methylation potential"
+    ],
+    "targetTissues": [
+      "Hematopoietic bone marrow",
+      "Neural tube during embryogenesis",
+      "Gastrointestinal epithelium",
+      "Liver"
+    ],
+    "enzymesAndCofactors": [
+      "Dihydrofolate reductase (DHFR)",
+      "MTHFR",
+      "Methionine synthase",
+      "Thymidylate synthase",
+      "Serine hydroxymethyltransferase"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "recommendedDietaryAllowance": {
+      "value": 400,
+      "unit": "mcg DFE/day (adults) / 600 mcg DFE/day (pregnancy)",
+      "population": "Adult men and women (19+ years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "tolerableUpperIntakeLevel": {
+      "value": 1000,
+      "unit": "mcg/day (synthetic folic acid)",
+      "population": "Adults (19+ years, to prevent masking vitamin B12 deficiency anemia)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "10 to 479 mcg DFE per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Cooked Lentils (181 mcg DFE/100g)",
+      "Cooked Spinach (146 mcg DFE/100g)",
+      "Cooked Red Kidney Beans (130 mcg DFE/100g)",
+      "Cooked Quinoa (42 mcg DFE/100g)",
+      "Dry-Roasted Peanuts (145 mcg DFE/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:lentils_boiled",
+      "VERA:food:red_kidney_beans_boiled",
+      "VERA:food:quinoa_cooked",
+      "VERA:food:peanuts_dry_roasted"
+    ],
+    "matrixEffects": "Natural dietary folates are polyglutamylated; they must be cleaved to monoglutamates by brush-border gamma-glutamyl hydrolase (folate conjugase) before transport."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Brush-border deconjugation by gamma-glutamyl hydrolase (GGH); apical uptake of monoglutamyl folates via PCFT in acidic proximal duodenum; basolateral exit into portal circulation.",
+    "absorptionTransporters": [
+      "Proton-coupled folate transporter (PCFT / SLC46A1)",
+      "Reduced folate carrier (RFC / SLC19A1)"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Vitamin B12 (Cobalamin)",
+        "mechanism": "Methionine synthase strictly requires both 5-MTHF and cobalamin. Without B12, folate becomes trapped as 5-MTHF ('methyl folate trap').",
+        "effect": "Essential for homocysteine clearance and nucleic acid synthesis."
+      },
+      {
+        "nutrientOrCompound": "Vitamin B6 and Riboflavin (FAD)",
+        "mechanism": "MTHFR requires FAD; SHMT and CBS require PLP.",
+        "effect": "Coordinates the entire one-carbon transsulfuration network."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Antifolate Pharmaceuticals (Methotrexate) and Zinc Deficiency",
+        "mechanism": "Competitive inhibition of DHFR or decreased GGH conjugase activity.",
+        "effect": "Inhibits folate activation and intestinal deconjugation."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Folate (National Academies)",
+      "CDC Neural Tube Defect Prevention Guidelines"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-16070",
+      "USDA-SR-LEGACY-11457",
+      "IOM-DRI-BCOMPLEX-1998"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Dietary Folate Equivalents (DFE) calculate 1 mcg food folate = 0.6 mcg synthetic folic acid consumed with meals."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

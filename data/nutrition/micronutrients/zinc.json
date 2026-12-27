@@ -1,0 +1,135 @@
+{
+  "id": "VERA:nutrient:zinc",
+  "canonicalName": "Zinc (Zn2+)",
+  "commonName": "Zinc",
+  "aliases": [
+    "zinc cation",
+    "Zn",
+    "Zn2+"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "trace_element",
+    "chemicalClass": "Transition metal divalent cation",
+    "solubility": "not_applicable"
+  },
+  "status": "verified",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Ionic Zinc (Zn2+)",
+      "formula": "Zn2+",
+      "bioactivity": "Catalytic and structural coordinating ion"
+    },
+    {
+      "name": "Zinc-finger motif coordination complex",
+      "bioactivity": "Structural stabilization of DNA-binding transcription factor domains"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Essential structural and catalytic trace element stabilizing zinc-finger transcription factors, matrix metalloproteinases, and immune signaling.",
+    "mechanismsOfAction": [
+      "Catalytic cofactor for over 300 enzymes including carbonic anhydrase, alkaline phosphatase, and copper-zinc superoxide dismutase (Cu/Zn SOD)",
+      "Coordination of tetrahedral zinc-finger domains in nuclear transcription factors directing RNA transcription",
+      "Support of thymulin hormone activity and T-lymphocyte proliferation and differentiation",
+      "Regulation of epidermal keratinocyte proliferation and matrix metalloproteinase-dependent wound healing"
+    ],
+    "targetTissues": [
+      "Skeletal muscle (60%)",
+      "Bone matrix (30%)",
+      "Epidermal skin and hair follicles",
+      "Thymus and lymphoid tissues",
+      "Prostate gland"
+    ],
+    "enzymesAndCofactors": [
+      "Carbonic anhydrase",
+      "Cu/Zn SOD (SOD1)",
+      "Alkaline phosphatase",
+      "RNA polymerase",
+      "Matrix metalloproteinases (MMP)"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "recommendedDietaryAllowance": {
+      "value": 11,
+      "unit": "mg/day (men) / 8 mg/day (women)",
+      "population": "Adult men and women (19+ years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "tolerableUpperIntakeLevel": {
+      "value": 40,
+      "unit": "mg/day",
+      "population": "Adults (19+ years, based on copper deficiency and suppressed HDL cholesterol at high supplemental intakes)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "0.2 to 3.3 mg per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Dry-Roasted Peanuts (3.32 mg/100g)",
+      "Firm Tofu (1.57 mg/100g)",
+      "Roasted Turkey Breast (1.72 mg/100g)",
+      "Cooked Lentils (1.27 mg/100g)",
+      "Cooked Red Kidney Beans (1.02 mg/100g)",
+      "Skinless Roasted Chicken Breast (1.00 mg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:peanuts_dry_roasted",
+      "VERA:food:tofu_firm",
+      "VERA:food:turkey_breast_roasted",
+      "VERA:food:lentils_boiled",
+      "VERA:food:red_kidney_beans_boiled",
+      "VERA:food:chicken_breast_roasted"
+    ],
+    "matrixEffects": "Phytic acid forms insoluble zinc phytate chelates in the neutral small intestine, reducing bioavailability from unrefined legumes and grains."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Active carrier-mediated uptake across apical enterocyte brush border via ZIP4 transporter; intracellular buffering by metallothionein; basolateral export via ZnT1 into portal circulation bound to albumin.",
+    "absorptionTransporters": [
+      "ZIP4 (SLC39A4)",
+      "ZnT1 (SLC30A1)",
+      "Metallothionein (MT1/MT2)"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Dietary Protein (Histidine, Cysteine)",
+        "mechanism": "Amino acids coordinate zinc into soluble chelates in the intestinal lumen.",
+        "effect": "Improves zinc bioaccessibility and enterocyte uptake."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Copper",
+        "mechanism": "High-dose supplemental zinc induces mucosal enterocyte metallothionein expression, which binds copper with higher affinity than zinc and traps copper in enterocytes that are shed in feces.",
+        "effect": "Induces secondary systemic copper deficiency."
+      },
+      {
+        "nutrientOrCompound": "Dietary Phytates",
+        "mechanism": "Tetrahedral chelation of zinc cations at neutral intestinal pH.",
+        "effect": "Renders zinc insoluble and unabsorbable."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Zinc (National Academies)"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-05064",
+      "USDA-SR-LEGACY-16087",
+      "IOM-DRI-VITAMINA-2001"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "No dedicated functional storage pool exists; homeostatic balance relies on continuous dietary intake and controlled pancreaticobiliary excretion."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://vera.science/schemas/nutrition/food.schema.json",
+  "title": "VERA Canonical Food Record Schema",
+  "description": "Scientific data contract for canonical food composition records with standardized 100 g edible portion reference basis, mandatory preparation state distinction, and deterministic serving scaling.",
+  "type": "object",
+  "required": [
+    "id",
+    "canonicalName",
+    "commonName",
+    "aliases",
+    "foodCategory",
+    "preparation",
+    "rawVsCooked",
+    "referenceBasis",
+    "servingInfo",
+    "composition",
+    "source",
+    "provenance"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^VERA:food:[a-z0-9_]+$",
+      "description": "Unique canonical identifier adhering to VERA:food:<snake_case> standard."
+    },
+    "canonicalName": {
+      "type": "string",
+      "minLength": 3,
+      "description": "Full formal scientific/authoritative food description (e.g. from USDA)."
+    },
+    "commonName": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Widely recognized culinary or common dietary name."
+    },
+    "aliases": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1,
+      "description": "Common synonyms, vernacular names, and search keywords."
+    },
+    "foodCategory": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Broad food group classification (e.g. Dairy, Grains, Legumes, Soy, Nuts)."
+    },
+    "preparation": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Specific physical preparation description (e.g. 'raw, dry mature seeds', 'cooked, boiled without salt')."
+    },
+    "rawVsCooked": {
+      "type": "string",
+      "enum": ["raw", "dry", "cooked", "not_applicable"],
+      "description": "Mandatory preparation state discriminator preventing conflation of dry vs cooked composition."
+    },
+    "referenceBasis": {
+      "type": "string",
+      "const": "per 100 g",
+      "description": "Standard analytical reference basis. Must strictly be 'per 100 g'."
+    },
+    "servingInfo": {
+      "type": "object",
+      "required": ["amount", "unit", "description"],
+      "properties": {
+        "amount": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Standard household serving mass in grams."
+        },
+        "unit": {
+          "type": "string",
+          "const": "g",
+          "description": "Serving unit, standard is grams."
+        },
+        "description": {
+          "type": "string",
+          "description": "Description of the physical household measure (e.g. '1 medium chapati', '1 cup cooked')."
+        }
+      }
+    },
+    "composition": {
+      "type": "object",
+      "required": ["energy", "macronutrients"],
+      "properties": {
+        "energy": {
+          "type": "object",
+          "required": ["value", "unit"],
+          "properties": {
+            "value": { "type": "number", "minimum": 0 },
+            "unit": { "type": "string", "const": "kcal" },
+            "kJ": { "type": "number", "minimum": 0 }
+          }
+        },
+        "macronutrients": {
+          "type": "object",
+          "required": ["protein", "carbohydrate", "totalFat"],
+          "properties": {
+            "protein": {
+              "type": "object",
+              "required": ["value", "unit"],
+              "properties": {
+                "value": { "type": "number", "minimum": 0, "maximum": 100 },
+                "unit": { "type": "string", "const": "g" }
+              }
+            },
+            "carbohydrate": {
+              "type": "object",
+              "required": ["value", "unit"],
+              "properties": {
+                "value": { "type": "number", "minimum": 0, "maximum": 100 },
+                "unit": { "type": "string", "const": "g" }
+              }
+            },
+            "totalFat": {
+              "type": "object",
+              "required": ["value", "unit"],
+              "properties": {
+                "value": { "type": "number", "minimum": 0, "maximum": 100 },
+                "unit": { "type": "string", "const": "g" }
+              }
+            },
+            "dietaryFiber": {
+              "type": ["object", "null"],
+              "properties": {
+                "value": { "type": "number", "minimum": 0, "maximum": 100 },
+                "unit": { "type": "string", "const": "g" }
+              }
+            },
+            "saturatedFat": {
+              "type": ["object", "null"],
+              "properties": {
+                "value": { "type": "number", "minimum": 0, "maximum": 100 },
+                "unit": { "type": "string", "const": "g" }
+              }
+            },
+            "totalSugars": {
+              "type": ["object", "null"],
+              "properties": {
+                "value": { "type": "number", "minimum": 0, "maximum": 100 },
+                "unit": { "type": "string", "const": "g" }
+              }
+            },
+            "water": {
+              "type": ["object", "null"],
+              "properties": {
+                "value": { "type": "number", "minimum": 0, "maximum": 100 },
+                "unit": { "type": "string", "const": "g" }
+              }
+            }
+          }
+        },
+        "micronutrients": {
+          "type": "object",
+          "additionalProperties": {
+            "type": ["object", "null"],
+            "properties": {
+              "value": { "type": "number", "minimum": 0 },
+              "unit": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "source": { "type": "string" },
+    "sourceIdentifier": { "type": "string" },
+    "provenance": {
+      "type": "object",
+      "required": ["sourceDatabase", "sourceId", "evidenceTier", "derivationMethod"],
+      "properties": {
+        "sourceDatabase": { "type": "string" },
+        "sourceType": { "type": "string" },
+        "sourceId": { "type": "string" },
+        "ndbNumber": { "type": "string" },
+        "releaseVersion": { "type": "string" },
+        "attribution": { "type": "string" },
+        "acquisitionDate": { "type": "string" },
+        "evidenceTier": {
+          "type": "string",
+          "enum": [
+            "laboratory_verified",
+            "literature_transcribed",
+            "reproducible_calculation",
+            "recipe_estimate",
+            "provisional_estimate",
+            "needs_review"
+          ],
+          "description": "Scientific evidence tier for food composition data."
+        },
+        "derivationMethod": {
+          "type": "string",
+          "enum": [
+            "direct_analytical_assay",
+            "transcription",
+            "hydration_yield_model",
+            "thermal_yield_model",
+            "composite_recipe",
+            "unreconciled_recipe_estimate"
+          ],
+          "description": "Mathematical or empirical method by which nutrient values were established."
+        }
+      }
+    },
+    "confidence": {
+      "type": "object",
+      "properties": {
+        "rating": { "type": "string" },
+        "basis": { "type": "string" }
+      }
+    },
+    "notes": { "type": "string" }
+  }
+}

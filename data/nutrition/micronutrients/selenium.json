@@ -1,0 +1,139 @@
+{
+  "id": "VERA:nutrient:selenium",
+  "canonicalName": "Selenium / Selenocysteine",
+  "commonName": "Selenium",
+  "aliases": [
+    "selenium",
+    "Se",
+    "selenocysteine",
+    "selenomethionine"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "trace_element",
+    "chemicalClass": "Chalcogen non-metal trace element",
+    "solubility": "not_applicable"
+  },
+  "status": "provisional",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Selenomethionine",
+      "formula": "C5H11NO2Se",
+      "bioactivity": "Predominant plant dietary form incorporated into protein pools"
+    },
+    {
+      "name": "Selenocysteine",
+      "formula": "C3H7NO2Se",
+      "bioactivity": "21st amino acid inserted cotranslationally via SECIS elements into selenoproteins"
+    },
+    {
+      "name": "Selenite / Selenate",
+      "bioactivity": "Inorganic oxidized salts found in soils and supplements"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Essential catalytic constituent of selenoproteins (glutathione peroxidases, thioredoxin reductases, iodothyronine deiodinases) mediating cellular antioxidant defense, thyroid hormone activation, and redox signaling.",
+    "mechanismsOfAction": [
+      "Reduction of hydroperoxides and hydrogen peroxide to water via glutathione peroxidases (GPx1–GPx4) preventing lipid peroxidation and ferroptosis",
+      "Maintenance of cellular dithiol reduction state via thioredoxin reductases (TrxR1–3)",
+      "Enzymatic reductive deiodination of thyroxine (T4) to active triiodothyronine (T3) via iodothyronine deiodinases (DIO1, DIO2)",
+      "Support of structural sperm capsule selenoprotein (GPx4) in male gamete maturation"
+    ],
+    "targetTissues": [
+      "Thyroid gland (highest Se concentration per gram)",
+      "Kidneys",
+      "Liver",
+      "Skeletal muscle (major storage pool)",
+      "Testes"
+    ],
+    "enzymesAndCofactors": [
+      "Glutathione peroxidase (GPx1–4)",
+      "Thioredoxin reductase (TrxR)",
+      "Iodothyronine deiodinase (DIO1–3)",
+      "Selenoprotein P (SELENOP)"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "recommendedDietaryAllowance": {
+      "value": 55,
+      "unit": "mcg/day (adults 19+ years)",
+      "population": "Adult men and women (19+ years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "tolerableUpperIntakeLevel": {
+      "value": 400,
+      "unit": "mcg/day",
+      "population": "Adults (19+ years, based on selenosis, garlic breath, and brittle nail/hair changes)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "1 to 80 mcg per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Canned Light Tuna (80.4 mcg/100g)",
+      "Wild Atlantic Salmon (36.5 mcg/100g)",
+      "Hard-Boiled Eggs (30.8 mcg/100g)",
+      "Roasted Turkey Breast (29.8 mcg/100g)",
+      "Skinless Roasted Chicken Breast (27.6 mcg/100g)",
+      "Cooked Lentils (2.8 mcg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:canned_tuna_water",
+      "VERA:food:wild_atlantic_salmon",
+      "VERA:food:egg_hard_boiled",
+      "VERA:food:turkey_breast_roasted",
+      "VERA:food:chicken_breast_roasted",
+      "VERA:food:lentils_boiled"
+    ],
+    "matrixEffects": "Brazil nuts from hyperaccumulating selenium-rich soils can exceed 1000 mcg per 100g; plant content reflects regional soil selenate concentrations."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Over 80–90% absorbed in the duodenum and jejunum; selenomethionine is absorbed via active neutral amino acid transport mechanisms alongside methionine.",
+    "absorptionTransporters": [
+      "Neutral amino acid transporters (SLC7A5 / LAT1)",
+      "Anion transporters for selenite/selenate"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Vitamin E (Alpha-Tocopherol)",
+        "mechanism": "Complementary antioxidant defense: vitamin E traps lipid peroxyl radicals in membrane bilayers, while GPx4 reduces hydroperoxides in aqueous and interfacial phases.",
+        "effect": "Prevents lipid peroxidation and cellular ferroptosis."
+      },
+      {
+        "nutrientOrCompound": "Iodine",
+        "mechanism": "Selenodeiodinases convert T4 to active T3 in peripheral tissues.",
+        "effect": "Coordinates thyroid metabolic function."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Heavy Metals (Mercury, Cadmium)",
+        "mechanism": "Mercury binds selenium with extraordinary affinity forming insoluble mercuric selenide (HgSe) complexes.",
+        "effect": "Sequesters selenium from active selenoprotein synthesis."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Vitamin C, Vitamin E, Selenium, and Carotenoids (National Academies)"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-15077",
+      "USDA-SR-LEGACY-05064",
+      "IOM-DRI-ANTIOXIDANTS-2000"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Circulating Selenoprotein P (SELENOP) level in plasma is the preferred biomarker of functional selenoprotein saturation."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

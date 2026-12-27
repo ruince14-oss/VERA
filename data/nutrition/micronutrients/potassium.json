@@ -1,0 +1,119 @@
+{
+  "id": "VERA:nutrient:potassium",
+  "canonicalName": "Potassium (K+)",
+  "commonName": "Potassium",
+  "aliases": [
+    "potassium cation",
+    "K",
+    "K+"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "electrolyte",
+    "chemicalClass": "Alkali metal monovalent cation",
+    "solubility": "water_soluble"
+  },
+  "status": "provisional",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Ionic Potassium (K+)",
+      "formula": "K+",
+      "bioactivity": "Predominant intracellular monovalent cation"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Primary intracellular electrolyte maintaining resting cell membrane potential, vascular tone, osmotic volume, and cardiac electrophysiology.",
+    "mechanismsOfAction": [
+      "Maintenance of resting membrane potential across neural and cardiac myocytes via Na+/K+-ATPase pumping 2 K+ inward for 3 Na+ outward",
+      "Cardiac repolarization mediated by delayed rectifier potassium currents (IKr, IKs) terminating ventricular action potentials",
+      "Endothelial hyperpolarization and vascular smooth muscle relaxation lowering systemic peripheral resistance",
+      "Blunting sodium-induced renal tubular calcium reabsorption loss and modulating vascular sympathetic tone"
+    ],
+    "targetTissues": [
+      "Skeletal muscle intracellular compartment",
+      "Myocardium",
+      "Central nervous system neurons",
+      "Renal distal convoluted tubules"
+    ],
+    "enzymesAndCofactors": [
+      "Na+/K+-ATPase",
+      "Inward rectifier K+ channels (Kir)",
+      "Voltage-gated K+ channels (Kv)",
+      "Aldosterone"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "adequateIntake": {
+      "value": 3400,
+      "unit": "mg/day (men) / 2600 mg/day (women)",
+      "population": "Adult men and women (19+ years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI 2019 updated)"
+    },
+    "measuredDietaryDensity": "100 to 500 mg per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Baked Russet Potato with Skin (417 mg/100g)",
+      "Cooked Red Kidney Beans (405 mg/100g)",
+      "Cooked Lentils (369 mg/100g)",
+      "Raw Banana (358 mg/100g)",
+      "Baked Sweet Potato (337 mg/100g)",
+      "Roasted Turkey Breast (293 mg/100g)",
+      "Skinless Roasted Chicken Breast (256 mg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:potato_russet_baked",
+      "VERA:food:red_kidney_beans_boiled",
+      "VERA:food:lentils_boiled",
+      "VERA:food:banana_raw",
+      "VERA:food:sweet_potato_baked",
+      "VERA:food:turkey_breast_roasted",
+      "VERA:food:chicken_breast_roasted"
+    ],
+    "matrixEffects": "Highly water soluble; prolonged boiling of vegetables in water leaches significant potassium into the discarded cooking liquor."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Passive nonsaturable paracellular diffusion throughout the jejunum and ileum; over 85–90% of ingested dietary potassium is absorbed.",
+    "absorptionTransporters": [
+      "H+/K+-ATPase (colonic)",
+      "Paracellular tight junction claudins"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Magnesium",
+        "mechanism": "Magnesium inhibits renal tubular ROMK channels preventing excessive potassium wasting.",
+        "effect": "Essential for maintaining intracellular potassium repletion."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Excess Sodium (High Na:K Dietary Ratio)",
+        "mechanism": "Elevated extracellular sodium increases systemic vascular tone and expands plasma volume.",
+        "effect": "Opposes potassium-mediated endothelial vasodilatation and blood pressure moderation."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Sodium and Potassium (National Academies 2019)"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-11367",
+      "USDA-SR-LEGACY-05064",
+      "NASEM-DRI-SODIUM-POTASSIUM-2019"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Renal excretion tightly matches dietary intake under the control of aldosterone; high intake requires normal renal clearance capacity."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

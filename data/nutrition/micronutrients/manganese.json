@@ -1,0 +1,38 @@
+{
+  "id": "VERA:nutrient:manganese",
+  "canonicalName": "Manganese (Mn2+ / Mn3+)",
+  "commonName": "Manganese",
+  "aliases": [
+    "manganese cation",
+    "Mn",
+    "Mn2+",
+    "Mn3+"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "trace_element",
+    "chemicalClass": "Transition metal multivalent cation",
+    "solubility": "not_applicable"
+  },
+  "status": "unpopulated",
+  "schemaVersion": "1.0.0",
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "National Academies Dietary Reference Intakes (DRI)",
+      "USDA FoodData Central"
+    ],
+    "sourceIdentifiers": [
+      "IOM-DRI-TRACE-2001"
+    ],
+    "evidenceQuality": "unverified",
+    "uncertaintyNotes": "Record flagged explicitly as unpopulated pending verified USDA SR Legacy and DRI analytical ingestion. No physiological, dietary, or clinical values fabricated."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "unpopulated_stub",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}

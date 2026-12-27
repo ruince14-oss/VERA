@@ -1,0 +1,988 @@
+[
+  {
+    "id": "VERA:food:chicken_breast_skinless_raw",
+    "canonicalName": "Chicken, broiler or fryer, breast, meat only, raw",
+    "commonName": "Chicken Breast (Raw, Skinless)",
+    "aliases": [
+      "raw chicken breast",
+      "boneless skinless chicken breast",
+      "chicken breast raw",
+      "murgh breast raw"
+    ],
+    "foodCategory": "Poultry Products",
+    "preparation": "raw, bone and skin removed",
+    "rawVsCooked": "raw",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 100,
+      "unit": "g",
+      "description": "100 g raw portion"
+    },
+    "composition": {
+      "energy": {
+        "value": 120,
+        "unit": "kcal",
+        "kJ": 502
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 22.5,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 0,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 2.62,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 0.56,
+          "unit": "g"
+        },
+        "water": {
+          "value": 74,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 11,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.72,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 28,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.8,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 334,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 65,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0.34,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "171077",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "171077",
+      "ndbNumber": "05062",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory analytical assay"
+    },
+    "notes": "Raw skinless broiler breast meat; zero carbohydrate and high bioavailability essential amino acid profile."
+  },
+  {
+    "id": "VERA:food:chicken_breast_skinless_boiled",
+    "canonicalName": "Chicken, broiler or fryer, breast, meat only, cooked, boiled/poached",
+    "commonName": "Chicken Breast (Boiled / Poached, Skinless)",
+    "aliases": [
+      "boiled chicken breast",
+      "poached chicken breast",
+      "cooked chicken breast boiled",
+      "steamed chicken breast"
+    ],
+    "foodCategory": "Poultry Products",
+    "preparation": "cooked, boiled/poached without added salt",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 100,
+      "unit": "g",
+      "description": "100 g cooked portion"
+    },
+    "composition": {
+      "energy": {
+        "value": 158,
+        "unit": "kcal",
+        "kJ": 661
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 31.02,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 0,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 3.24,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 0.77,
+          "unit": "g"
+        },
+        "water": {
+          "value": 65.26,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 13,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.9,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 32,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.97,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 390,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 70,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0.3,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "171079",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "171079",
+      "ndbNumber": "05064",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory analytical assay"
+    },
+    "notes": "Boiled skinless chicken breast; thermal moisture loss concentrates protein to 31.02g per 100g."
+  },
+  {
+    "id": "VERA:food:goat_meat_lean_cooked",
+    "canonicalName": "Goat meat, lean, cooked, braised/roasted",
+    "commonName": "Goat Meat / Mutton (Cooked, Lean)",
+    "aliases": [
+      "cooked goat meat",
+      "braised goat meat",
+      "cooked mutton lean",
+      "goat curry meat lean cooked"
+    ],
+    "foodCategory": "Meat and Meat Products",
+    "preparation": "cooked, braised/simmered without added fat",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 100,
+      "unit": "g",
+      "description": "100 g cooked lean meat portion"
+    },
+    "composition": {
+      "energy": {
+        "value": 143,
+        "unit": "kcal",
+        "kJ": 598
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 27.1,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 0,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 3.03,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 0.93,
+          "unit": "g"
+        },
+        "water": {
+          "value": 68.8,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 17,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 3.73,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 30,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 5.26,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 405,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 86,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 1.19,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "172429",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "172429",
+      "ndbNumber": "17169",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory analytical assay"
+    },
+    "notes": "Braised lean goat meat; cooking concentrates protein to 27.1g/100g and heme iron to 3.73mg/100g."
+  },
+  {
+    "id": "VERA:food:tuna_canned_in_oil_drained",
+    "canonicalName": "Fish, tuna, light, canned in oil, drained solids",
+    "commonName": "Canned Tuna (in Oil, Drained)",
+    "aliases": [
+      "canned tuna in oil",
+      "tuna in oil drained",
+      "chunk light tuna in oil",
+      "oil packed tuna"
+    ],
+    "foodCategory": "Finfish and Marine Products",
+    "preparation": "canned light tuna in vegetable oil, solids drained",
+    "rawVsCooked": "not_applicable",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 100,
+      "unit": "g",
+      "description": "100 g drained portion"
+    },
+    "composition": {
+      "energy": {
+        "value": 198,
+        "unit": "kcal",
+        "kJ": 828
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 29.13,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 0,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 8.21,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 1.48,
+          "unit": "g"
+        },
+        "water": {
+          "value": 59.88,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 13,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 1.39,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 31,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.85,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 204,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 396,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 2.2,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "173714",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "173714",
+      "ndbNumber": "15126",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory analytical assay"
+    },
+    "notes": "Light chunk tuna canned in vegetable oil and drained; higher caloric and lipid density than water-packed tuna."
+  },
+  {
+    "id": "VERA:food:yogurt_greek_whole_milk_plain",
+    "canonicalName": "Yogurt, Greek, plain, whole milk",
+    "commonName": "Greek Yogurt (Plain, Whole Milk)",
+    "aliases": [
+      "whole milk greek yogurt",
+      "full fat greek yogurt",
+      "plain whole milk greek yogurt",
+      "greek style curd whole milk"
+    ],
+    "foodCategory": "Dairy and Egg Products",
+    "preparation": "strained whole-milk cultured yogurt, plain",
+    "rawVsCooked": "not_applicable",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 170,
+      "unit": "g",
+      "description": "1 container (approx. 170 g / 6 oz)"
+    },
+    "composition": {
+      "energy": {
+        "value": 97,
+        "unit": "kcal",
+        "kJ": 406
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 9,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 3.98,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 5,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 2.39,
+          "unit": "g"
+        },
+        "totalSugars": {
+          "value": 3.98,
+          "unit": "g"
+        },
+        "water": {
+          "value": 81.3,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 100,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.05,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 11,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.52,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 141,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 35,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0.52,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "170891",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "170891",
+      "ndbNumber": "01258",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory analytical assay"
+    },
+    "notes": "Whole-milk strained Greek yogurt providing balanced creaminess and concentrated casein/whey protein."
+  },
+  {
+    "id": "VERA:food:egg_white_boiled",
+    "canonicalName": "Egg, white, cooked, hard-boiled",
+    "commonName": "Egg White (Hard-Boiled)",
+    "aliases": [
+      "egg white boiled",
+      "hard boiled egg white",
+      "boiled egg white",
+      "egg whites cooked"
+    ],
+    "foodCategory": "Dairy and Egg Products",
+    "preparation": "cooked, hard-boiled, yolk removed",
+    "rawVsCooked": "cooked",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 33,
+      "unit": "g",
+      "description": "1 large egg white (approx. 33 g)"
+    },
+    "composition": {
+      "energy": {
+        "value": 52,
+        "unit": "kcal",
+        "kJ": 218
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 10.9,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 0.73,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 0.17,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 0.03,
+          "unit": "g"
+        },
+        "water": {
+          "value": 87.57,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 7,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.08,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 11,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0.03,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 163,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 166,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0.09,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "172184",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "172184",
+      "ndbNumber": "01124",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory analytical assay"
+    },
+    "notes": "Hard-boiled egg albumin (white); isolated pure protein source virtually devoid of lipids and cholesterol."
+  },
+  {
+    "id": "VERA:food:chia_seeds_raw",
+    "canonicalName": "Seeds, chia seeds, dried",
+    "commonName": "Chia Seeds (Raw)",
+    "aliases": [
+      "chia seeds",
+      "raw chia seeds",
+      "salvia hispanica seeds",
+      "black chia seeds"
+    ],
+    "foodCategory": "Nut and Seed Products",
+    "preparation": "raw dried mature seeds",
+    "rawVsCooked": "raw",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 28,
+      "unit": "g",
+      "description": "1 oz (approx. 2 tbsp / 28 g)"
+    },
+    "composition": {
+      "energy": {
+        "value": 486,
+        "unit": "kcal",
+        "kJ": 2033
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 16.54,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 42.12,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 30.74,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 34.4,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 3.33,
+          "unit": "g"
+        },
+        "water": {
+          "value": 5.8,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 631,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 7.72,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 335,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 4.58,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 407,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 16,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "170554",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "170554",
+      "ndbNumber": "12006",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Raw chia seeds (Salvia hispanica); rich in mucilaginous soluble fiber (34.4g) and alpha-linolenic acid (ALA)."
+  },
+  {
+    "id": "VERA:food:flaxseeds_whole_raw",
+    "canonicalName": "Seeds, flaxseed, whole, raw",
+    "commonName": "Flaxseeds (Whole, Raw)",
+    "aliases": [
+      "flaxseeds",
+      "flax seed whole",
+      "linseed raw",
+      "alsi seeds whole",
+      "raw flax seeds"
+    ],
+    "foodCategory": "Nut and Seed Products",
+    "preparation": "raw whole seeds",
+    "rawVsCooked": "raw",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 20,
+      "unit": "g",
+      "description": "approx. 2 tbsp whole seeds (20 g)"
+    },
+    "composition": {
+      "energy": {
+        "value": 534,
+        "unit": "kcal",
+        "kJ": 2234
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 18.29,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 28.88,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 42.16,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 27.3,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 3.66,
+          "unit": "g"
+        },
+        "water": {
+          "value": 6.96,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 255,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 5.73,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 392,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 4.34,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 813,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 30,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "169414",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "169414",
+      "ndbNumber": "12220",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA analytical chemical laboratory assay"
+    },
+    "notes": "Whole brown flaxseed (Linum usitatissimum); dense in lignans, magnesium, and plant omega-3 fatty acids."
+  },
+  {
+    "id": "VERA:food:pumpkin_seeds_pepitas_raw",
+    "canonicalName": "Seeds, pumpkin and squash seed kernels, dried, raw",
+    "commonName": "Pumpkin Seeds / Pepitas (Raw)",
+    "aliases": [
+      "pumpkin seeds",
+      "pepitas",
+      "raw pumpkin seeds",
+      "kaddu ke beej raw",
+      "squash seed kernels"
+    ],
+    "foodCategory": "Nut and Seed Products",
+    "preparation": "raw dried hulled kernels (pepitas)",
+    "rawVsCooked": "raw",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 28,
+      "unit": "g",
+      "description": "1 oz (approx. 28 g)"
+    },
+    "composition": {
+      "energy": {
+        "value": 559,
+        "unit": "kcal",
+        "kJ": 2339
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 30.23,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 10.71,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 49.05,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 6,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 8.66,
+          "unit": "g"
+        },
+        "water": {
+          "value": 5.23,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 46,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 8.82,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 592,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 7.81,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 809,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 7,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "170556",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "170556",
+      "ndbNumber": "12014",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory analytical assay"
+    },
+    "notes": "Hulled raw pumpkin seeds (pepitas); exceptionally high plant-based protein (30.23g/100g), zinc (7.81mg), and magnesium (592mg)."
+  },
+  {
+    "id": "VERA:food:olive_oil_extra_virgin",
+    "canonicalName": "Oil, olive, salad or cooking, extra virgin",
+    "commonName": "Extra-Virgin Olive Oil",
+    "aliases": [
+      "olive oil",
+      "extra virgin olive oil",
+      "evoo",
+      "cold pressed olive oil"
+    ],
+    "foodCategory": "Fats and Oils",
+    "preparation": "cold-extracted virgin oil from olive fruit",
+    "rawVsCooked": "not_applicable",
+    "referenceBasis": "per 100 g",
+    "servingInfo": {
+      "amount": 14,
+      "unit": "g",
+      "description": "1 tablespoon (approx. 14 g / 15 ml)"
+    },
+    "composition": {
+      "energy": {
+        "value": 884,
+        "unit": "kcal",
+        "kJ": 3699
+      },
+      "macronutrients": {
+        "protein": {
+          "value": 0,
+          "unit": "g"
+        },
+        "carbohydrate": {
+          "value": 0,
+          "unit": "g"
+        },
+        "totalFat": {
+          "value": 100,
+          "unit": "g"
+        },
+        "dietaryFiber": {
+          "value": 0,
+          "unit": "g"
+        },
+        "saturatedFat": {
+          "value": 13.81,
+          "unit": "g"
+        },
+        "water": {
+          "value": 0,
+          "unit": "g"
+        }
+      },
+      "micronutrients": {
+        "calcium": {
+          "value": 1,
+          "unit": "mg"
+        },
+        "iron": {
+          "value": 0.56,
+          "unit": "mg"
+        },
+        "magnesium": {
+          "value": 0,
+          "unit": "mg"
+        },
+        "zinc": {
+          "value": 0,
+          "unit": "mg"
+        },
+        "potassium": {
+          "value": 1,
+          "unit": "mg"
+        },
+        "sodium": {
+          "value": 2,
+          "unit": "mg"
+        },
+        "vitaminB12": {
+          "value": 0,
+          "unit": "mcg"
+        }
+      }
+    },
+    "source": "USDA FoodData Central SR Legacy",
+    "sourceIdentifier": "171413",
+    "provenance": {
+      "sourceDatabase": "USDA FoodData Central",
+      "sourceType": "SR Legacy",
+      "sourceId": "171413",
+      "ndbNumber": "04053",
+      "evidenceTier": "laboratory_verified",
+      "derivationMethod": "direct_analytical_assay"
+    },
+    "confidence": {
+      "rating": "high",
+      "basis": "Official USDA laboratory analytical assay"
+    },
+    "notes": "100% lipid extract from Olea europaea; predominantly oleic acid (monounsaturated fatty acid ~73g/100g) and polyphenolic antioxidant fractions."
+  }
+]

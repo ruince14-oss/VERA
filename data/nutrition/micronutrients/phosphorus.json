@@ -1,0 +1,129 @@
+{
+  "id": "VERA:nutrient:phosphorus",
+  "canonicalName": "Phosphorus / Phosphate (PO4^3-)",
+  "commonName": "Phosphorus",
+  "aliases": [
+    "phosphate",
+    "inorganic phosphate",
+    "Pi",
+    "HPO4^2-",
+    "H2PO4^-"
+  ],
+  "classification": {
+    "category": "micronutrient",
+    "subCategory": "mineral",
+    "chemicalClass": "Multivalent oxyanion",
+    "solubility": "water_soluble"
+  },
+  "status": "provisional",
+  "schemaVersion": "1.0.0",
+  "chemicalForms": [
+    {
+      "name": "Inorganic phosphate (Pi)",
+      "formula": "HPO4^2- / H2PO4^-",
+      "bioactivity": "Physiologically active circulating anion"
+    },
+    {
+      "name": "Organic esters (Phospholipids, nucleotides, phosphoproteins)",
+      "bioactivity": "Structural and genetic cellular matrix components"
+    }
+  ],
+  "physiologicalFunctions": {
+    "primaryRole": "Essential structural component of bone mineral hydroxyapatite, cell membrane phospholipids, DNA/RNA phosphodiester backbones, and high-energy ATP bonds.",
+    "mechanismsOfAction": [
+      "Co-deposition with calcium into crystalline hydroxyapatite providing skeletal matrix rigidity",
+      "Phosphorylation and dephosphorylation cascades (kinases and phosphatases) regulating cellular signal transduction",
+      "Core chemical constituent of adenosine triphosphate (ATP) and creatine phosphate high-energy phosphoanhydride bonds",
+      "Intracellular and urinary phosphate buffering system maintaining physiological pH"
+    ],
+    "targetTissues": [
+      "Skeletal bones and teeth (85% of total body phosphorus)",
+      "Intracellular soft tissue compartment",
+      "Cell membranes",
+      "Renal proximal tubules"
+    ],
+    "enzymesAndCofactors": [
+      "NaPi-IIb (SLC34A2)",
+      "Fibroblast growth factor 23 (FGF23)",
+      "Parathyroid hormone (PTH)",
+      "Klotho"
+    ]
+  },
+  "quantitativeReferenceValues": {
+    "referenceBasis": "per 100 g dietary matrix / daily adult reference intake",
+    "recommendedDietaryAllowance": {
+      "value": 700,
+      "unit": "mg/day (adults 19+ years)",
+      "population": "Adult men and women (19+ years)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "tolerableUpperIntakeLevel": {
+      "value": 4000,
+      "unit": "mg/day",
+      "population": "Adults (19–70 years, based on hyperphosphatemia and vascular calcification risk)",
+      "authority": "National Academies Institute of Medicine (IOM/DRI)"
+    },
+    "measuredDietaryDensity": "50 to 500 mg per 100 g whole food matrix (USDA SR Legacy)"
+  },
+  "dietarySources": {
+    "verifiedFoodSources": [
+      "Dry-Roasted Peanuts (358 mg/100g)",
+      "Cooked Lentils (180 mg/100g)",
+      "Skinless Roasted Chicken Breast (228 mg/100g)",
+      "Wild Atlantic Salmon (252 mg/100g)",
+      "Hard-Boiled Eggs (172 mg/100g)",
+      "Nonfat Plain Greek Yogurt (135 mg/100g)"
+    ],
+    "canonicalFoodReferences": [
+      "VERA:food:peanuts_dry_roasted",
+      "VERA:food:lentils_boiled",
+      "VERA:food:chicken_breast_roasted",
+      "VERA:food:wild_atlantic_salmon",
+      "VERA:food:egg_hard_boiled",
+      "VERA:food:greek_yogurt_plain"
+    ],
+    "matrixEffects": "Organic phosphorus in plant seeds is bound in phytic acid (approx. 50% bioavailable); inorganic phosphate salts added as food preservatives are absorbed almost completely (>90%)."
+  },
+  "bioavailabilityAndInteractions": {
+    "absorptionPathway": "Active transcellular uptake across the duodenal brush border via calcitriol-regulated NaPi-IIb transporter; passive nonsaturable paracellular diffusion throughout the jejunum.",
+    "absorptionTransporters": [
+      "NaPi-IIb (SLC34A2)",
+      "Pit-1 (SLC20A1)"
+    ],
+    "synergies": [
+      {
+        "nutrientOrCompound": "Calcium and Vitamin D",
+        "mechanism": "Calcitriol stimulates both calcium and phosphate intestinal absorption to maintain the Ca:P ion product required for bone formation.",
+        "effect": "Promotes skeletal osteoid mineralization."
+      }
+    ],
+    "antagonisms": [
+      {
+        "nutrientOrCompound": "Excess Luminal Calcium, Magnesium, and Aluminum",
+        "mechanism": "Formation of insoluble phosphate precipitates in the intestinal lumen.",
+        "effect": "Reduces phosphorus absorption."
+      }
+    ]
+  },
+  "evidenceAndProvenance": {
+    "authoritativeSources": [
+      "USDA FoodData Central SR Legacy",
+      "Dietary Reference Intakes for Calcium and Phosphorus (National Academies)"
+    ],
+    "sourceIdentifiers": [
+      "USDA-SR-LEGACY-05064",
+      "USDA-SR-LEGACY-15077",
+      "IOM-DRI-CALCIUM-MAGNESIUM-1997"
+    ],
+    "evidenceQuality": "high",
+    "uncertaintyNotes": "Circulating serum phosphate is tightly regulated by the bone-derived hormone FGF23 and renal Klotho co-receptors."
+  },
+  "reviewMetadata": {
+    "reviewStatus": "verified_canonical",
+    "lastReviewed": "2026-10-11",
+    "reviewedBy": "VERA Core Nutrition Working Group",
+    "retractionStatus": {
+      "isRetracted": false
+    }
+  }
+}
